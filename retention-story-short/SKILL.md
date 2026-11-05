@@ -1,0 +1,123 @@
+---
+name: retention-story-short
+description: Make high-retention vertical story shorts engineered from a measured study of 20 viral cartoon shorts (the Ricks Clips channel). Adds the script formula, captions, continuous-camera staging, narrator setup, sound targets, a script linter, voice check and video scorer, on top of the cartoon-3d-short render pipeline. Use this whenever the user wants a short "like Ricks Clips", "like that channel", a viral or high-retention animated short, a story short with a twist ending, better hooks, more watch time or retention, asks why their shorts are not holding viewers, or asks to score, audit or improve a finished short, even if they do not name this skill. Also use before writing any new cartoon-3d-short script.
+---
+
+# Retention story short
+
+This skill decides what to make and checks that it worked. `cartoon-3d-short` still does the building: fact-checking, voice generation, world, characters, render, QA.
+Read that skill too and follow its pipeline, except where this file overrides it.
+
+The reference is private study material. Take structure, numbers and technique. Never reuse its stories, scripts, characters, shots or voice, and never name it in a video or description.
+
+## How the audience is held
+
+Twenty videos, 175M views in three weeks from a 142K-subscriber channel. Production metrics barely vary between its hits and misses, so production is the entry ticket, and the story decides the outcome.
+
+1. **Instant incongruity.** The first sentence and first frame create a question before viewers can decide to leave.
+2. **A debt.** Someone is mocked or something does not add up, and the viewer wants it settled.
+3. **A withheld mechanism.** The strange fact comes early, the reason near 75 %.
+4. **A payoff that flips the setup.** The ending is the last word, so nothing competes with it.
+5. **A picture that never rests.** The camera travels instead of cutting, so there is no natural moment to swipe.
+6. **Something to say.** Viewers joke, correct or argue in the comments.
+
+Evidence and limits: `references/STUDY.md`. Read it when a decision depends on how strong a finding is.
+
+## Workflow
+
+Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
+`PY=~/.cache/retention-short-venv/bin/python`
+
+1. **Topic** (`cartoon-3d-short` step 0 trend research, then step 1 facts). Choose a story with a person doing something for a hidden reason. If the topic only offers an explanation, invent an everyman who gets hurt or wins because of it, and keep the mechanism true. See `references/script_craft.md`.
+2. **Write the hook first.** Draft five. Pick the one that makes a stranger ask "wait, why?" and that fills the first frame with one literal image. If none does, change the topic; a weak hook cannot be fixed downstream.
+3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
+4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
+5. **Plan the picture** before staging: one hero object, one continuous camera path, the light plan, the mechanism view. Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
+6. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
+7. **Build** with `cartoon-3d-short` steps 4-10, applying the overrides below and the Continuous camera section. Render 2K directly, no approval step.
+8. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 16/20 or more; line density and voice pitch are expected misses for now. The score covers pacing, motion, colour statistics and sound. **It cannot see art quality**: a flat frame can score 18/20. After scoring, build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
+9. **Deliver** with the score and YOUTUBE.md (title rules are in `script_craft.md`).
+
+## Beat plan (a 60 s example)
+
+The percentages are where reference beats usually fall, not slots to fill. If the story's worst moment lands at 40 %, put the dim there. Keep the order: strange fact, escalation, withheld cause, reveal, payoff.
+
+| Time | Beat | Picture |
+|---|---|---|
+| 0 % | Hook, about 13 words, word one at frame 0 | The act already happening, hero object in frame, 2-3 sound events in 3 s |
+| 5-15 % | Rules of the world, one line | Camera travels out to show the place |
+| 15-55 % | Escalation in three steps, someone mocks, a number climbs | Bright. New gag every few seconds, one spoken mock line |
+| 17-60 % | Spoken question: "Wait, what?" | Reaction close-up, then more delay |
+| 50-70 % | Worst moment: stakes peak | Dim the picture (14 of 20 do); optionally go cool |
+| 65-90 % | The turn ("You see,"), mechanism, analogy | Cross-section or x-ray view; warm light may return (8 of 20) |
+| Last 10 % | Ironic payoff | Cut about 0.3 s after the last word |
+
+## Overrides to cartoon-3d-short
+
+These replace base guidance because measurement contradicts it. None conflicts with a user rule.
+
+- **Hard cuts:** the base says "hard cuts on big jumps", which led to about 34 per video. Target under 6. Join shots into continuous camera paths.
+- **Ending:** the base asks for a visual button after the voice ends, which gives 1.5 s of tail. Cut about 0.3 s after the last word.
+- **Camera:** creeping push-ins are not movement. Target about 40 % of frames in real moves.
+- **Brightness and detail:** target mean brightness about 0.64, not 0.76, and denser line detail. Build real darks.
+- **Hook:** no dates in the first sentence. Put years later as colour.
+- **Length:** default 50-66 s, not 68. Shorter is fine for a single twist.
+- **Captions:** on (user decision 2026-11-05). See Captions below.
+- **Music level:** reference level (user decision 2026-11-05): bed about 19 LU under the voice, flat, no punch-word ducks. This replaces "music +3 dB".
+
+## Where the reference and standing user rules conflict
+
+User rules win until the user changes them. Keep following them and report the gap; never quietly switch.
+
+| Topic | Standing rule | Reference | Default here |
+|---|---|---|---|
+| Characters | ToonStudio cast, no bean heads | Egg heads on stick limbs | ToonStudio, plus the design-independent habits in `visual_sound.md` |
+| Facts | Jokes are researched real facts | Often invented everyman stories | Mechanism must be true. An invented story is labelled as a dramatisation. For a real event, full fact rules apply |
+| Narrator | VoiceStudio, our own voice | About 196 Hz | Locked profile below, about 135-150 Hz. Report the pitch miss as expected |
+
+## Real people, real harm
+
+An invented everyman suits a story with no real victims. Real events are stricter, because the humour can hurt someone and the invention can mislead.
+- Do not invent actions, quotes or characters for real people or real events. A clearly unreal device (a talking object, a narrator aside) is fine when no viewer could take it as history.
+- If real people died or were badly hurt, aim the comedy at the object, the idea or the arrogance, never at the victims or the moment of harm. Show the disaster off-screen or as a diagram. If the story only works by joking near the deaths, pick another story or play it straight.
+- Popular "true" mechanisms are often simplified. Check them under the `cartoon-3d-short` fact rules before the script is locked: both trial runs doubted a well-known aviation story supplied to them.
+
+## Narrator
+
+Use VoiceStudio profile **"Shorts Narrator Bright Locked (EN)"**, id `ca2b8a4d`. It is our own synthetic voice, made from one of our own generated clips. Never clone the reference narrator. The older "Shorts Narrator (EN)" (`3fd58826`) stays for older films.
+
+`$PY scripts/make_voice.py voice.txt --profile ca2b8a4d --seed 512 --gap 0.035 --speed 0.875` (a copy of the base script with tighter gaps). Aim for 3.7-4.1 words/s; the locked voice reads fast, and above 4.2 w/s it starts dropping words.
+
+Tested failures, so you do not repeat them:
+- A **design** voice re-rolls the speaker on every generation (seen: 83-228 Hz within one script). Word-perfect ASR hides this, which is why `voice_check.py` exists.
+- A very short line can come back as noise, so keep lines at 10 words or more by merging sentences. Whisper "hears" noise as "Thanks for watching!": treat that phrase as a failure.
+- A weak first word gets swallowed ("The photo" lost "The"). Start each line on a strong word.
+- ffmpeg here has no rubberband, so do not pitch-shift. A 2-3 kHz lift of about 2.5 dB brought brightness into the reference band.
+
+## Captions
+
+One or two words, hard swap on each word, heavy rounded white sans with a thick black stroke, centred at about 70 % of height. Implementation: the `Captions` component in `src/videos/rats/Bridge.tsx` of the Remotion project; `gen_timeline` writes `captions.json` from the words.
+
+## Continuous camera
+
+This is the largest gap, and the method matters more than any parameter. Results on the same scorer: scattered sets with hard cuts 4-7/20; the same sets with whips and glides 16/20.
+
+**New shorts: build one connected world.** Put every place in a single vertical doll-house (`src/videos/rats/`, `templates/world_dollhouse.ts`, `templates/story_continuous.ts`), open toward the camera, and move one camera between floors with a key list. Portrait frames suit a tall stack, and vertical moves are the reference's most common. Keep the camera in front of the slabs (z above 7.5) and use a narrow fov for close-ups so it never passes through a floor.
+
+**Existing separate sets:** `src/videos/lemon2/` shows the fallback. An edit list maps new frames onto old scene frames, a join inside one set carries the camera across, and a join between sets gets a whip plus an 8-frame dissolve.
+
+**Timing:** drive everything from words. `templates/gen_timeline_beats.py` turns spoken phrases into `beats.json` and `captions.json`, so a new voice take re-syncs picture, sound and captions. Re-run it after every take.
+
+Sound follows the same beats: `templates/audio_example.py` shows a flat quiet bed, a whoosh on each big camera move, and cues keyed to phrases.
+
+## Grade every world against the band
+
+A grade tuned for one world breaks on another: `lemon2`'s grade on the saturated doll-house gave saturation 0.78 and brightness 0.48. Measure 12-16 stills before the full render (masked brightness and saturation, as in `score_short.py`) and adjust the CSS filter until they sit near 0.62 and 0.48. Flat sets also need dressing: awnings, shelves, pipes and plants raised line density by 58 %. The same pass added character sway and frequent pose swaps, which took picture change from 8.3 to 14.1.
+
+For LRA, ride voice lines by about +-0.8 dB (setup back, punch forward). +-2.5 dB overshoots to LRA 5.
+
+## Keeping the study current
+
+`scripts/study/` holds the extraction tools. To rebuild the bands, re-run them on fresh downloads, then `score_short.py --extract`. The bands in `references/data/bands.json` date from 2026-11-05. Channels drift, so refresh them after a few months, or study a different channel the same way.
+
+Contact sheets of all 20 videos are in `references/sheets/` (first 3 s sampled densely, then the timeline). Use them as look targets; they stay private.

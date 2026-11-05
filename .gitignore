@@ -1,0 +1,12 @@
+# Local-only history for our own skills. Keep this repo off any remote:
+# references/ holds private study frames that must never be uploaded.
+*
+!.gitignore
+!cartoon-3d-short/
+!cartoon-3d-short/**
+!retention-story-short/
+!retention-story-short/**
+__pycache__/
+*.pyc
+.DS_Store
+*.bak-*
