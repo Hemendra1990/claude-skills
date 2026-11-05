@@ -66,7 +66,19 @@ Type: A odd act, B broken rule, C question/explainer, D show + story. Pivot = po
 | The Rats With No Tails, first render | One connected world, grade not re-fitted | 13/20 | 5 |
 | The Rats With No Tails, final | Plus grade fit, set dressing, character motion, voice dynamics | 18/20 | 0 |
 
-Reference videos score a median 17/20 on bands built without each video. The score does not measure art: side by side, the reference still looks far richer (painted textures, depth of field, detailed props). None of these videos has been published, so nothing here shows that retention or views improve.
+Reference videos scored a median 17/20 on bands built without each video.
+
+The scorer then gained four art checks. On the 24-check scale the reference median is 20/24 and old shorts score 5-7/24.
+
+| Short | Score /24 | Surface detail | Colour richness |
+|---|---|---|---|
+| Reference median | 20 | 33 | 4.41 |
+| Rats, before art pass | 20 | 19.2 | 3.44 |
+| Rats, after art pass (`_v2_2K`) | 20 | 24.0 | 4.0 |
+
+The total did not change because the art pass fixed the art checks while moving one camera check a hair under its floor; the per-check gains are the real result. Rick's art is still richer on hero props. None of these videos has been published, so nothing here shows that retention or views improve.
+
+Later result on the same 24-check scale: The King Who Packed His Own Water, with the approved vector cast, scored 21/24 with all four ART checks passing and 0 hard cuts. An earlier version with the rejected cast scored 20/24, so the score did not detect the problem the user saw at once. It is still unpublished.
 
 ## Limits
 - Public data has no retention curves (YouTube returned no heatmap), so nothing here measures retention directly. Views stand in for it.

@@ -28,7 +28,11 @@
 "voice_centroid": 1156,
 "hits_10s": 2.6,
 "hook_hits": 0,
-"id": "calf"
+"id": "calf",
+"detail": 18.011,
+"palette": 3.597,
+"flat_share": 0.208,
+"value_range": 0.671
 },
 {
 "dur": 68.4,
@@ -59,7 +63,11 @@
 "voice_centroid": 1161,
 "hits_10s": 3.7,
 "hook_hits": 4,
-"id": "goat"
+"id": "goat",
+"detail": 26.799,
+"palette": 3.731,
+"flat_share": 0.158,
+"value_range": 0.773
 },
 {
 "dur": 68.5,
@@ -90,7 +98,11 @@
 "voice_centroid": 1109,
 "hits_10s": 5.8,
 "hook_hits": 1,
-"id": "lemon"
+"id": "lemon",
+"detail": 22.817,
+"palette": 3.058,
+"flat_share": 0.338,
+"value_range": 0.824
 },
 {
 "dur": 68.2,
@@ -121,6 +133,10 @@
 "voice_centroid": 1325,
 "hits_10s": 6.5,
 "hook_hits": 2,
-"id": "whale"
+"id": "whale",
+"detail": 17.76,
+"palette": 3.333,
+"flat_share": 0.223,
+"value_range": 0.682
 }
 ]

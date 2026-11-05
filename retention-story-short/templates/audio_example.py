@@ -1,4 +1,4 @@
-# Soundtrack of "The Rats With No Tails": original score + synthesized SFX + mix, numpy/scipy only.
+# Soundtrack of "The King Who Packed His Own Water": original score + synthesized SFX + mix, numpy/scipy only.
 # Picture constants mirror src/videos/lemon/story.ts (TOTAL 2056 f @ 30 fps; beats = word starts in voice_vs/words.json).
 # Standard mix (skill): music bed +3 dB, SFX events -6 dB, voice gain only; ducks under speech + punch words;
 # per-word adaptive duck keeps every word clear of the beds. Writes mix.wav (48 kHz stereo 24-bit, exact length),
@@ -196,7 +196,7 @@ def mid(s): return 12 * (int(s[-1]) + 1) + M(s[:-1])
 F_ = I.m2f
 WALK = ["D2", "F2", "A2", "C3", "Bb2", "A2", "G2", "E2", "D2", "F2", "A2", "D3", "G2", "A2", "Bb2", "C#3"]
 SNEAK = [("D4", 2), ("F4", 1), ("A4", 1), ("Ab4", 2), ("G4", 2), ("F4", 1), ("E4", 1), ("D4", 2), (None, 2), ("A4", 1), ("Bb4", 1), ("A4", 1), ("F4", 1), ("E4", 2), ("D4", 2), (None, 2)]
-def build_bed():
+def build_bed():  # steady, quiet, tonal
     """steady, quiet, tonal: D minor walk + brushes + a soft pad, no drops (the reference bed barely changes level)"""
     out = np.zeros((2, N)); t, k = 0.0, 0
     prog = [["D3", "F3", "A3"], ["Bb2", "D3", "F3"], ["G2", "Bb2", "D3"], ["A2", "C#3", "E3"]]
@@ -289,43 +289,42 @@ def cues():
     C = []
     def c(t, name, x, lu, p=0.0): C.append((t, name, x, lu, p))
     b = lambda k, d=0: (B[k] + d) / FPS
-    squeak = lambda: slide_whistle(rr(), 1900 + float(R.integers(0, 500)), 2700 + float(R.integers(0, 500)), 0.13, 1.0)
-    snip = lambda: shutter(rr(), 1.0)
-    scurry = lambda t, n, g=-11: [c(t + k * 0.07, f"scurry {k}", tick(rr(), 1.0), g, 0.2 * (-1) ** k) for k in range(n)]
-    splash = lambda: mud_splat(rr(), 1.0, 0.8)
-    ding = lambda: coin_ding(rr(), 1.0)
-    # hook
-    c(0.2, "squeak", squeak(), -7); c(b("cutting", -4), "scissors open", snip(), -7); c(b("tails", 4), "SNIP", snip(), -3); c(b("tails", 8), "squeak!", squeak(), -5, -0.2)
-    scurry(b("letting", 2), 12); c(b("gov", 12), "cha-ching", chaching(rr(), 1.0), -7); c(b("paying", 6), "coin", ding(), -9); c(b("paying", 12), "coin", ding(), -9)
-    # sewer, toilets
-    for k in range(4): c(b("loved", 2 + k * 9), f"squeak {k}", squeak(), -9, 0.3 * (-1) ** k)
-    scurry(b("loved", 0), 14)
-    scurry(b("came"), 20, -13); c(b("toilets", 2), "SPLASH", splash(), -3); c(b("toilets", 3), "squeak", squeak(), -6); c(b("french", 1), "pop", pop_sfx(rr(), 1.0, 700), -8)
-    c(b("houses", 0), "splash 2", splash(), -5, -0.4); c(b("houses", 5), "splash 3", splash(), -5, 0.4)
-    # panic, tally
-    c(b("plague", 8), "gasp", G.oof(rr(), "oof"), -9)
-    for k in range(int((B["kept"] - B["killed"]) / 3)): c(b("killed", k * 3), f"tally {k}", tick(rr(), 1.0), -12, 0.2)
-    c(b("kept", -8), "tally stops", ding(), -8)
-    for k in range(5): c(b("kept", 4 + k * 5), f"horde {k}", squeak(), -10, 0.4 * (-1) ** k)
-    for k in range(7): c(b("walked", 2 + k * 6), f"boot {k}", G.stroll_step(rr()), -12, 0.2)
-    # the idea
-    c(b("idea", -2), "idea gleam", twinkle(rr()), -6); c(b("cent", 0), "coin", ding(), -6); c(b("proud", 6), "gleam", twinkle(rr()), -9)
-    c(b("bring", 8), "tail plop", plop(rr(), 1.0, 300), -6)
-    for k in range(9): c(b("poured", 2 + k * 4), f"tail {k}", plop(rr(), 1.0, 260 + 30 * k), -10, 0.2 * (-1) ** k)
-    c(b("plan", 6), "cha-ching", chaching(rr(), 1.0), -7)
-    # the rat
-    scurry(b("ran"), 24, -11); c(b("notail", 8), "boing", boing(rr(), 240, 1.0, 0.4), -6); scurry(b("another"), 12, -11); c(b("wait", 0), "slide", slide_whistle(rr(), 1300, 420, 0.42, 1.0), -7)
+    ding = lambda f=2400: coin_ding(rr(), 1.0, f)
+    splash_ = lambda: mud_splat(rr(), 1.0, 0.8)
+    bell = lambda: coin_ding(rr(), 1.0, 880)
+    gulp = lambda: slurp(0.5, rr(), 1.0)
+    # hook: rope and the jar swinging over the deck
+    for k in range(5): c(0.12 + k * 0.52, f"rope creak {k}", slide_whistle(rr(), 200 + 20 * k, 150, 0.2, 1.0), -14, 0.2 * (-1) ** k)
+    c(0.3, "jar knock", thud(rr(), 1.0, 70, 0.4), 1); c(1.0, "jar knock 2", smack(rr(), 1.0), 1); c(1.75, "rope snap", smack(rr(), 1.0), 1); c(2.5, "hull thud", thud(rr(), 1.0, 60, 0.4), 1); c(0.35, "jar ring", clang(rr(), 1.0), 3); c(1.05, "gull", slide_whistle(rr(), 1500, 2000, 0.18, 1.0), 0, 0.4); c(1.7, "jar ring 2", clang(rr(), 1.0), 1); c(2.35, "wave splash", splash_(), 2)
+    c(b("notb", 8), "pop", pop_sfx(rr(), 1.0, 700), -7); c(b("bucket", 8), "pop", pop_sfx(rr(), 1.0, 520), -7)
+    c(b("giant", 2), "silver gleam", twinkle(rr()), -7); c(b("giant", 18), "lower whoosh", G.whoosh(1.0, rr(), 0.3, 300, 1100), -14)
+    c(b("giant", 52), "jar lands", thud(rr(), 1.0, 60, 0.6), -5); c(b("giant", 53), "jar ring", clang(rr(), 1.0), -7)
+    for k in range(9): c(b("filled", k * 5), f"water {k}", drip(rr()), -9, 0.1)
+    c(b("filled", 6), "slosh", gulp(), -8)
+    for k in range(int((B["melted"] - B["coins"]) / 3)): c(b("coins", k * 3), f"tally {k}", tick(rr(), 1.0), -13, 0.2)
+    for k in range(12): c(b("coins", 4 + k * 7), f"coin {k}", ding(2200 + 120 * (k % 5)), -11, 0.3 * (-1) ** k)
+    c(b("biggest", 4), "gleam", twinkle(rr()), -6)
+    # water everywhere
+    c(b("eng", -6), "whoosh", G.whoosh(0.34, rr(), 0.3, 400, 2600), -13); c(b("eng", 10), "wave", G.whoosh(0.7, rr(), 0.2, 200, 800), -10)
+    c(b("surr", 4), "pull out", G.whoosh(0.8, rr(), 0.3, 300, 1800), -11); c(b("surr", 40), "gull", slide_whistle(rr(), 1600, 2100, 0.18, 1.0), -13, -0.4)
+    c(b("care", 8), "sip", gulp(), -6)
+    # palace, ship
+    c(b("this", -2), "whoosh", G.whoosh(0.4, rr(), 0.3, 400, 2400), -13); c(b("invited", 2), "paper", chalk(0.3, rr()), -9); c(b("showing", 2), "gleam", twinkle(rr()), -7)
+    c(b("stranger", 4), "whoosh", G.whoosh(0.5, rr(), 0.3, 400, 2400), -13); c(b("beef", 8), "buzz", boing(rr(), 150, 1.0, 0.35), -7); c(b("god", -2), "temple bell", bell(), -7); c(b("god", 10), "temple bell", bell(), -9)
+    c(b("wait", 2), "slide", slide_whistle(rr(), 1300, 420, 0.4, 1.0), -8)
     # the reveal
-    c(b("dead", 8), "single coin", ding(), -5)
-    for k in range(5): c((B["makes"] + 12 + k * 8) / FPS, f"baby pop {k}", pop_sfx(rr(), 1.0, 620 + 90 * k), -7, 0.2 * (-1) ** k)
-    c(b("baby", 10), "gleam", twinkle(rr()), -7); c(b("why", 6), "snip", snip(), -7)
-    # the farm, the end
-    for k in range(7): c(b("insp", k * 7), f"step {k}", G.stroll_step(rr()), -12, 0.15 * (-1) ** k)
-    c(b("ratf", 2), "reveal", twinkle(rr()), -8)
-    for k in range(6): c(b("ratf", 4 + k * 7), f"farm squeak {k}", squeak(), -11, 0.3 * (-1) ** k)
-    c(b("cancel", 26), "STAMP", smack(rr(), 1.0), -5); c(b("cancel", 34), "paper rip", chalk(0.3, rr()), -10)
-    for k in range(16): c(b("city", 8 + k * 7), f"swarm {k}", squeak(), -12 + k * 0.25, 0.5 * (-1) ** k)
-    scurry(b("city", 20), 40, -13)
+    c(b("black", 2), "deep sea", rumble(1.2, rr(), 1.0, 44), -9); c(b("priests", 2), "bell", bell(), -9)
+    for k in range(4): c(b("meal", 8 + k * 7), f"bowl {k}", pop_sfx(rr(), 1.0, 500 + 70 * k), -9)
+    for k in range(6): c(b("holy", k * 5), f"pour {k}", drip(rr()), -8)
+    # London
+    c(b("reached", -6), "whoosh", G.whoosh(0.7, rr(), 0.3, 400, 2400), -12)
+    for k in range(5): c(b("kings", 6 + k * 6), f"clap {k}", handclap(rr(), 1.0), -13, 0.3 * (-1) ** k)
+    c(b("ready", 2), "gleam", twinkle(rr()), -6)
+    c(b("then2", 2), "low hit", thud(rr(), 1.0, 50, 0.6), -6)
+    for k in range(7): c(b("crown", 10 + k * 5), f"run {k}", footfall(rr(), 1.0, 0.7), -10, 0.2 * (-1) ** k)
+    c(b("surgery", 26), "door slam", doorslam(rr(), 1.0), -5)
+    c(b("off", 12), "crown drops", clang(rr(), 1.0), -7); c(b("off", 2), "gasp", G.oof(rr(), "oof"), -11)
+    c(b("final", 40), "sip", gulp(), -6); c(b("other", -1), "whoosh to the palace", G.whoosh(0.7, rr(), 0.3, 400, 2400), -13); c(b("table", -8), "clink", ding(3100), -9)
     return C
 
 def beds():
@@ -349,6 +348,12 @@ def main():
     v, sr = read_wav(os.path.join(VOICE_DIR, "voice_eq.wav"))
     assert sr == SR, sr
     voice = np.zeros((2, N)); vv = st(v[0] if v.shape[0] == 1 else v); voice[:, : min(N, vv.shape[1])] = vv[:, :N]
+    # real dynamics: setup lines sit back, punch lines come forward (LRA was 1.2, reference 2.1)
+    off = json.load(open(os.path.join(VOICE_DIR, "lines.json")))["line_offsets"] + [N / SR]
+    LINE_DB = [0.3, 0.2, -0.2, 0.1, -0.3, -0.2, 0.2, 0.3, -0.3, -0.2, -0.2, 0.3, 0.3]
+    ride = np.zeros(N)
+    for k, d_ in enumerate(LINE_DB): ride[ns(off[k]): ns(off[k + 1])] = d_
+    voice = voice * dbg(ndimage.uniform_filter1d(ride, ns(0.25)))[None, :]
     vI = lufs_i(voice)
     print(f"voice {vI:.2f} LUFS")
     mus, notes = build_bed()
@@ -370,8 +375,6 @@ def main():
     for (t, name, x, lu, p) in cues():
         nt = remap(t)
         if nt is not None: C.append((nt, name, x, lu, p))
-    for fr_, nm_ in [(B["gov"] - 2, "fly to office"), (B["hanoi"] - 4, "drop to sewer"), (B["came"], "up the pipe"), (B["plague"], "to office"), (B["hired"], "drop"), (B["see"], "drop"), (B["insp"], "out"), (B["cancel"] - 4, "back"), (B["city"], "pull out")]:
-        C.append((fr_ / FPS, "whoosh " + nm_, G.whoosh(0.34, rr(), 0.3, 400, 2600), -16, 0))
     print(len(C), "sfx events,", len(JOINS), "joins")
     for (t, name, x, lu, p) in C:
         x = np.asarray(x, float); xs = pan(x, p) if x.ndim == 1 else x

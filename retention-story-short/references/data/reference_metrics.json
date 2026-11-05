@@ -28,7 +28,11 @@
 "voice_centroid": 1712,
 "hits_10s": 8.1,
 "hook_hits": 3,
-"id": "_sUAXTvJquk"
+"id": "_sUAXTvJquk",
+"detail": 29.364,
+"palette": 3.761,
+"flat_share": 0.092,
+"value_range": 0.753
 },
 {
 "dur": 60.5,
@@ -59,7 +63,11 @@
 "voice_centroid": 1791,
 "hits_10s": 5.5,
 "hook_hits": 4,
-"id": "0m6G8pDtzNs"
+"id": "0m6G8pDtzNs",
+"detail": 25.946,
+"palette": 4.037,
+"flat_share": 0.123,
+"value_range": 0.733
 },
 {
 "dur": 64.1,
@@ -90,7 +98,11 @@
 "voice_centroid": 1825,
 "hits_10s": 5.6,
 "hook_hits": 2,
-"id": "5WMQhPObNqQ"
+"id": "5WMQhPObNqQ",
+"detail": 43.885,
+"palette": 4.7,
+"flat_share": 0.027,
+"value_range": 0.825
 },
 {
 "dur": 65.2,
@@ -121,7 +133,11 @@
 "voice_centroid": 1830,
 "hits_10s": 5.5,
 "hook_hits": 2,
-"id": "7xS87iActkU"
+"id": "7xS87iActkU",
+"detail": 36.848,
+"palette": 4.667,
+"flat_share": 0.046,
+"value_range": 0.749
 },
 {
 "dur": 30.9,
@@ -152,7 +168,11 @@
 "voice_centroid": 1856,
 "hits_10s": 12.6,
 "hook_hits": 3,
-"id": "CJwgTrfrHL0"
+"id": "CJwgTrfrHL0",
+"detail": 47.942,
+"palette": 4.681,
+"flat_share": 0.015,
+"value_range": 0.914
 },
 {
 "dur": 63.3,
@@ -183,7 +203,11 @@
 "voice_centroid": 1769,
 "hits_10s": 9.0,
 "hook_hits": 3,
-"id": "DEe0iKH4KIw"
+"id": "DEe0iKH4KIw",
+"detail": 45.84,
+"palette": 4.691,
+"flat_share": 0.077,
+"value_range": 0.831
 },
 {
 "dur": 45.0,
@@ -214,7 +238,11 @@
 "voice_centroid": 1862,
 "hits_10s": 5.1,
 "hook_hits": 4,
-"id": "eQR3pgMiUF0"
+"id": "eQR3pgMiUF0",
+"detail": 26.838,
+"palette": 4.633,
+"flat_share": 0.108,
+"value_range": 0.796
 },
 {
 "dur": 59.5,
@@ -245,7 +273,11 @@
 "voice_centroid": 1741,
 "hits_10s": 6.7,
 "hook_hits": 2,
-"id": "GM9UKnZ6JFw"
+"id": "GM9UKnZ6JFw",
+"detail": 33.083,
+"palette": 4.402,
+"flat_share": 0.062,
+"value_range": 0.745
 },
 {
 "dur": 40.0,
@@ -276,7 +308,11 @@
 "voice_centroid": 1686,
 "hits_10s": 10.5,
 "hook_hits": 4,
-"id": "hdhggSABEws"
+"id": "hdhggSABEws",
+"detail": 35.659,
+"palette": 4.286,
+"flat_share": 0.131,
+"value_range": 0.802
 },
 {
 "dur": 65.3,
@@ -307,7 +343,11 @@
 "voice_centroid": 1808,
 "hits_10s": 3.2,
 "hook_hits": 2,
-"id": "HxqtHI62otM"
+"id": "HxqtHI62otM",
+"detail": 24.429,
+"palette": 3.931,
+"flat_share": 0.054,
+"value_range": 0.792
 },
 {
 "dur": 40.6,
@@ -338,7 +378,11 @@
 "voice_centroid": 1807,
 "hits_10s": 5.2,
 "hook_hits": 3,
-"id": "jpFJ8Z_F-qU"
+"id": "jpFJ8Z_F-qU",
+"detail": 38.786,
+"palette": 4.819,
+"flat_share": 0.023,
+"value_range": 0.706
 },
 {
 "dur": 56.1,
@@ -369,7 +413,11 @@
 "voice_centroid": 1815,
 "hits_10s": 2.0,
 "hook_hits": 4,
-"id": "LC8hYwUZ-kU"
+"id": "LC8hYwUZ-kU",
+"detail": 18.195,
+"palette": 4.29,
+"flat_share": 0.069,
+"value_range": 0.784
 },
 {
 "dur": 63.5,
@@ -400,7 +448,11 @@
 "voice_centroid": 1683,
 "hits_10s": 8.5,
 "hook_hits": 1,
-"id": "lnYLIWP2l-I"
+"id": "lnYLIWP2l-I",
+"detail": 32.687,
+"palette": 4.418,
+"flat_share": 0.077,
+"value_range": 0.725
 },
 {
 "dur": 64.5,
@@ -431,7 +483,11 @@
 "voice_centroid": 1801,
 "hits_10s": 2.3,
 "hook_hits": 2,
-"id": "Mz72MuPgnGY"
+"id": "Mz72MuPgnGY",
+"detail": 35.019,
+"palette": 4.406,
+"flat_share": 0.092,
+"value_range": 0.902
 },
 {
 "dur": 58.4,
@@ -462,7 +518,11 @@
 "voice_centroid": 1780,
 "hits_10s": 6.2,
 "hook_hits": 3,
-"id": "nzbkkEZFM8g"
+"id": "nzbkkEZFM8g",
+"detail": 39.435,
+"palette": 4.516,
+"flat_share": 0.092,
+"value_range": 0.808
 },
 {
 "dur": 45.0,
@@ -493,7 +553,11 @@
 "voice_centroid": 1794,
 "hits_10s": 5.3,
 "hook_hits": 3,
-"id": "PLe2Gu3FDuA"
+"id": "PLe2Gu3FDuA",
+"detail": 25.313,
+"palette": 4.709,
+"flat_share": 0.038,
+"value_range": 0.761
 },
 {
 "dur": 77.8,
@@ -524,7 +588,11 @@
 "voice_centroid": 1702,
 "hits_10s": 8.3,
 "hook_hits": 2,
-"id": "t3OXkhlI6NQ"
+"id": "t3OXkhlI6NQ",
+"detail": 20.361,
+"palette": 4.337,
+"flat_share": 0.127,
+"value_range": 0.775
 },
 {
 "dur": 57.7,
@@ -555,7 +623,11 @@
 "voice_centroid": 1876,
 "hits_10s": 6.9,
 "hook_hits": 3,
-"id": "VKsamN3Fk4U"
+"id": "VKsamN3Fk4U",
+"detail": 29.527,
+"palette": 4.372,
+"flat_share": 0.054,
+"value_range": 0.816
 },
 {
 "dur": 64.8,
@@ -586,7 +658,11 @@
 "voice_centroid": 1563,
 "hits_10s": 10.2,
 "hook_hits": 4,
-"id": "VS1Z_Q-Klt8"
+"id": "VS1Z_Q-Klt8",
+"detail": 39.355,
+"palette": 4.583,
+"flat_share": 0.046,
+"value_range": 0.714
 },
 {
 "dur": 65.5,
@@ -617,6 +693,10 @@
 "voice_centroid": 1652,
 "hits_10s": 4.9,
 "hook_hits": 5,
-"id": "ZDy3xXA2iHk"
+"id": "ZDy3xXA2iHk",
+"detail": 27.83,
+"palette": 4.188,
+"flat_share": 0.046,
+"value_range": 0.676
 }
 ]

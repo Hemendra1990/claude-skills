@@ -1,6 +1,6 @@
 ---
 name: retention-story-short
-description: Make high-retention vertical story shorts engineered from a measured study of 20 viral cartoon shorts (the Ricks Clips channel). Adds the script formula, captions, continuous-camera staging, narrator setup, sound targets, a script linter, voice check and video scorer, on top of the cartoon-3d-short render pipeline. Use this whenever the user wants a short "like Ricks Clips", "like that channel", a viral or high-retention animated short, a story short with a twist ending, better hooks, more watch time or retention, asks why their shorts are not holding viewers, or asks to score, audit or improve a finished short, even if they do not name this skill. Also use before writing any new cartoon-3d-short script.
+description: Make high-retention vertical story shorts engineered from a measured study of 20 viral cartoon shorts (the Ricks Clips channel). Adds the script formula, captions, continuous-camera staging, narrator setup, sound targets, a script linter, voice check, video scorer with art checks, and a painted-surface art kit, on top of the cartoon-3d-short render pipeline. Use this whenever the user wants a short "like Ricks Clips", "like that channel", a viral or high-retention animated short, a story short with a twist ending, better hooks, more watch time or retention, asks why their shorts are not holding viewers, or wants better art or a richer look for a three.js short, asks to score, audit or improve a finished short, even if they do not name this skill. Also use before writing any new cartoon-3d-short script.
 ---
 
 # Retention story short
@@ -32,11 +32,12 @@ Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
 2. **Write the hook first.** Draft five. Pick the one that makes a stranger ask "wait, why?" and that fills the first frame with one literal image. If none does, change the topic; a weak hook cannot be fixed downstream.
 3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
 4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
-5. **Plan the picture** before staging: one hero object, one continuous camera path, the light plan, the mechanism view. Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
-6. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
-7. **Build** with `cartoon-3d-short` steps 4-10, applying the overrides below and the Continuous camera section. Render 2K directly, no approval step.
-8. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 16/20 or more; line density and voice pitch are expected misses for now. The score covers pacing, motion, colour statistics and sound. **It cannot see art quality**: a flat frame can score 18/20. After scoring, build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
-9. **Deliver** with the score and YOUTUBE.md (title rules are in `script_craft.md`).
+5. **Cast: stop and show the user. This is the one approval gate, and it is not optional.** Read `references/character_design.md`. Design a cast for this story, render the three sheets it describes, review them at full size, open them for the user, and wait for a clear yes. Change what they ask and show again. Do not stage shots, build the final world or render the video until they approve. Everything else in this skill runs without approval, this does not.
+6. **Read `references/art_direction.md`, then plan the picture** before staging: one hero object, one continuous camera path, the light plan, the mechanism view. Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
+7. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
+8. **Build** with `cartoon-3d-short` steps 4-10, applying the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
+9. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 20/24 or more (the reference median); voice pitch is an expected miss for now. The score covers pacing, motion, colour statistics and sound. The four ART checks measure surface richness but not taste, so still build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
+10. **Check every shot at full size, then deliver.** Thumbnails hide faults, and the score cannot see them: a broken final shot and a necklace across a face both passed 20/24. Extract one frame from each beat at 1080 wide and look at each one, especially the first shot and the last. The last frame must read instantly as a picture. Do not call anything the best yet from contact sheets. Deliver with the score and YOUTUBE.md (title rules are in `script_craft.md`).
 
 ## Beat plan (a 60 s example)
 
@@ -71,7 +72,7 @@ User rules win until the user changes them. Keep following them and report the g
 
 | Topic | Standing rule | Reference | Default here |
 |---|---|---|---|
-| Characters | ToonStudio cast, no bean heads | Egg heads on stick limbs | ToonStudio, plus the design-independent habits in `visual_sound.md` |
+| Characters | No bean heads, stick limbs or primitive shapes. Bold, saturated, story-built cast shown for approval (user decision 2026-11-05) | Egg heads on stick limbs | Our own vector cast from `references/character_design.md`. Take the reference's principles, never its designs |
 | Facts | Jokes are researched real facts | Often invented everyman stories | Mechanism must be true. An invented story is labelled as a dramatisation. For a real event, full fact rules apply |
 | Narrator | VoiceStudio, our own voice | About 196 Hz | Locked profile below, about 135-150 Hz. Report the pitch miss as expected |
 
@@ -91,6 +92,7 @@ Use VoiceStudio profile **"Shorts Narrator Bright Locked (EN)"**, id `ca2b8a4d`.
 Tested failures, so you do not repeat them:
 - A **design** voice re-rolls the speaker on every generation (seen: 83-228 Hz within one script). Word-perfect ASR hides this, which is why `voice_check.py` exists.
 - A very short line can come back as noise, so keep lines at 10 words or more by merging sentences. Whisper "hears" noise as "Thanks for watching!": treat that phrase as a failure.
+- Speed 0.82 gave 4.0 w/s on a 224-word script; re-run with `--skip-gen --gap 0.026` to tighten gaps without regenerating. Trim leading silence so word one is on frame 0, and shift `words.json` to match.
 - A weak first word gets swallowed ("The photo" lost "The"). Start each line on a strong word.
 - ffmpeg here has no rubberband, so do not pitch-shift. A 2-3 kHz lift of about 2.5 dB brought brightness into the reference band.
 
@@ -102,7 +104,7 @@ One or two words, hard swap on each word, heavy rounded white sans with a thick 
 
 This is the largest gap, and the method matters more than any parameter. Results on the same scorer: scattered sets with hard cuts 4-7/20; the same sets with whips and glides 16/20.
 
-**New shorts: build one connected world.** Put every place in a single vertical doll-house (`src/videos/rats/`, `templates/world_dollhouse.ts`, `templates/story_continuous.ts`), open toward the camera, and move one camera between floors with a key list. Portrait frames suit a tall stack, and vertical moves are the reference's most common. Keep the camera in front of the slabs (z above 7.5) and use a narrow fov for close-ups so it never passes through a floor.
+**New shorts: build one connected world, and shoot it from inside the rooms on a wide lens.** The first version stayed outside on a long lens to avoid floors; that flattened everything. See `references/art_direction.md`. Put every place in a single vertical doll-house (`src/videos/rats/`, `templates/world_dollhouse.ts`, `templates/story_continuous.ts`), open toward the camera, and move one camera between floors with a key list. Portrait frames suit a tall stack, and vertical moves are the reference's most common. `camAt` steps the camera out past the open front when it changes rooms, so the path never crosses a floor.
 
 **Existing separate sets:** `src/videos/lemon2/` shows the fallback. An edit list maps new frames onto old scene frames, a join inside one set carries the camera across, and a join between sets gets a whip plus an 8-frame dissolve.
 
@@ -112,7 +114,7 @@ Sound follows the same beats: `templates/audio_example.py` shows a flat quiet be
 
 ## Grade every world against the band
 
-A grade tuned for one world breaks on another: `lemon2`'s grade on the saturated doll-house gave saturation 0.78 and brightness 0.48. Measure 12-16 stills before the full render (masked brightness and saturation, as in `score_short.py`) and adjust the CSS filter until they sit near 0.62 and 0.48. Flat sets also need dressing: awnings, shelves, pipes and plants raised line density by 58 %. The same pass added character sway and frequent pose swaps, which took picture change from 8.3 to 14.1.
+A grade tuned for one world breaks on another: `lemon2`'s grade on the saturated doll-house gave saturation 0.78. Measure stills with `scripts/art_metrics.py --stills` before the full render. Sets also need dressing: awnings, shelves, pipes and plants raised line density by 58 %. The same pass added character sway and frequent pose swaps, which took picture change from 8.3 to 14.1.
 
 For LRA, ride voice lines by about +-0.8 dB (setup back, punch forward). +-2.5 dB overshoots to LRA 5.
 

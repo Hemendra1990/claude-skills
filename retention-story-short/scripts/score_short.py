@@ -10,6 +10,8 @@ so videos with and without captions compare fairly.
 """
 import argparse, json, os, re, subprocess, sys, tempfile
 import numpy as np, cv2, librosa, soundfile as sf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import art_metrics
 
 W, H = 270, 480
 CAP = (int(.60 * H), int(.78 * H))
@@ -159,6 +161,8 @@ def metrics(f, sdir):
     i, l, p = loud(f)
     m.update(lufs=i, lra=l, true_peak=p)
     m.update(sound(f, sdir))
+    a = art_metrics.video(f)
+    m.update({k: a[k] for k in ('detail', 'palette', 'flat_share', 'value_range')})
     return m
 
 
@@ -171,7 +175,8 @@ CHECKS = {'cuts': ('hard cuts', 'max'), 'frame_change': ('picture change per fra
           'lufs': ('LUFS', 'band'), 'lra': ('LRA', 'band'), 'voice_over_bed': ('voice over bed dB', 'band'),
           'voice_f0': ('voice pitch Hz', 'band'), 'voice_centroid': ('voice brightness Hz', 'min'),
           'hits_10s': ('bed transients per 10 s', 'min'), 'hook_hits': ('bed transients in first 3 s', 'min'),
-          'dip_60': ('brightness dip at 50-70 %', 'max')}
+          'dip_60': ('brightness dip at 50-70 %', 'max'),
+          'detail': ('ART surface detail', 'min'), 'palette': ('ART colour richness', 'min'), 'flat_share': ('ART flat areas', 'max'), 'value_range': ('ART value range', 'min')}
 
 
 def bands(rows):

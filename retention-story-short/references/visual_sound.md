@@ -51,6 +51,5 @@ SFX sync: bed transients line up with fast camera moves only slightly above chan
 White heavy rounded sans, thick black stroke with soft shadow, centred horizontally, centre at about 70 % of height, 1-2 words at a time, swapped on each word,
 cap height about 3-4 % of frame height (measured from one frame). 20 of 20 references use them.
 
-## If you borrow character habits
-The reference cast is egg heads on stick limbs. The user rejected that for this channel, so keep ToonStudio and take only the habits that are design-independent:
-one strong outfit colour, one identity prop or hat, an oversized face in close-ups, thick readable outline, big pose changes.
+## Characters
+See `character_design.md`.

@@ -27,7 +27,7 @@ User rules that apply:
 - Final export 2K vertical: 1440x2560, `--scale 1.3333333333333333` (a shorter value gives a non-integer height and Remotion aborts). Render it straight away: no 480p preview gate and no approval step (user rules 2026-11-05).
 - Opus max verifies every check.
 - Save after every step.
-- "Just do it": once the user asks for a short, research, write, render and deliver the 2K without waiting for approval.
+- "Just do it": once the user asks for a short, research and write without waiting. **One exception (user rule 2026-11-05): design the characters first, show them, and wait for approval before building or rendering.** See the retention-story-short skill, then render and deliver the 2K.
 - Every short starts from live internet research (step 0) and passes the engagement checklist (step 2b).
 
 ## Pipeline
@@ -100,6 +100,7 @@ User rules that apply:
      pose gestures wave/point/shrug/hands_on_hips + expressions happy/laugh/sad/angry/surprised/thinking/scared). Copy
      the PNGs to `public/<name>/sprites/`, preload them with the kit (`templates/characters/sprites.ts`) and draw them on
      the 600x1000 person card (feet at y 975).
+   - **Bold vector cast (approved house style for shorts, 2026-11-05):** `templates/characters/royal_cast.ts` (sheets `royal_cast_sheet.jpg`, `royal_cast_poses_sheet.jpg`, dev comp `RoyalCastSheet.tsx`): Canvas2D people on the 600 x 1000 card with big clean faces, one pure garment colour, a thick outline, and necks built into `head()`. Characters: maharaja, priest, edward, duke, prince, queen, sailor, surgeon. Start new shorts from this, per the character gate in retention-story-short; ToonStudio sprites stay for long films.
    - **Animals / new creatures:** layered vector puppets in `templates/characters/animals.ts` (elephant, lion, zebra,
      buffalo, two ant species): drawing kit `tube()` (jointed limbs along Catmull-Rom centre lines), `cel()`, `eye()`,
      `brow()`, `mouth()`, `blush()`, `legChain()` gaits (stand/walk/run/crouch/pounce/sit/graze/brace/back); 1000 x 900
