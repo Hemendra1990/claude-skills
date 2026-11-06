@@ -64,7 +64,7 @@ These replace base guidance because measurement contradicts it. None conflicts w
 - **Hook:** no dates in the first sentence. Put years later as colour.
 - **Length:** default 50-66 s, not 68. Shorter is fine for a single twist.
 - **Captions:** on (user decision 2026-11-05). See Captions below.
-- **Music level:** reference level (user decision 2026-11-05): bed about 19 LU under the voice, flat, no punch-word ducks. This replaces "music +3 dB".
+- **Music level:** a real tune (melody and bass), about 12 LU under the voice between words (user feedback 2026-11-05, "Add bgm": the earlier reference-level bed at 19 LU under was inaudible on a phone). Per-word ducking keeps every word clear.
 
 ## Where the reference and standing user rules conflict
 
@@ -87,7 +87,7 @@ An invented everyman suits a story with no real victims. Real events are stricte
 
 Use VoiceStudio profile **"Shorts Narrator Bright Locked (EN)"**, id `ca2b8a4d`. It is our own synthetic voice, made from one of our own generated clips. Never clone the reference narrator. The older "Shorts Narrator (EN)" (`3fd58826`) stays for older films.
 
-`$PY scripts/make_voice.py voice.txt --profile ca2b8a4d --seed 512 --gap 0.035 --speed 0.875` (a copy of the base script with tighter gaps). Aim for 3.7-4.1 words/s; the locked voice reads fast, and above 4.2 w/s it starts dropping words.
+Copy `scripts/make_voice.py` and `scripts/voice_check.py` into the short's `voice_vs/` first, then run `$PY make_voice.py voice.txt --profile ca2b8a4d --seed 512 --gap 0.035 --speed 0.875` there (a copy of the base script with tighter gaps). It writes every output beside itself, so running it from the skill folder fills the skill repo with wav files. Aim for 3.7-4.1 words/s; the locked voice reads fast, and above 4.2 w/s it starts dropping words.
 
 Tested failures, so you do not repeat them:
 - A **design** voice re-rolls the speaker on every generation (seen: 83-228 Hz within one script). Word-perfect ASR hides this, which is why `voice_check.py` exists.

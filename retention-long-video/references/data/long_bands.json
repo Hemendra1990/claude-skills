@@ -1,0 +1,344 @@
+{
+ "kids": {
+  "cuts_min": {
+   "label": "picture changes per minute",
+   "kind": "band",
+   "low": 12,
+   "med": 30.55,
+   "high": 20
+  },
+  "weakest_bin_cuts": {
+   "label": "changes per min in weakest stretch",
+   "kind": "min",
+   "low": 8,
+   "med": 23.0,
+   "high": 99
+  },
+  "longest_still": {
+   "label": "longest still moment s",
+   "kind": "max",
+   "low": 0,
+   "med": 7.25,
+   "high": 6
+  },
+  "change": {
+   "label": "picture change per frame",
+   "kind": "min",
+   "low": 5,
+   "med": 11.72,
+   "high": 99
+  },
+  "voiced_pct": {
+   "label": "% of runtime voiced",
+   "kind": "min",
+   "low": 85,
+   "med": 93.8,
+   "high": 100
+  },
+  "weakest_bin_voiced": {
+   "label": "voiced % in weakest stretch",
+   "kind": "min",
+   "low": 60,
+   "med": 54.0,
+   "high": 100
+  },
+  "pitch_var_st": {
+   "label": "pitch variety, semitones",
+   "kind": "min",
+   "low": 6.5,
+   "med": 7.02,
+   "high": 99
+  },
+  "voice_switch_min": {
+   "label": "voice changes per minute",
+   "kind": "min",
+   "low": 9,
+   "med": 12.2,
+   "high": 99
+  },
+  "sfx_min": {
+   "label": "sound hits per minute",
+   "kind": "min",
+   "low": 8,
+   "med": 9.4,
+   "high": 99
+  },
+  "lufs": {
+   "label": "loudness LUFS",
+   "kind": "band",
+   "low": -16,
+   "med": -14.45,
+   "high": -13
+  },
+  "lra": {
+   "label": "loudness range LU",
+   "kind": "max",
+   "low": 0,
+   "med": 4.45,
+   "high": 7
+  },
+  "sat": {
+   "label": "saturation",
+   "kind": "band",
+   "low": 0.36,
+   "med": 0.36,
+   "high": 0.56
+  },
+  "palette": {
+   "label": "colour richness",
+   "kind": "min",
+   "low": 3.6,
+   "med": 4.16,
+   "high": 99
+  },
+  "detail": {
+   "label": "surface detail at 240p",
+   "kind": "min",
+   "low": 50,
+   "med": 67.43,
+   "high": 999
+  },
+  "dur": {
+   "label": "duration s",
+   "kind": "band",
+   "low": 300,
+   "med": 625.35,
+   "high": 780
+  },
+  "first30": {
+   "label": "picture changes in first 30 s",
+   "kind": "min",
+   "low": 8,
+   "med": 16.0,
+   "high": 99
+  }
+ },
+ "family": {
+  "cuts_min": {
+   "label": "picture changes per minute",
+   "kind": "band",
+   "low": 15,
+   "med": 30.55,
+   "high": 26
+  },
+  "weakest_bin_cuts": {
+   "label": "changes per min in weakest stretch",
+   "kind": "min",
+   "low": 10,
+   "med": 23.0,
+   "high": 99
+  },
+  "longest_still": {
+   "label": "longest still moment s",
+   "kind": "max",
+   "low": 0,
+   "med": 7.25,
+   "high": 7
+  },
+  "change": {
+   "label": "picture change per frame",
+   "kind": "min",
+   "low": 6,
+   "med": 11.72,
+   "high": 99
+  },
+  "voiced_pct": {
+   "label": "% of runtime voiced",
+   "kind": "min",
+   "low": 85,
+   "med": 93.8,
+   "high": 100
+  },
+  "weakest_bin_voiced": {
+   "label": "voiced % in weakest stretch",
+   "kind": "min",
+   "low": 60,
+   "med": 54.0,
+   "high": 100
+  },
+  "pitch_var_st": {
+   "label": "pitch variety, semitones",
+   "kind": "min",
+   "low": 6.5,
+   "med": 7.02,
+   "high": 99
+  },
+  "voice_switch_min": {
+   "label": "voice changes per minute",
+   "kind": "min",
+   "low": 9,
+   "med": 12.2,
+   "high": 99
+  },
+  "sfx_min": {
+   "label": "sound hits per minute",
+   "kind": "min",
+   "low": 8,
+   "med": 9.4,
+   "high": 99
+  },
+  "lufs": {
+   "label": "loudness LUFS",
+   "kind": "band",
+   "low": -16,
+   "med": -14.45,
+   "high": -13
+  },
+  "lra": {
+   "label": "loudness range LU",
+   "kind": "max",
+   "low": 0,
+   "med": 4.45,
+   "high": 7
+  },
+  "sat": {
+   "label": "saturation",
+   "kind": "band",
+   "low": 0.36,
+   "med": 0.36,
+   "high": 0.56
+  },
+  "palette": {
+   "label": "colour richness",
+   "kind": "min",
+   "low": 3.6,
+   "med": 4.16,
+   "high": 99
+  },
+  "detail": {
+   "label": "surface detail at 240p",
+   "kind": "min",
+   "low": 50,
+   "med": 67.43,
+   "high": 999
+  },
+  "dur": {
+   "label": "duration s",
+   "kind": "band",
+   "low": 300,
+   "med": 625.35,
+   "high": 780
+  },
+  "first30": {
+   "label": "picture changes in first 30 s",
+   "kind": "min",
+   "low": 10,
+   "med": 16.0,
+   "high": 99
+  }
+ },
+ "general": {
+  "cuts_min": {
+   "label": "picture changes per minute",
+   "kind": "band",
+   "low": 20,
+   "med": 30.55,
+   "high": 36
+  },
+  "weakest_bin_cuts": {
+   "label": "changes per min in weakest stretch",
+   "kind": "min",
+   "low": 14,
+   "med": 23.0,
+   "high": 99
+  },
+  "longest_still": {
+   "label": "longest still moment s",
+   "kind": "max",
+   "low": 0,
+   "med": 7.25,
+   "high": 8
+  },
+  "change": {
+   "label": "picture change per frame",
+   "kind": "min",
+   "low": 7,
+   "med": 11.72,
+   "high": 99
+  },
+  "voiced_pct": {
+   "label": "% of runtime voiced",
+   "kind": "min",
+   "low": 88,
+   "med": 93.8,
+   "high": 100
+  },
+  "weakest_bin_voiced": {
+   "label": "voiced % in weakest stretch",
+   "kind": "min",
+   "low": 60,
+   "med": 54.0,
+   "high": 100
+  },
+  "pitch_var_st": {
+   "label": "pitch variety, semitones",
+   "kind": "min",
+   "low": 6.5,
+   "med": 7.02,
+   "high": 99
+  },
+  "voice_switch_min": {
+   "label": "voice changes per minute",
+   "kind": "min",
+   "low": 9,
+   "med": 12.2,
+   "high": 99
+  },
+  "sfx_min": {
+   "label": "sound hits per minute",
+   "kind": "min",
+   "low": 8,
+   "med": 9.4,
+   "high": 99
+  },
+  "lufs": {
+   "label": "loudness LUFS",
+   "kind": "band",
+   "low": -16,
+   "med": -14.45,
+   "high": -13
+  },
+  "lra": {
+   "label": "loudness range LU",
+   "kind": "max",
+   "low": 0,
+   "med": 4.45,
+   "high": 7
+  },
+  "sat": {
+   "label": "saturation",
+   "kind": "band",
+   "low": 0.36,
+   "med": 0.36,
+   "high": 0.56
+  },
+  "palette": {
+   "label": "colour richness",
+   "kind": "min",
+   "low": 3.6,
+   "med": 4.16,
+   "high": 99
+  },
+  "detail": {
+   "label": "surface detail at 240p",
+   "kind": "min",
+   "low": 50,
+   "med": 67.43,
+   "high": 999
+  },
+  "dur": {
+   "label": "duration s",
+   "kind": "band",
+   "low": 300,
+   "med": 625.35,
+   "high": 780
+  },
+  "first30": {
+   "label": "picture changes in first 30 s",
+   "kind": "min",
+   "low": 12,
+   "med": 16.0,
+   "high": 99
+  }
+ }
+}

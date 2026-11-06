@@ -6,6 +6,10 @@
 !cartoon-3d-short/**
 !retention-story-short/
 !retention-story-short/**
+!film-studio/
+!film-studio/**
+!retention-long-video/
+!retention-long-video/**
 __pycache__/
 *.pyc
 .DS_Store

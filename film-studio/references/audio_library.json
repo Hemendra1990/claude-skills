@@ -1,0 +1,5602 @@
+[
+{
+"name": "bloop",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/bloop.wav"
+},
+{
+"name": "boing",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/boing.wav"
+},
+{
+"name": "cheers",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/cheers.wav"
+},
+{
+"name": "chimes",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/chimes.wav"
+},
+{
+"name": "clang",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/clang.wav"
+},
+{
+"name": "cymbal",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/cymbal.wav"
+},
+{
+"name": "ding",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/ding.wav"
+},
+{
+"name": "glock",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/glock.wav"
+},
+{
+"name": "glug",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/glug.wav"
+},
+{
+"name": "party",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/party.wav"
+},
+{
+"name": "pop",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/pop.wav"
+},
+{
+"name": "scratch",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/scratch.wav"
+},
+{
+"name": "scrub",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/scrub.wav"
+},
+{
+"name": "splash",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/splash.wav"
+},
+{
+"name": "splat",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/splat.wav"
+},
+{
+"name": "squeak",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/squeak.wav"
+},
+{
+"name": "squelch",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/squelch.wav"
+},
+{
+"name": "squish",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/squish.wav"
+},
+{
+"name": "strum",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/strum.wav"
+},
+{
+"name": "swell",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/swell.wav"
+},
+{
+"name": "swoosh",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/swoosh.wav"
+},
+{
+"name": "tada",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/tada.wav"
+},
+{
+"name": "tick",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/tick.wav"
+},
+{
+"name": "whistle",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/whistle.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/whoosh.wav"
+},
+{
+"name": "yawn",
+"kind": "sfx",
+"film": "captain_bubbles",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/yawn.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 19.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 38.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 36.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 17.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 120.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 11.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 38.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 21.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/SC08.wav"
+},
+{
+"name": "bb_outro_tag",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/bb_outro_tag.wav"
+},
+{
+"name": "bb_theme_sting",
+"kind": "music",
+"film": "captain_bubbles",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/music/bb_theme_sting.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 19.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 38.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 36.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 17.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 120.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 11.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 38.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "captain_bubbles",
+"seconds": 21.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/ambience/SC08.wav"
+},
+{
+"name": "ball_bounce3",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.87,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/ball_bounce3.wav"
+},
+{
+"name": "ball_ding",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.63,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/ball_ding.wav"
+},
+{
+"name": "ball_kick",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.63,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/ball_kick.wav"
+},
+{
+"name": "ball_spin",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/ball_spin.wav"
+},
+{
+"name": "ball_tap3",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.96,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/ball_tap3.wav"
+},
+{
+"name": "ball_trap",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/ball_trap.wav"
+},
+{
+"name": "bicycle_bell",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.86,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/bicycle_bell.wav"
+},
+{
+"name": "bicycle_impact",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/bicycle_impact.wav"
+},
+{
+"name": "bicycle_race",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 6.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/bicycle_race.wav"
+},
+{
+"name": "bicycle_skid",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/bicycle_skid.wav"
+},
+{
+"name": "bicycle_whoosh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/bicycle_whoosh.wav"
+},
+{
+"name": "birds_morning",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/birds_morning.wav"
+},
+{
+"name": "boomerang_kick",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.95,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/boomerang_kick.wav"
+},
+{
+"name": "box_crash",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.97,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/box_crash.wav"
+},
+{
+"name": "broom",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/broom.wav"
+},
+{
+"name": "cartoon_spin",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/cartoon_spin.wav"
+},
+{
+"name": "chain_click",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.06,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/chain_click.wav"
+},
+{
+"name": "chest_open",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/chest_open.wav"
+},
+{
+"name": "chest_rattle",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.07,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/chest_rattle.wav"
+},
+{
+"name": "chest_set_down",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/chest_set_down.wav"
+},
+{
+"name": "cow_moo",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/cow_moo.wav"
+},
+{
+"name": "crowd_cheer",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.91,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/crowd_cheer.wav"
+},
+{
+"name": "crowd_cheer_small",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.94,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/crowd_cheer_small.wav"
+},
+{
+"name": "crowd_gasp",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.94,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/crowd_gasp.wav"
+},
+{
+"name": "crowd_murmur",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.93,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/crowd_murmur.wav"
+},
+{
+"name": "curtain_fall",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/curtain_fall.wav"
+},
+{
+"name": "curve_whoosh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/curve_whoosh.wav"
+},
+{
+"name": "dog_bark",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.23,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/dog_bark.wav"
+},
+{
+"name": "door_slam",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/door_slam.wav"
+},
+{
+"name": "duck_quack",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.61,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/duck_quack.wav"
+},
+{
+"name": "energy_charge",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/energy_charge.wav"
+},
+{
+"name": "fall_soft",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/fall_soft.wav"
+},
+{
+"name": "gate_creak",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/gate_creak.wav"
+},
+{
+"name": "goat_bleat",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/goat_bleat.wav"
+},
+{
+"name": "heavy_steps",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.23,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/heavy_steps.wav"
+},
+{
+"name": "hero_land",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/hero_land.wav"
+},
+{
+"name": "hero_rise",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 6.1,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/hero_rise.wav"
+},
+{
+"name": "hero_sting",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/hero_sting.wav"
+},
+{
+"name": "jeep_start",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/jeep_start.wav"
+},
+{
+"name": "key_lock",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.71,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/key_lock.wav"
+},
+{
+"name": "keys_jingle",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.48,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/keys_jingle.wav"
+},
+{
+"name": "kids_laugh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/kids_laugh.wav"
+},
+{
+"name": "latch_click",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.55,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/latch_click.wav"
+},
+{
+"name": "logo_sting",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/logo_sting.wav"
+},
+{
+"name": "office_hum",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.93,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/office_hum.wav"
+},
+{
+"name": "orbit_whoosh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/orbit_whoosh.wav"
+},
+{
+"name": "paper",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/paper.wav"
+},
+{
+"name": "pillar_ding",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.63,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/pillar_ding.wav"
+},
+{
+"name": "police_whistle",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/police_whistle.wav"
+},
+{
+"name": "power_shot",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/power_shot.wav"
+},
+{
+"name": "run_steps",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/run_steps.wav"
+},
+{
+"name": "sack_flop",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/sack_flop.wav"
+},
+{
+"name": "sky_streak",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/sky_streak.wav"
+},
+{
+"name": "spin_whoosh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/spin_whoosh.wav"
+},
+{
+"name": "staff_clack",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.55,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/staff_clack.wav"
+},
+{
+"name": "staff_roll",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 1.65,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/staff_roll.wav"
+},
+{
+"name": "staff_thud",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/staff_thud.wav"
+},
+{
+"name": "stick_clatter",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.82,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/stick_clatter.wav"
+},
+{
+"name": "tension_tick",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/tension_tick.wav"
+},
+{
+"name": "thunder_boom",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/thunder_boom.wav"
+},
+{
+"name": "thunder_kick",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.62,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/thunder_kick.wav"
+},
+{
+"name": "villain_laugh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/villain_laugh.wav"
+},
+{
+"name": "villain_sting",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/villain_sting.wav"
+},
+{
+"name": "water_pour",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 6.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/water_pour.wav"
+},
+{
+"name": "whistle3",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 4.35,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/whistle3.wav"
+},
+{
+"name": "whistle_echo",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 3.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/whistle_echo.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 0.45,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/whoosh.wav"
+},
+{
+"name": "wind_gust",
+"kind": "sfx",
+"film": "kevit_football_e01",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/wind_gust.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 48.35,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 70.79,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 46.73,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 32.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 78.34,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 36.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 64.45,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 96.01,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 43.49,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "kevit_football_e01",
+"seconds": 31.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/music/SC10.wav"
+},
+{
+"name": "birds",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/birds.wav"
+},
+{
+"name": "block_pop",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/block_pop.wav"
+},
+{
+"name": "boing",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/boing.wav"
+},
+{
+"name": "bubble_trap",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/bubble_trap.wav"
+},
+{
+"name": "chain",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/chain.wav"
+},
+{
+"name": "chain_snap",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/chain_snap.wav"
+},
+{
+"name": "cheers",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/cheers.wav"
+},
+{
+"name": "chime",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/chime.wav"
+},
+{
+"name": "click",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/click.wav"
+},
+{
+"name": "coin",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/coin.wav"
+},
+{
+"name": "coins",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/coins.wav"
+},
+{
+"name": "crystal_cage",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/crystal_cage.wav"
+},
+{
+"name": "crystal_ring",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/crystal_ring.wav"
+},
+{
+"name": "dash",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/dash.wav"
+},
+{
+"name": "deflate",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/deflate.wav"
+},
+{
+"name": "drone_hit",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/drone_hit.wav"
+},
+{
+"name": "echo",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/echo.wav"
+},
+{
+"name": "fireworks",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/fireworks.wav"
+},
+{
+"name": "footsteps",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/footsteps.wav"
+},
+{
+"name": "gate_rattle",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/gate_rattle.wav"
+},
+{
+"name": "gate_slam",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/gate_slam.wav"
+},
+{
+"name": "glass_shatter",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/glass_shatter.wav"
+},
+{
+"name": "laugh_echo",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/laugh_echo.wav"
+},
+{
+"name": "lights_out",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/lights_out.wav"
+},
+{
+"name": "mask_clatter",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/mask_clatter.wav"
+},
+{
+"name": "mask_swap",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/mask_swap.wav"
+},
+{
+"name": "pop",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/pop.wav"
+},
+{
+"name": "portal",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/portal.wav"
+},
+{
+"name": "rumble",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/rumble.wav"
+},
+{
+"name": "shimmer",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/shimmer.wav"
+},
+{
+"name": "skid",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/skid.wav"
+},
+{
+"name": "slow_clap",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 4.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/slow_clap.wav"
+},
+{
+"name": "sparkle",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/sparkle.wav"
+},
+{
+"name": "swell",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/swell.wav"
+},
+{
+"name": "switch",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 0.35,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/switch.wav"
+},
+{
+"name": "thud",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/thud.wav"
+},
+{
+"name": "thunder_stomp",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/thunder_stomp.wav"
+},
+{
+"name": "title_hit",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/title_hit.wav"
+},
+{
+"name": "twinkle",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/twinkle.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/whoosh.wav"
+},
+{
+"name": "wind",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/wind.wav"
+},
+{
+"name": "wind_chimes",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/wind_chimes.wav"
+},
+{
+"name": "zipline",
+"kind": "sfx",
+"film": "kevit_pixelpur",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/sfx/zipline.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 122.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 7.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 50.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 27.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 85.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 66.25,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 62.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 75.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 85.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 25.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "music",
+"film": "kevit_pixelpur",
+"seconds": 37.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/music/SC11.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 90.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 7.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 50.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 30.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 80.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 65.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 65.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 70.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 78.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 30.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "ambience",
+"film": "kevit_pixelpur",
+"seconds": 35.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_pixelpur/audio/ambience/SC11.wav"
+},
+{
+"name": "ball_kick",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/ball_kick.wav"
+},
+{
+"name": "birds",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/birds.wav"
+},
+{
+"name": "clinic_beep",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/clinic_beep.wav"
+},
+{
+"name": "demon_appear",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/demon_appear.wav"
+},
+{
+"name": "demon_grow",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/demon_grow.wav"
+},
+{
+"name": "demon_pop",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/demon_pop.wav"
+},
+{
+"name": "divine_chime",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/divine_chime.wav"
+},
+{
+"name": "door_open",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/door_open.wav"
+},
+{
+"name": "door_slide",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/door_slide.wav"
+},
+{
+"name": "footsteps_indoor",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/footsteps_indoor.wav"
+},
+{
+"name": "footsteps_outdoor",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/footsteps_outdoor.wav"
+},
+{
+"name": "hug",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/hug.wav"
+},
+{
+"name": "kids_laugh",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/kids_laugh.wav"
+},
+{
+"name": "magic_dissolve",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/magic_dissolve.wav"
+},
+{
+"name": "magic_drain",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/magic_drain.wav"
+},
+{
+"name": "magic_whoosh",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/magic_whoosh.wav"
+},
+{
+"name": "page_turn",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/page_turn.wav"
+},
+{
+"name": "phone_handle",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/phone_handle.wav"
+},
+{
+"name": "phone_ping",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/phone_ping.wav"
+},
+{
+"name": "sparkle",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/sparkle.wav"
+},
+{
+"name": "toy_car",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/toy_car.wav"
+},
+{
+"name": "toy_rattle",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 1.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/toy_rattle.wav"
+},
+{
+"name": "tv_static",
+"kind": "sfx",
+"film": "kevit_screen_demons",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/tv_static.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC13.wav"
+},
+{
+"name": "SC14",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC14.wav"
+},
+{
+"name": "SC15",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC15.wav"
+},
+{
+"name": "SC16",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC16.wav"
+},
+{
+"name": "SC17",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC17.wav"
+},
+{
+"name": "SC18",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC18.wav"
+},
+{
+"name": "SC19",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC19.wav"
+},
+{
+"name": "SC20",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/SC20.wav"
+},
+{
+"name": "stinger_demon_reveal",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/stinger_demon_reveal.wav"
+},
+{
+"name": "stinger_moral",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/stinger_moral.wav"
+},
+{
+"name": "stinger_vision_clear",
+"kind": "music",
+"film": "kevit_screen_demons",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/music/stinger_vision_clear.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC13.wav"
+},
+{
+"name": "SC14",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC14.wav"
+},
+{
+"name": "SC15",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC15.wav"
+},
+{
+"name": "SC16",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC16.wav"
+},
+{
+"name": "SC17",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC17.wav"
+},
+{
+"name": "SC18",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC18.wav"
+},
+{
+"name": "SC19",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC19.wav"
+},
+{
+"name": "SC20",
+"kind": "ambience",
+"film": "kevit_screen_demons",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/ambience/SC20.wav"
+},
+{
+"name": "alarm_ring",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/alarm_ring.wav"
+},
+{
+"name": "bag_drop",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bag_drop.wav"
+},
+{
+"name": "ball_bounce",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/ball_bounce.wav"
+},
+{
+"name": "ball_kick",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/ball_kick.wav"
+},
+{
+"name": "bed_bounce",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bed_bounce.wav"
+},
+{
+"name": "bed_creak",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bed_creak.wav"
+},
+{
+"name": "bench_sit",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bench_sit.wav"
+},
+{
+"name": "birds_morning",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/birds_morning.wav"
+},
+{
+"name": "blanket_rustle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/blanket_rustle.wav"
+},
+{
+"name": "blanket_tuck",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/blanket_tuck.wav"
+},
+{
+"name": "blanket_whoosh",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/blanket_whoosh.wav"
+},
+{
+"name": "brushing",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/brushing.wav"
+},
+{
+"name": "brushing_hard",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/brushing_hard.wav"
+},
+{
+"name": "bus_door_hiss",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bus_door_hiss.wav"
+},
+{
+"name": "bus_horn",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bus_horn.wav"
+},
+{
+"name": "bus_idle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/bus_idle.wav"
+},
+{
+"name": "chalk_tap",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/chalk_tap.wav"
+},
+{
+"name": "chalk_write",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/chalk_write.wav"
+},
+{
+"name": "class_chatter",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/class_chatter.wav"
+},
+{
+"name": "crayon_scribble",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/crayon_scribble.wav"
+},
+{
+"name": "crayons_rattle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/crayons_rattle.wav"
+},
+{
+"name": "cup_clink",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/cup_clink.wav"
+},
+{
+"name": "curtain_breeze",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/curtain_breeze.wav"
+},
+{
+"name": "curtain_open",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/curtain_open.wav"
+},
+{
+"name": "door_close",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.1,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/door_close.wav"
+},
+{
+"name": "door_knock",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/door_knock.wav"
+},
+{
+"name": "door_open",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/door_open.wav"
+},
+{
+"name": "footsteps_adult",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_adult.wav"
+},
+{
+"name": "footsteps_kid",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_kid.wav"
+},
+{
+"name": "footsteps_kid_indoor",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_kid_indoor.wav"
+},
+{
+"name": "footsteps_kid_run",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_kid_run.wav"
+},
+{
+"name": "footsteps_kid_run_indoor",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_kid_run_indoor.wav"
+},
+{
+"name": "footsteps_kid_slow",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 4.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_kid_slow.wav"
+},
+{
+"name": "glass_set_down",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/glass_set_down.wav"
+},
+{
+"name": "gulp",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/gulp.wav"
+},
+{
+"name": "hair_ruffle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/hair_ruffle.wav"
+},
+{
+"name": "hand_up_whoosh",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/hand_up_whoosh.wav"
+},
+{
+"name": "handshake",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/handshake.wav"
+},
+{
+"name": "heartbeat_soft",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/heartbeat_soft.wav"
+},
+{
+"name": "high_five",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/high_five.wav"
+},
+{
+"name": "hug_cloth",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/hug_cloth.wav"
+},
+{
+"name": "jump_land_kid",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/jump_land_kid.wav"
+},
+{
+"name": "kid_giggle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/kid_giggle.wav"
+},
+{
+"name": "kids_cheer",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/kids_cheer.wav"
+},
+{
+"name": "kids_giggle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/kids_giggle.wav"
+},
+{
+"name": "kids_laugh",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/kids_laugh.wav"
+},
+{
+"name": "kids_laugh_mock",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/kids_laugh_mock.wav"
+},
+{
+"name": "kiss",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/kiss.wav"
+},
+{
+"name": "lamp_click",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/lamp_click.wav"
+},
+{
+"name": "leaves_rustle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/leaves_rustle.wav"
+},
+{
+"name": "net_swish",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/net_swish.wav"
+},
+{
+"name": "page_turn",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/page_turn.wav"
+},
+{
+"name": "pencil_write",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/pencil_write.wav"
+},
+{
+"name": "rinse_spit",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/rinse_spit.wav"
+},
+{
+"name": "school_bell",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/school_bell.wav"
+},
+{
+"name": "shoe_tie",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/shoe_tie.wav"
+},
+{
+"name": "sniffle",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/sniffle.wav"
+},
+{
+"name": "sob_kid",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/sob_kid.wav"
+},
+{
+"name": "spoon",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/spoon.wav"
+},
+{
+"name": "tap_drip",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/tap_drip.wav"
+},
+{
+"name": "tap_off",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/tap_off.wav"
+},
+{
+"name": "tap_on",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/tap_on.wav"
+},
+{
+"name": "tap_run",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/tap_run.wav"
+},
+{
+"name": "tiffin_open",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/tiffin_open.wav"
+},
+{
+"name": "title_shimmer",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/title_shimmer.wav"
+},
+{
+"name": "wind_soft",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 6.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/wind_soft.wav"
+},
+{
+"name": "zip",
+"kind": "sfx",
+"film": "more_than_a_smile",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/zip.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 33.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 27.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 24.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 42.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 73.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 118.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 34.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 80.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 29.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 56.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 28.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 20.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "music",
+"film": "more_than_a_smile",
+"seconds": 78.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC13.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 30.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 26.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 23.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 41.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 68.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 120.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 34.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 77.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 30.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 63.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 27.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 19.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "ambience",
+"film": "more_than_a_smile",
+"seconds": 82.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/ambience/SC13.wav"
+},
+{
+"name": "axe_thud",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/axe_thud.wav"
+},
+{
+"name": "bamboo_knock",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/bamboo_knock.wav"
+},
+{
+"name": "bamboo_moan",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/bamboo_moan.wav"
+},
+{
+"name": "bamboo_whistle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/bamboo_whistle.wav"
+},
+{
+"name": "birds_chirp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/birds_chirp.wav"
+},
+{
+"name": "birds_stop",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/birds_stop.wav"
+},
+{
+"name": "branch_crack",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/branch_crack.wav"
+},
+{
+"name": "branch_rustle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/branch_rustle.wav"
+},
+{
+"name": "branch_snap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/branch_snap.wav"
+},
+{
+"name": "bush_rustle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/bush_rustle.wav"
+},
+{
+"name": "cart_creak",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/cart_creak.wav"
+},
+{
+"name": "cloth_flap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/cloth_flap.wav"
+},
+{
+"name": "cloth_rip",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/cloth_rip.wav"
+},
+{
+"name": "cloth_tie",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/cloth_tie.wav"
+},
+{
+"name": "crickets",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crickets.wav"
+},
+{
+"name": "crickets_start",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 5.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crickets_start.wav"
+},
+{
+"name": "crickets_swell",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 6.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crickets_swell.wav"
+},
+{
+"name": "crow_caw",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crow_caw.wav"
+},
+{
+"name": "crowd_cheer",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.02,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_cheer.wav"
+},
+{
+"name": "crowd_cheer_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_cheer_synth.wav"
+},
+{
+"name": "crowd_cheer_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_cheer_v1_synth.wav"
+},
+{
+"name": "crowd_cheer_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_cheer_v2_synth.wav"
+},
+{
+"name": "crowd_gasp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.09,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_gasp.wav"
+},
+{
+"name": "crowd_gasp_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_gasp_synth.wav"
+},
+{
+"name": "crowd_gasp_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_gasp_v1_synth.wav"
+},
+{
+"name": "crowd_gasp_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_gasp_v2_synth.wav"
+},
+{
+"name": "crowd_laugh",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.49,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_laugh.wav"
+},
+{
+"name": "crowd_laugh_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_laugh_synth.wav"
+},
+{
+"name": "crowd_laugh_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_laugh_v1_synth.wav"
+},
+{
+"name": "crowd_laugh_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_laugh_v2_synth.wav"
+},
+{
+"name": "crowd_murmur",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_murmur.wav"
+},
+{
+"name": "dawn_chorus",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 6.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/dawn_chorus.wav"
+},
+{
+"name": "deer_hoof",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/deer_hoof.wav"
+},
+{
+"name": "dig_soil",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/dig_soil.wav"
+},
+{
+"name": "elephant_rumble_soft",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/elephant_rumble_soft.wav"
+},
+{
+"name": "elephant_steps",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/elephant_steps.wav"
+},
+{
+"name": "elephant_trumpet",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/elephant_trumpet.wav"
+},
+{
+"name": "eyes_blink",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/eyes_blink.wav"
+},
+{
+"name": "fawn_bleat",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/fawn_bleat.wav"
+},
+{
+"name": "finger_tick",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/finger_tick.wav"
+},
+{
+"name": "firefly_swell",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/firefly_swell.wav"
+},
+{
+"name": "firefly_twinkle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/firefly_twinkle.wav"
+},
+{
+"name": "footsteps_group",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_group.wav"
+},
+{
+"name": "footsteps_heavy",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_heavy.wav"
+},
+{
+"name": "footsteps_leaves",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_leaves.wav"
+},
+{
+"name": "footsteps_mud",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_mud.wav"
+},
+{
+"name": "footsteps_run",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_run.wav"
+},
+{
+"name": "footsteps_run_kids",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_run_kids.wav"
+},
+{
+"name": "footsteps_soft",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/footsteps_soft.wav"
+},
+{
+"name": "ghost_moan",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/ghost_moan.wav"
+},
+{
+"name": "ground_rumble",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/ground_rumble.wav"
+},
+{
+"name": "gulp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/gulp.wav"
+},
+{
+"name": "handcuff_click",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/handcuff_click.wav"
+},
+{
+"name": "hoof_stamp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/hoof_stamp.wav"
+},
+{
+"name": "hug_cloth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/hug_cloth.wav"
+},
+{
+"name": "jungle_birds",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/jungle_birds.wav"
+},
+{
+"name": "kid_gasp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.72,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kid_gasp.wav"
+},
+{
+"name": "kid_gasp_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kid_gasp_synth.wav"
+},
+{
+"name": "kid_gasp_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kid_gasp_v1_synth.wav"
+},
+{
+"name": "kid_gasp_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kid_gasp_v2_synth.wav"
+},
+{
+"name": "kids_cheer",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.16,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_cheer.wav"
+},
+{
+"name": "kids_cheer_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_cheer_synth.wav"
+},
+{
+"name": "kids_cheer_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_cheer_v1_synth.wav"
+},
+{
+"name": "kids_cheer_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_cheer_v2_synth.wav"
+},
+{
+"name": "kids_gasp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.77,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_gasp.wav"
+},
+{
+"name": "kids_gasp_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_gasp_synth.wav"
+},
+{
+"name": "kids_gasp_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_gasp_v1_synth.wav"
+},
+{
+"name": "kids_gasp_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_gasp_v2_synth.wav"
+},
+{
+"name": "kids_giggle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.52,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_giggle.wav"
+},
+{
+"name": "kids_giggle_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_giggle_synth.wav"
+},
+{
+"name": "kids_giggle_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_giggle_v1_synth.wav"
+},
+{
+"name": "kids_giggle_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/kids_giggle_v2_synth.wav"
+},
+{
+"name": "lantern_clank",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/lantern_clank.wav"
+},
+{
+"name": "lantern_creak",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/lantern_creak.wav"
+},
+{
+"name": "leaves_shake",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/leaves_shake.wav"
+},
+{
+"name": "magic_chime",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/magic_chime.wav"
+},
+{
+"name": "monkey_chatter",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/monkey_chatter.wav"
+},
+{
+"name": "monkey_laugh",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/monkey_laugh.wav"
+},
+{
+"name": "monkey_troop",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/monkey_troop.wav"
+},
+{
+"name": "moral_swell",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/moral_swell.wav"
+},
+{
+"name": "mud_splash",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/mud_splash.wav"
+},
+{
+"name": "mud_squelch",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/mud_squelch.wav"
+},
+{
+"name": "munch",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/munch.wav"
+},
+{
+"name": "owl_hoot",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/owl_hoot.wav"
+},
+{
+"name": "owl_screech",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/owl_screech.wav"
+},
+{
+"name": "peacock_call",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/peacock_call.wav"
+},
+{
+"name": "peacock_scream",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/peacock_scream.wav"
+},
+{
+"name": "rooster",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/rooster.wav"
+},
+{
+"name": "saw_rasp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/saw_rasp.wav"
+},
+{
+"name": "saw_stop",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/saw_stop.wav"
+},
+{
+"name": "sheet_flap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/sheet_flap.wav"
+},
+{
+"name": "snatch_whoosh",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/snatch_whoosh.wav"
+},
+{
+"name": "sniff",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.1,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/sniff.wav"
+},
+{
+"name": "stick_tap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/stick_tap.wav"
+},
+{
+"name": "stomp",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/stomp.wav"
+},
+{
+"name": "thieves_cackle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_cackle.wav"
+},
+{
+"name": "thieves_cackle_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_cackle_synth.wav"
+},
+{
+"name": "thieves_cackle_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_cackle_v1_synth.wav"
+},
+{
+"name": "thieves_cackle_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_cackle_v2_synth.wav"
+},
+{
+"name": "thieves_scream",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.74,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_scream.wav"
+},
+{
+"name": "thieves_scream_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_scream_synth.wav"
+},
+{
+"name": "thieves_scream_v1_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_scream_v1_synth.wav"
+},
+{
+"name": "thieves_scream_v2_synth",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/thieves_scream_v2_synth.wav"
+},
+{
+"name": "title_hit",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/title_hit.wav"
+},
+{
+"name": "title_shimmer",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/title_shimmer.wav"
+},
+{
+"name": "torch_crackle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/torch_crackle.wav"
+},
+{
+"name": "torch_ignite",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/torch_ignite.wav"
+},
+{
+"name": "tree_creak",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/tree_creak.wav"
+},
+{
+"name": "trip",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/trip.wav"
+},
+{
+"name": "twig_snap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/twig_snap.wav"
+},
+{
+"name": "whoosh_arms",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/whoosh_arms.wav"
+},
+{
+"name": "wind_gust",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/wind_gust.wav"
+},
+{
+"name": "wind_low",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 7.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/wind_low.wav"
+},
+{
+"name": "wing_flap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/wing_flap.wav"
+},
+{
+"name": "wire_rattle",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/wire_rattle.wav"
+},
+{
+"name": "wire_twang",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/wire_twang.wav"
+},
+{
+"name": "wood_tap",
+"kind": "sfx",
+"film": "ramu_jungle",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/wood_tap.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 35.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 28.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 27.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 31.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 30.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 26.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 26.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 34.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 13.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 44.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 22.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 27.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 30.08,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC13.wav"
+},
+{
+"name": "SC14",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 24.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC14.wav"
+},
+{
+"name": "SC15",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 32.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC15.wav"
+},
+{
+"name": "SC16",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 21.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC16.wav"
+},
+{
+"name": "SC17",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 29.83,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC17.wav"
+},
+{
+"name": "SC18",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 15.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/SC18.wav"
+},
+{
+"name": "title_sting",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/title_sting.wav"
+},
+{
+"name": "trumpet_sting",
+"kind": "music",
+"film": "ramu_jungle",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/music/trumpet_sting.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 36.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 33.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 31.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 36.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 33.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 28.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 28.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 36.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 14.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 47.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 25.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 27.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 34.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC13.wav"
+},
+{
+"name": "SC14",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 25.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC14.wav"
+},
+{
+"name": "SC15",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 34.08,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC15.wav"
+},
+{
+"name": "SC16",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 21.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC16.wav"
+},
+{
+"name": "SC17",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 37.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC17.wav"
+},
+{
+"name": "SC18",
+"kind": "ambience",
+"film": "ramu_jungle",
+"seconds": 15.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC18.wav"
+},
+{
+"name": "birds",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 2.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/birds.wav"
+},
+{
+"name": "cheer",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/cheer.wav"
+},
+{
+"name": "clank",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/clank.wav"
+},
+{
+"name": "cow_moo",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/cow_moo.wav"
+},
+{
+"name": "crowd_murmur",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/crowd_murmur.wav"
+},
+{
+"name": "footsteps_dirt",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 4.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/footsteps_dirt.wav"
+},
+{
+"name": "lightning_crack",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/lightning_crack.wav"
+},
+{
+"name": "owl",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/owl.wav"
+},
+{
+"name": "pump_engine",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 8.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/pump_engine.wav"
+},
+{
+"name": "pump_engine_loop",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/pump_engine_loop.wav"
+},
+{
+"name": "pump_squeak",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/pump_squeak.wav"
+},
+{
+"name": "rain",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 6.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav"
+},
+{
+"name": "rise_chime",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 4.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rise_chime.wav"
+},
+{
+"name": "shimmer",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/shimmer.wav"
+},
+{
+"name": "splash",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/splash.wav"
+},
+{
+"name": "swirl",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/swirl.wav"
+},
+{
+"name": "thunder",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 7.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/thunder.wav"
+},
+{
+"name": "water_fill",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 6.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/water_fill.wav"
+},
+{
+"name": "water_gush",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/water_gush.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/whoosh.wav"
+},
+{
+"name": "wind",
+"kind": "sfx",
+"film": "ramu_pond",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/wind.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 60.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 40.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 60.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/SC10.wav"
+},
+{
+"name": "stinger_devi_reveal",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/stinger_devi_reveal.wav"
+},
+{
+"name": "stinger_lightning",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/stinger_lightning.wav"
+},
+{
+"name": "stinger_moral",
+"kind": "music",
+"film": "ramu_pond",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/music/stinger_moral.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 60.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 40.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 60.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "ambience",
+"film": "ramu_pond",
+"seconds": 20.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC10.wav"
+},
+{
+"name": "birds",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 59.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/birds.wav"
+},
+{
+"name": "boing",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/boing.wav"
+},
+{
+"name": "bounce",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.25,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/bounce.wav"
+},
+{
+"name": "clack",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.15,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/clack.wav"
+},
+{
+"name": "clatter",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/clatter.wav"
+},
+{
+"name": "crack",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/crack.wav"
+},
+{
+"name": "poof",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/poof.wav"
+},
+{
+"name": "steps_2s",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/steps_2s.wav"
+},
+{
+"name": "steps_4s",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/steps_4s.wav"
+},
+{
+"name": "steps_fast",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/steps_fast.wav"
+},
+{
+"name": "tock",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/tock.wav"
+},
+{
+"name": "whistle",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/whistle.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/whoosh.wav"
+},
+{
+"name": "whoosh_slow",
+"kind": "sfx",
+"film": "village_play",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/village_play/audio/sfx/whoosh_slow.wav"
+},
+{
+"name": "alive_stamp_rhythm",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/alive_stamp_rhythm.wav"
+},
+{
+"name": "alive_stamp_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/alive_stamp_thud.wav"
+},
+{
+"name": "applause_big",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/applause_big.wav"
+},
+{
+"name": "badge_in_palm",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/badge_in_palm.wav"
+},
+{
+"name": "badge_on_notebook",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/badge_on_notebook.wav"
+},
+{
+"name": "badge_pin",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/badge_pin.wav"
+},
+{
+"name": "badge_scrape_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.9,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/badge_scrape_soft.wav"
+},
+{
+"name": "badge_tap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.27,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/badge_tap.wav"
+},
+{
+"name": "bansi_delighted_wheeze",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/bansi_delighted_wheeze.wav"
+},
+{
+"name": "bare_feet_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/bare_feet_soft.wav"
+},
+{
+"name": "bat_crack",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/bat_crack.wav"
+},
+{
+"name": "board_creak_wind",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/board_creak_wind.wav"
+},
+{
+"name": "book_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/book_creak.wav"
+},
+{
+"name": "book_lift",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/book_lift.wav"
+},
+{
+"name": "book_shut_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.25,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/book_shut_soft.wav"
+},
+{
+"name": "booth_bell",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/booth_bell.wav"
+},
+{
+"name": "boots_arrive",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/boots_arrive.wav"
+},
+{
+"name": "boots_away",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/boots_away.wav"
+},
+{
+"name": "boots_step",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/boots_step.wav"
+},
+{
+"name": "boots_stop",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/boots_stop.wav"
+},
+{
+"name": "box_lid",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/box_lid.wav"
+},
+{
+"name": "buffalo_hooves",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/buffalo_hooves.wav"
+},
+{
+"name": "buffalo_huff",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/buffalo_huff.wav"
+},
+{
+"name": "buffalo_munch",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/buffalo_munch.wav"
+},
+{
+"name": "buffalo_swallow",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/buffalo_swallow.wav"
+},
+{
+"name": "calendar_riffle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.1,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/calendar_riffle.wav"
+},
+{
+"name": "calendar_rip",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/calendar_rip.wav"
+},
+{
+"name": "cap_off",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cap_off.wav"
+},
+{
+"name": "card_reader_buzz",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.45,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/card_reader_buzz.wav"
+},
+{
+"name": "chain_clink",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.7,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/chain_clink.wav"
+},
+{
+"name": "chair_scrape",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/chair_scrape.wav"
+},
+{
+"name": "chair_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.7,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/chair_soft.wav"
+},
+{
+"name": "chalk_on_board",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/chalk_on_board.wav"
+},
+{
+"name": "chalk_on_wall",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/chalk_on_wall.wav"
+},
+{
+"name": "chalk_on_wood",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/chalk_on_wood.wav"
+},
+{
+"name": "cheer_drops_away",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cheer_drops_away.wav"
+},
+{
+"name": "cheer_rising",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cheer_rising.wav"
+},
+{
+"name": "clock_run_to_noon",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 45.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/clock_run_to_noon.wav"
+},
+{
+"name": "clock_tick_far",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 4.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/clock_tick_far.wav"
+},
+{
+"name": "clock_tick_flat",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 8.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/clock_tick_flat.wav"
+},
+{
+"name": "clock_tick_loud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 4.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/clock_tick_loud.wav"
+},
+{
+"name": "clock_tick_office",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 4.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/clock_tick_office.wav"
+},
+{
+"name": "cloth_flap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.7,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cloth_flap.wav"
+},
+{
+"name": "cloth_flick",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.22,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cloth_flick.wav"
+},
+{
+"name": "cloth_touch_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cloth_touch_soft.wav"
+},
+{
+"name": "cloth_unpin",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cloth_unpin.wav"
+},
+{
+"name": "coat_tug",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.25,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/coat_tug.wav"
+},
+{
+"name": "coin_on_desk",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/coin_on_desk.wav"
+},
+{
+"name": "comic_stamp_end",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/comic_stamp_end.wav"
+},
+{
+"name": "crickets",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 7.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crickets.wav"
+},
+{
+"name": "crickets_far",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crickets_far.wav"
+},
+{
+"name": "crowd_cheer_small",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_cheer_small.wav"
+},
+{
+"name": "crowd_friendly_murmur",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_friendly_murmur.wav"
+},
+{
+"name": "crowd_gasp_joy",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_gasp_joy.wav"
+},
+{
+"name": "crowd_hush",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_hush.wav"
+},
+{
+"name": "crowd_rise",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_rise.wav"
+},
+{
+"name": "crowd_rising_cheer",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 6.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_rising_cheer.wav"
+},
+{
+"name": "crowd_roar",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_roar.wav"
+},
+{
+"name": "crowd_roar_biggest",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/crowd_roar_biggest.wav"
+},
+{
+"name": "cup_rattle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/cup_rattle.wav"
+},
+{
+"name": "deceased_stamp_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/deceased_stamp_thud.wav"
+},
+{
+"name": "desk_down",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/desk_down.wav"
+},
+{
+"name": "desk_scrape",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/desk_scrape.wav"
+},
+{
+"name": "door_creak_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.9,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/door_creak_soft.wav"
+},
+{
+"name": "door_open",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.1,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/door_open.wav"
+},
+{
+"name": "drawer_slide",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.9,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/drawer_slide.wav"
+},
+{
+"name": "drum_hit",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.9,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/drum_hit.wav"
+},
+{
+"name": "dry_wind",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/dry_wind.wav"
+},
+{
+"name": "dust_puff",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/dust_puff.wav"
+},
+{
+"name": "ear_flick",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/ear_flick.wav"
+},
+{
+"name": "empty_hands_tiny_note",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/empty_hands_tiny_note.wav"
+},
+{
+"name": "envelope_seal",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/envelope_seal.wav"
+},
+{
+"name": "envelope_tear",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/envelope_tear.wav"
+},
+{
+"name": "fans_spin_up",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/fans_spin_up.wav"
+},
+{
+"name": "file_on_desk",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/file_on_desk.wav"
+},
+{
+"name": "finger_tap_paper",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/finger_tap_paper.wav"
+},
+{
+"name": "finger_tick",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/finger_tick.wav"
+},
+{
+"name": "flag_flutter",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/flag_flutter.wav"
+},
+{
+"name": "flag_snap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/flag_snap.wav"
+},
+{
+"name": "footsteps",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/footsteps.wav"
+},
+{
+"name": "footsteps_records_floor",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/footsteps_records_floor.wav"
+},
+{
+"name": "footsteps_road",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.1,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/footsteps_road.wav"
+},
+{
+"name": "forty_caps_sync",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/forty_caps_sync.wav"
+},
+{
+"name": "gate_click",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.15,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/gate_click.wav"
+},
+{
+"name": "gate_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.1,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/gate_creak.wav"
+},
+{
+"name": "gentle_rain_on_files",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/gentle_rain_on_files.wav"
+},
+{
+"name": "glass_hum_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 6.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/glass_hum_soft.wav"
+},
+{
+"name": "glass_tap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/glass_tap.wav"
+},
+{
+"name": "golf_ball_plop",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/golf_ball_plop.wav"
+},
+{
+"name": "golf_cart_horn",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/golf_cart_horn.wav"
+},
+{
+"name": "gulab_boots",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/gulab_boots.wav"
+},
+{
+"name": "hand_clasp_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/hand_clasp_soft.wav"
+},
+{
+"name": "hand_grab",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/hand_grab.wav"
+},
+{
+"name": "hands_on_desk",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/hands_on_desk.wav"
+},
+{
+"name": "heartbeat_low",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/heartbeat_low.wav"
+},
+{
+"name": "heartbeat_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/heartbeat_soft.wav"
+},
+{
+"name": "hen_cluck_far",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.1,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/hen_cluck_far.wav"
+},
+{
+"name": "huge_stamp_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/huge_stamp_thud.wav"
+},
+{
+"name": "ink_dab",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/ink_dab.wav"
+},
+{
+"name": "ink_squelch",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/ink_squelch.wav"
+},
+{
+"name": "ladle_scoop",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/ladle_scoop.wav"
+},
+{
+"name": "lamp_flare_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/lamp_flare_soft.wav"
+},
+{
+"name": "lamp_hiss",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 6.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/lamp_hiss.wav"
+},
+{
+"name": "lantern_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/lantern_creak.wav"
+},
+{
+"name": "lid_lift",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/lid_lift.wav"
+},
+{
+"name": "low_string_note",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/low_string_note.wav"
+},
+{
+"name": "march_feet",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 6.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/march_feet.wav"
+},
+{
+"name": "march_feet_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/march_feet_soft.wav"
+},
+{
+"name": "megaphone_crackle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.28,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/megaphone_crackle.wav"
+},
+{
+"name": "megaphone_down",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/megaphone_down.wav"
+},
+{
+"name": "noon_bell_decay",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 7.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/noon_bell_decay.wav"
+},
+{
+"name": "noon_bell_ring",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 9.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/noon_bell_ring.wav"
+},
+{
+"name": "page_flick",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/page_flick.wav"
+},
+{
+"name": "page_lift",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.45,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/page_lift.wav"
+},
+{
+"name": "page_turn",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/page_turn.wav"
+},
+{
+"name": "page_turn_loud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/page_turn_loud.wav"
+},
+{
+"name": "paint_brush_tap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paint_brush_tap.wav"
+},
+{
+"name": "panting",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/panting.wav"
+},
+{
+"name": "paper_flap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.35,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_flap.wav"
+},
+{
+"name": "paper_flap_small",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.22,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_flap_small.wav"
+},
+{
+"name": "paper_flurry",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_flurry.wav"
+},
+{
+"name": "paper_fold_slow",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_fold_slow.wav"
+},
+{
+"name": "paper_lay",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_lay.wav"
+},
+{
+"name": "paper_lift",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_lift.wav"
+},
+{
+"name": "paper_rustle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.9,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_rustle.wav"
+},
+{
+"name": "paper_slap_glass",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_slap_glass.wav"
+},
+{
+"name": "paper_slide",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_slide.wav"
+},
+{
+"name": "paper_slide_quiet",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_slide_quiet.wav"
+},
+{
+"name": "paper_snatch",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.25,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_snatch.wav"
+},
+{
+"name": "paper_tear_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.22,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/paper_tear_soft.wav"
+},
+{
+"name": "papers_rustle_312",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/papers_rustle_312.wav"
+},
+{
+"name": "pen_cap_click",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.1,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_cap_click.wav"
+},
+{
+"name": "pen_click",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_click.wav"
+},
+{
+"name": "pen_on_register",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_on_register.wav"
+},
+{
+"name": "pen_on_ticket",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_on_ticket.wav"
+},
+{
+"name": "pen_scratch",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 4.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_scratch.wav"
+},
+{
+"name": "pen_scratch_fails",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_scratch_fails.wav"
+},
+{
+"name": "pen_scratch_fast",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_scratch_fast.wav"
+},
+{
+"name": "pen_scratch_lonely",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 7.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_scratch_lonely.wav"
+},
+{
+"name": "pen_strike",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_strike.wav"
+},
+{
+"name": "pen_uncap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pen_uncap.wav"
+},
+{
+"name": "pending_stamp_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pending_stamp_thud.wav"
+},
+{
+"name": "phone_chirp",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/phone_chirp.wav"
+},
+{
+"name": "phone_ping",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/phone_ping.wav"
+},
+{
+"name": "plate_on_wood",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/plate_on_wood.wav"
+},
+{
+"name": "plate_spoon",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.37,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/plate_spoon.wav"
+},
+{
+"name": "pocket_pats",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pocket_pats.wav"
+},
+{
+"name": "pocket_rustle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.7,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pocket_rustle.wav"
+},
+{
+"name": "pot_lid_clang",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/pot_lid_clang.wav"
+},
+{
+"name": "queue_shuffle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/queue_shuffle.wav"
+},
+{
+"name": "receipt_tear",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/receipt_tear.wav"
+},
+{
+"name": "red_pen_scratch",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/red_pen_scratch.wav"
+},
+{
+"name": "red_pen_tick",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/red_pen_tick.wav"
+},
+{
+"name": "rejected_stamp_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/rejected_stamp_thud.wav"
+},
+{
+"name": "roll_call_far_murmur",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/roll_call_far_murmur.wav"
+},
+{
+"name": "room_settle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/room_settle.wav"
+},
+{
+"name": "rope_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/rope_creak.wav"
+},
+{
+"name": "running_feet",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/running_feet.wav"
+},
+{
+"name": "running_feet_small",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/running_feet_small.wav"
+},
+{
+"name": "running_wheat",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/running_wheat.wav"
+},
+{
+"name": "salute_boots",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/salute_boots.wav"
+},
+{
+"name": "school_bell_far",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/school_bell_far.wav"
+},
+{
+"name": "screwdriver_squeak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.7,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/screwdriver_squeak.wav"
+},
+{
+"name": "shoe_scrape",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/shoe_scrape.wav"
+},
+{
+"name": "shoe_skid",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/shoe_skid.wav"
+},
+{
+"name": "shutter_flips",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/shutter_flips.wav"
+},
+{
+"name": "sign_swing_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/sign_swing_creak.wav"
+},
+{
+"name": "single_drip",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/single_drip.wav"
+},
+{
+"name": "slow_chew",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/slow_chew.wav"
+},
+{
+"name": "spectacles_click",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/spectacles_click.wav"
+},
+{
+"name": "spoon_on_tin",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.73,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/spoon_on_tin.wav"
+},
+{
+"name": "squeaky_wipe",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/squeaky_wipe.wav"
+},
+{
+"name": "staff_cheer",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/staff_cheer.wav"
+},
+{
+"name": "stamp_lift",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.15,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/stamp_lift.wav"
+},
+{
+"name": "steps_boots_short",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_boots_short.wav"
+},
+{
+"name": "steps_kid_dirt",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.7,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_kid_dirt.wav"
+},
+{
+"name": "steps_kid_floor",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_kid_floor.wav"
+},
+{
+"name": "steps_shoe_dirt",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_shoe_dirt.wav"
+},
+{
+"name": "steps_shoe_floor",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_shoe_floor.wav"
+},
+{
+"name": "steps_soft_indoor",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_soft_indoor.wav"
+},
+{
+"name": "steps_soft_outdoor",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.9,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_soft_outdoor.wav"
+},
+{
+"name": "steps_stick_old",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/steps_stick_old.wav"
+},
+{
+"name": "stick_rap_table",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/stick_rap_table.wav"
+},
+{
+"name": "stick_tap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/stick_tap.wav"
+},
+{
+"name": "stick_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/stick_thud.wav"
+},
+{
+"name": "street_wind",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/street_wind.wav"
+},
+{
+"name": "switch_click",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/switch_click.wav"
+},
+{
+"name": "tea_sip",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tea_sip.wav"
+},
+{
+"name": "tea_splash",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tea_splash.wav"
+},
+{
+"name": "text_fall_clatter",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/text_fall_clatter.wav"
+},
+{
+"name": "text_pop",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/text_pop.wav"
+},
+{
+"name": "text_wobble",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/text_wobble.wav"
+},
+{
+"name": "throat_clear",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/throat_clear.wav"
+},
+{
+"name": "thumb_press_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/thumb_press_soft.wav"
+},
+{
+"name": "ticket_rip",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.42,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/ticket_rip.wav"
+},
+{
+"name": "ticket_rip_echo",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/ticket_rip_echo.wav"
+},
+{
+"name": "tiffin_clink",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.48,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tiffin_clink.wav"
+},
+{
+"name": "tiffin_slide",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tiffin_slide.wav"
+},
+{
+"name": "tiny_ding",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tiny_ding.wav"
+},
+{
+"name": "tiny_string_drop",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tiny_string_drop.wav"
+},
+{
+"name": "tiny_string_lift",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tiny_string_lift.wav"
+},
+{
+"name": "title_stamp_thud",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/title_stamp_thud.wav"
+},
+{
+"name": "toe_touch_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.5,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/toe_touch_creak.wav"
+},
+{
+"name": "tong_clink",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.4,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tong_clink.wav"
+},
+{
+"name": "tong_clink_drop",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.83,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/tong_clink_drop.wav"
+},
+{
+"name": "trunk_scrape",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/trunk_scrape.wav"
+},
+{
+"name": "typewriter_burst",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/typewriter_burst.wav"
+},
+{
+"name": "umbrella_open",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.6,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/umbrella_open.wav"
+},
+{
+"name": "van_door_far",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/van_door_far.wav"
+},
+{
+"name": "van_door_slam",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/van_door_slam.wav"
+},
+{
+"name": "van_doors_open",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 2.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/van_doors_open.wav"
+},
+{
+"name": "van_engine_idle",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/van_engine_idle.wav"
+},
+{
+"name": "wall_scuff",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/wall_scuff.wav"
+},
+{
+"name": "wallet_creak",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.55,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/wallet_creak.wav"
+},
+{
+"name": "watch_tap",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.3,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/watch_tap.wav"
+},
+{
+"name": "whip_whoosh",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 0.2,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/whip_whoosh.wav"
+},
+{
+"name": "wind_gust_soft",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 1.8,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/wind_gust_soft.wav"
+},
+{
+"name": "wind_in_flags",
+"kind": "sfx",
+"film": "legally-dead-film",
+"seconds": 3.0,
+"path": "/Users/hemendra/legally-dead-film/audio/sfx/wind_in_flags.wav"
+},
+{
+"name": "bass",
+"kind": "music",
+"film": "legally-dead-film",
+"seconds": 523.3,
+"path": "/Users/hemendra/legally-dead-film/audio/music/bass.wav"
+},
+{
+"name": "harm",
+"kind": "music",
+"film": "legally-dead-film",
+"seconds": 523.3,
+"path": "/Users/hemendra/legally-dead-film/audio/music/harm.wav"
+},
+{
+"name": "lead",
+"kind": "music",
+"film": "legally-dead-film",
+"seconds": 523.3,
+"path": "/Users/hemendra/legally-dead-film/audio/music/lead.wav"
+},
+{
+"name": "perc",
+"kind": "music",
+"film": "legally-dead-film",
+"seconds": 523.3,
+"path": "/Users/hemendra/legally-dead-film/audio/music/perc.wav"
+},
+{
+"name": "accounts",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/accounts.wav"
+},
+{
+"name": "booth",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/booth.wav"
+},
+{
+"name": "corridor",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/corridor.wav"
+},
+{
+"name": "crowd_inside",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/crowd_inside.wav"
+},
+{
+"name": "exam",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/exam.wav"
+},
+{
+"name": "flashback",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/flashback.wav"
+},
+{
+"name": "flat_evening",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/flat_evening.wav"
+},
+{
+"name": "hall",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/hall.wav"
+},
+{
+"name": "night_room",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/night_room.wav"
+},
+{
+"name": "nirmal_office",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/nirmal_office.wav"
+},
+{
+"name": "office_hall",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/office_hall.wav"
+},
+{
+"name": "records",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/records.wav"
+},
+{
+"name": "records_tense",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/records_tense.wav"
+},
+{
+"name": "ridge",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/ridge.wav"
+},
+{
+"name": "steps",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/steps.wav"
+},
+{
+"name": "street_day",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/street_day.wav"
+},
+{
+"name": "village_day",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/village_day.wav"
+},
+{
+"name": "village_night",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/village_night.wav"
+},
+{
+"name": "yard_day",
+"kind": "ambience",
+"film": "legally-dead-film",
+"seconds": 60.0,
+"path": "/Users/hemendra/legally-dead-film/audio/ambience/yard_day.wav"
+}
+]
