@@ -1,7 +1,10 @@
-# Local-only history for our own skills. Keep this repo off any remote:
-# references/ holds private study frames that must never be uploaded.
+# Our own Claude Code skills (+ the film-studio agents in _agents/). Private repo: Hemendra1990/claude-skills.
+# Installed or managed skills stay out: synced/ (claude.ai), symlinks to ~/.agents, reverse-engineer-anything (REA plugin).
 *
 !.gitignore
+!README.md
+!_agents/
+!_agents/**
 !cartoon-3d-short/
 !cartoon-3d-short/**
 !retention-story-short/
@@ -10,6 +13,10 @@
 !film-studio/**
 !retention-long-video/
 !retention-long-video/**
+!mem-audit/
+!mem-audit/**
+!graphify/
+!graphify/**
 __pycache__/
 *.pyc
 .DS_Store
