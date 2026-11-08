@@ -29,6 +29,8 @@ User rules that apply:
 - Save after every step.
 - "Just do it": once the user asks for a short, research and write without waiting. **One exception (user rule 2026-11-05): design the characters first, show them, and wait for approval before building or rendering.** See the retention-story-short skill, then render and deliver the 2K.
 - Every short starts from live internet research (step 0) and passes the engagement checklist (step 2b).
+- Backgrounds are always crowded: extras and dense set dressing behind the action in every shot (user rule 2026-11-08; the bar is in retention-story-short SKILL.md, Crowded backgrounds).
+- World look for new shorts: the lit three.js world in retention-story-short `references/lit_world.md` (real sun shadows, N8AO, thin navy outlines, bloom), which replaces the two-tone painted world below (user feedback 2026-11-08).
 
 ## Pipeline
 0. **Trend research (every short, never skip).** The topic must answer what is working on YouTube THIS WEEK.

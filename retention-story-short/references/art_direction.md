@@ -1,5 +1,7 @@
 # Art direction (measured and tested)
 
+The current world look is `lit_world.md` (real light, shadows, outlines, bloom). The lens, surface and grade lessons below still apply inside it; the painted doll-house worlds they were measured on are the older look.
+
 Read this before building any world. The reference may or may not use three.js with Remotion (unconfirmed), but we use that stack, so the tool is not the gap. How it is used is.
 
 ## What actually made the difference

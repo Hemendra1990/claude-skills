@@ -9,6 +9,7 @@ This skill decides what to make and checks that it worked. `cartoon-3d-short` st
 Read that skill too and follow its pipeline, except where this file overrides it.
 
 The reference is private study material. Take structure, numbers and technique. Never reuse its stories, scripts, characters, shots or voice, and never name it in a video or description.
+When the user asks for an exact copy of a reference video, explain that it would be a re-upload of someone else's work, then offer an original short on the same true mechanism told through a different true story. Search YouTube for the topic first: a viral short draws same-title clones within a day, so pick an angle none of them uses (the loop short did this, 2026-11-08).
 
 ## How the audience is held
 
@@ -33,11 +34,20 @@ Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
 3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
 4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
 5. **Cast: stop and show the user. This is the one approval gate, and it is not optional.** Read `references/character_design.md`. Design a cast for this story, render the three sheets it describes, review them at full size, open them for the user, and wait for a clear yes. Change what they ask and show again. Do not stage shots, build the final world or render the video until they approve. Everything else in this skill runs without approval, this does not.
-6. **Read `references/art_direction.md`, then plan the picture** before staging: one hero object, one continuous camera path, the light plan, the mechanism view. Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
+6. **Read `references/lit_world.md`, then plan the picture** before staging: one hero object, one continuous camera path, the light plan, the mechanism view, and the crowd for every shot (see Crowded backgrounds). Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
 7. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
-8. **Build** with `cartoon-3d-short` steps 4-10, applying the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
+8. **Build** from `templates/lit_world/` (one connected three.js world, PNG cast cards, word-keyed `story.ts`), using `cartoon-3d-short` steps 4-10 for voice, sound and render, the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
 9. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 20/24 or more (the reference median); voice pitch is an expected miss for now. The score covers pacing, motion, colour statistics and sound. The four ART checks measure surface richness but not taste, so still build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
-10. **Check every shot at full size, then deliver.** Thumbnails hide faults, and the score cannot see them: a broken final shot and a necklace across a face both passed 20/24. Extract one frame from each beat at 1080 wide and look at each one, especially the first shot and the last. The last frame must read instantly as a picture. Do not call anything the best yet from contact sheets. Deliver with the score and YOUTUBE.md (title rules are in `script_craft.md`).
+10. **Check every shot at full size, then deliver.** Thumbnails hide faults, and the score cannot see them: a broken final shot and a necklace across a face both passed 20/24. Extract one frame from each beat at 1080 wide and look at each one, especially the first shot and the last. In each frame, check that the beat's subject is actually in frame, no caption covers a face, no sign is clipped, and the background is crowded. The last frame must read instantly as a picture. Do not call anything the best yet from contact sheets. Deliver with the score and YOUTUBE.md (title rules are in `script_craft.md`).
+
+## Crowded backgrounds (user rule 2026-11-08)
+The background of every shot is crowded: people going about their business, plus dense set dressing, the way the reference fills its frames. The foreground action stays readable because the crowd sits in depth, smaller and partly soft. The checkable bar:
+- **Wide and medium shots:** at least six extras visible behind the action (onlookers, queues, riders, passers-by, period-correct for the scene), several mid-gesture or walking.
+- **Close-ups:** at least two figures or a busy, recognisable place behind the subject.
+- **Travel moves:** the camera passes people, not empty ground. A move that would cross an empty stretch gets strollers placed along it.
+- **Set dressing:** stalls, signs, lamps, bunting, props in the near, middle and far distance; repeat props across depth so the place feels inhabited.
+- **Extras on the cast sheet:** design them with the cast (recoloured variants are fine), so they pass the approval gate too.
+Count extras in the step 10 frame check and add more where a frame falls short.
 
 ## Beat plan (a 60 s example)
 
@@ -61,6 +71,7 @@ These replace base guidance because measurement contradicts it. None conflicts w
 - **Ending:** the base asks for a visual button after the voice ends, which gives 1.5 s of tail. Cut about 0.3 s after the last word.
 - **Camera:** creeping push-ins are not movement. Target about 40 % of frames in real moves.
 - **Brightness and detail:** target mean brightness about 0.64, not 0.76, and denser line detail. Build real darks.
+- **World look:** the lit three.js world in `references/lit_world.md`, replacing the base skill's two-tone painted toon world.
 - **Hook:** no dates in the first sentence. Put years later as colour.
 - **Length:** default 50-66 s, not 68. Shorter is fine for a single twist.
 - **Captions:** on (user decision 2026-11-05). See Captions below.
@@ -90,6 +101,7 @@ Use VoiceStudio profile **"Shorts Narrator Bright Locked (EN)"**, id `ca2b8a4d`.
 Copy `scripts/make_voice.py` and `scripts/voice_check.py` into the short's `voice_vs/` first, then run `$PY make_voice.py voice.txt --profile ca2b8a4d --seed 512 --gap 0.035 --speed 0.875` there (a copy of the base script with tighter gaps). It writes every output beside itself, so running it from the skill folder fills the skill repo with wav files. Aim for 3.7-4.1 words/s; the locked voice reads fast, and above 4.2 w/s it starts dropping words.
 
 Tested failures, so you do not repeat them:
+- A surprised question line can pitch up a whole speaker (seen: "Wait, a circle?" at 208 Hz against a 131 Hz median). Rewrite it as short statements ("Wait. A circle.") and try four seeds; keep the take within 1 semitone of the median. Spelled-out numbers ("nineteen oh one") score below the ASR threshold because Whisper writes digits: read the transcript before chasing those lines.
 - A **design** voice re-rolls the speaker on every generation (seen: 83-228 Hz within one script). Word-perfect ASR hides this, which is why `voice_check.py` exists.
 - A very short line can come back as noise, so keep lines at 10 words or more by merging sentences. Whisper "hears" noise as "Thanks for watching!": treat that phrase as a failure.
 - Speed 0.82 gave 4.0 w/s on a 224-word script; re-run with `--skip-gen --gap 0.026` to tighten gaps without regenerating. Trim leading silence so word one is on frame 0, and shift `words.json` to match.
@@ -104,7 +116,7 @@ One or two words, hard swap on each word, heavy rounded white sans with a thick 
 
 This is the largest gap, and the method matters more than any parameter. Results on the same scorer: scattered sets with hard cuts 4-7/20; the same sets with whips and glides 16/20.
 
-**New shorts: build one connected world, and shoot it from inside the rooms on a wide lens.** The first version stayed outside on a long lens to avoid floors; that flattened everything. See `references/art_direction.md`. Put every place in a single vertical doll-house (`src/videos/rats/`, `templates/world_dollhouse.ts`, `templates/story_continuous.ts`), open toward the camera, and move one camera between floors with a key list. Portrait frames suit a tall stack, and vertical moves are the reference's most common. `camAt` steps the camera out past the open front when it changes rooms, so the path never crosses a floor.
+**New shorts: build one connected world (`templates/lit_world/` places several sets along one map and travels between them), and shoot it on a wide lens from inside the places.** The first version stayed outside on a long lens to avoid floors; that flattened everything. See `references/art_direction.md`. Put every place in a single vertical doll-house (`src/videos/rats/`, `templates/world_dollhouse.ts`, `templates/story_continuous.ts`), open toward the camera, and move one camera between floors with a key list. Portrait frames suit a tall stack, and vertical moves are the reference's most common. `camAt` steps the camera out past the open front when it changes rooms, so the path never crosses a floor.
 
 **Existing separate sets:** `src/videos/lemon2/` shows the fallback. An edit list maps new frames onto old scene frames, a join inside one set carries the camera across, and a join between sets gets a whip plus an 8-frame dissolve.
 

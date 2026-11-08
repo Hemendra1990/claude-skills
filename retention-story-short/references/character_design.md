@@ -43,6 +43,8 @@ ToonStudio stays for the channel's long films; it cannot do robes or period cost
 - The last frame needs its subject facing the camera and readable with the caption on it. Lying figures read better propped up with the face frontal than rotated 90 degrees: `patient` in `templates/cast_staging_example.ts` draws the real character's head and collar over a pillow, so he stays himself.
 
 ## The sheets to show
+Include the background extras on sheet 1 (at least four, period-correct; recoloured variants are fine), because every shot's background is crowded (SKILL.md, Crowded backgrounds).
+
 Make three images and show all three:
 1. Full cast on a plain background, with names.
 2. The lead in eight expressions and poses, including one for each key beat.
