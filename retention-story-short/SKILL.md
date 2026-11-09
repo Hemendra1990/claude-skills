@@ -29,16 +29,16 @@ Evidence and limits: `references/STUDY.md`. Read it when a decision depends on h
 Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
 `PY=~/.cache/retention-short-venv/bin/python`
 
-1. **Topic** (`cartoon-3d-short` step 0 trend research, then step 1 facts). Choose a story with a person doing something for a hidden reason. If the topic only offers an explanation, invent an everyman who gets hurt or wins because of it, and keep the mechanism true. See `references/script_craft.md`.
+1. **Topic** (`cartoon-3d-short` step 0 trend research, then step 1 facts). Search YouTube for the candidate itself before choosing: famous twists are heavily cloned and some are legends (the Everest "added two feet" story: the published 29,002 ft was a mean of values spread over 36 ft, so "exactly 29,000" is folklore). Choose a story with a person doing something for a hidden reason. If the topic only offers an explanation, invent an everyman who gets hurt or wins because of it, and keep the mechanism true. See `references/script_craft.md`.
 2. **Write the hook first.** Draft five. Pick the one that makes a stranger ask "wait, why?" and that fills the first frame with one literal image. If none does, change the topic; a weak hook cannot be fixed downstream.
 3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
 4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
 5. **Cast: stop and show the user. This is the one approval gate, and it is not optional.** Read `references/character_design.md`. Design a cast for this story, render the three sheets it describes, review them at full size, open them for the user, and wait for a clear yes. Change what they ask and show again. Do not stage shots, build the final world or render the video until they approve. Everything else in this skill runs without approval, this does not.
-6. **Read `references/lit_world.md`, then plan the picture** before staging: one hero object, one continuous camera path, the light plan, the mechanism view, and the crowd for every shot (see Crowded backgrounds). Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
+6. **Read `references/lit_world.md` and `references/literal_visuals.md`, then plan the picture** before staging: give every spoken line its own literal, moving picture (see Show every line), one hero object, one continuous camera path, the light plan, the mechanism view, and the crowd for every shot (see Crowded backgrounds). Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
 7. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
 8. **Build** from `templates/lit_world/` (one connected three.js world, PNG cast cards, word-keyed `story.ts`), using `cartoon-3d-short` steps 4-10 for voice, sound and render, the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
 9. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 20/24 or more (the reference median); voice pitch is an expected miss for now. The score covers pacing, motion, colour statistics and sound. The four ART checks measure surface richness but not taste, so still build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
-10. **Check every shot at full size, then deliver.** Thumbnails hide faults, and the score cannot see them: a broken final shot and a necklace across a face both passed 20/24. Extract one frame from each beat at 1080 wide and look at each one, especially the first shot and the last. In each frame, check that the beat's subject is actually in frame, no caption covers a face, no sign is clipped, and the background is crowded. The last frame must read instantly as a picture. Do not call anything the best yet from contact sheets. Deliver with the score and YOUTUBE.md (title rules are in `script_craft.md`).
+10. **Check every shot at full size, then deliver.** Thumbnails hide faults, and the score cannot see them: a broken final shot and a necklace across a face both passed 20/24. Extract one frame from each beat at 1080 wide and look at each one, especially the first shot and the last. In each frame, check that the beat's subject is actually in frame and matches its line, no caption covers a face, no half-face sits at the bottom edge, no sign is clipped, and the background is crowded. The last frame must read instantly as a picture. Do not call anything the best yet from contact sheets. Deliver with the score and YOUTUBE.md (title rules are in `script_craft.md`). Files over 30 MB do not reach the user's phone through SendUserFile, so also send a 720p share copy (`scale=720:1280`, about 2.8 Mbit/s, about 23 MB for 63 s).
 
 ## Crowded backgrounds (user rule 2026-11-08)
 The background of every shot is crowded: people going about their business, plus dense set dressing, the way the reference fills its frames. The foreground action stays readable because the crowd sits in depth, smaller and partly soft. The checkable bar:
@@ -48,6 +48,13 @@ The background of every shot is crowded: people going about their business, plus
 - **Set dressing:** stalls, signs, lamps, bunting, props in the near, middle and far distance; repeat props across depth so the place feels inhabited.
 - **Extras on the cast sheet:** design them with the cast (recoloured variants are fine), so they pass the approval gate too.
 Count extras in the step 10 frame check and add more where a frame falls short.
+
+## Show every line (user rule 2026-11-09)
+Every narrated line gets its own literal picture that moves: a number of people becomes a drone pass over that crowd, time passing
+becomes a time-lapse of sun and moon, a size or the hero object becomes a low-angle reveal, a distance between places becomes a travel
+sequence, a substance becomes a close-up of it pouring or spilling. Build the hero object so it looks like its name (a "thorn hedge"
+needs woody arches and spikes, not green blobs). Spend the most on the first 12 s. A few extra hidden cuts for travel are worth it.
+Recipes and code pointers: `references/literal_visuals.md`. The user's verdict after this rule was applied: "Looks good now."
 
 ## Beat plan (a 60 s example)
 
@@ -106,6 +113,8 @@ Tested failures, so you do not repeat them:
 - A very short line can come back as noise, so keep lines at 10 words or more by merging sentences. Whisper "hears" noise as "Thanks for watching!": treat that phrase as a failure.
 - Speed 0.82 gave 4.0 w/s on a 224-word script; re-run with `--skip-gen --gap 0.026` to tighten gaps without regenerating. Trim leading silence so word one is on frame 0, and shift `words.json` to match.
 - A weak first word gets swallowed ("The photo" lost "The"). Start each line on a strong word.
+- Gap squeezing can garble a word the raw take had right (seen: "stopped bothering" became "stop authoring" only in `line_07_sq.wav`). Run the padded word check on the squeezed lines, and re-roll that line's seed when it fails.
+- One line off pitch (seen: 2.7 st above the median): generate 3-4 seeds of that line alone with `curl ... /generate`, run `voice_check.py` on each, swap in the closest, then `make_voice.py --skip-gen` to reassemble and re-time.
 - ffmpeg here has no rubberband, so do not pitch-shift. A 2-3 kHz lift of about 2.5 dB brought brightness into the reference band.
 
 ## Captions

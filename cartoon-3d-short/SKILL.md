@@ -243,6 +243,14 @@ lighting 5-6, ink 6, textures 5-6, characters 7, depth 6-7, composition 6-7 (fro
 - 2K renders run ~4 fps (≈10 min for 67 s). Stills at 0.5 take 3-8 s each after a ~40 s bundle.
 - Film grain at 2.5 % made the 2K file 910 MB instead of ~250 MB and will turn to mush on YouTube; the reference has none. Keep it off.
 
+## Lit-world traps (hedge short, 2026-11-09)
+- Every spoken line needs its own literal moving picture (user rule): see retention-story-short `references/literal_visuals.md` for the billboard crowd, time-lapse, hero-object, low-angle reveal, travel-set and pour recipes.
+- The sky dome is centred on the origin: a set built far away (z = 3000) renders against black until the dome follows the camera each frame.
+- Instanced lumps with random rotation on all three axes stand squashed shapes on end; rotate around y only.
+- A camel or any quad card within about 2 m of a wall gets its head buried in the wall; cards are planes at their own depth.
+- Tail after the last word: 0.3 s failed the scorer, 0.18 s passed (`gen_timeline.py`: `W[-1]['end'] + 0.18`).
+- Grade that landed in band on a sunny desert world: HueSaturation -0.08, contrast 0.28, brightness -0.01, ink 5.0 px near / 2.8 far, grain 0.1 (+0.3 saturation measured 0.65, over the band).
+
 ## Readability traps the verifier caught (check every new prop/shot for these)
 - **A swing drawn as one rope that disappears behind the kid reads as a HANGING.** Always two ropes to a wide plank
   with the kid between them (`swingKid` in toon.ts), and a frame whose legs clear the arc (A-frame at each end).
