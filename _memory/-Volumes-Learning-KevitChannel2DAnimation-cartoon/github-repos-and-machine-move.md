@@ -24,9 +24,8 @@ claude skills too ... All my video generation related skills, Also add a readme 
 | blender-demos | .../KevitChannel2DAnimation/blender-demos | main | |
 
 Exported videos are NOT to be pushed. Mid-upload the user said: "dont push the videos", then "but push the videos which are required,
-our exported one videos are not required". I had started uploading 17.8 GB of finals as release assets; stopped at 3.6 GB. A partial
-set remains in `elephants-bees` release `finals-2026-11-12` (74 files) and `newday-super-mamu` release `final-2026-11-12` (not deleted:
-nobody asked for deletion). A scan found no project that needs a video as input. Required files over git's 100 MB limit are release
+our exported one videos are not required". I had started uploading 17.8 GB of finals as release assets; stopped at 3.6 GB, and on the
+user's request ("Delete the partial exported-video uploads") both releases and their tags were deleted the same day. A scan found no project that needs a video as input. Required files over git's 100 MB limit are release
 assets: VoiceStudio app zip (`claude-skills` / `machine-move-2026-11-12`), `utkal_full_village_movie.blend` (`cartoon` /
 `large-files-2026-11-12`), `jacaranda_tree.bin` (`newday-kevit-1987` / `assets-2026-11-12`).
 

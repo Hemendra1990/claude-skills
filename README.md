@@ -42,9 +42,7 @@ The other repositories (all private, account `Hemendra1990`):
 The newday films read each other's assets by relative path (`../village_vehicles`, `../super_mamu`), so keep those folder names.
 
 Exported videos (the finished shorts and films) are deliberately **not** backed up on GitHub: the sources rebuild them, and the
-published ones are on the channel. No project needs a video as an input. (An upload of the exports was started on 2026-11-12 and
-stopped on request; the release `finals-2026-11-12` on `elephants-bees` and `final-2026-11-12` on `newday-super-mamu` hold a partial
-set. Do not rely on them.)
+published ones are on the channel. No project needs a video as an input.
 
 Required files over git's 100 MB limit are release assets:
 
