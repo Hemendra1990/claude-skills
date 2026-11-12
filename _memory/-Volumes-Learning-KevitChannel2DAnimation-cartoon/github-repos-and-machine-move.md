@@ -23,10 +23,12 @@ claude skills too ... All my video generation related skills, Also add a readme 
 | newday-indian-3d-asset-library | .../newday/Indian_3D_Asset_Library | main | |
 | blender-demos | .../KevitChannel2DAnimation/blender-demos | main | |
 
-Finished videos (too big for git) are release assets: `elephants-bees` release `finals-2026-11-12` (every story folder's top-level mp4,
-named `<story folder>__<file>`), `cartoon` release `masters-2026-11-12`, `newday-village-vehicles` `finals-2026-11-12`,
-`newday-super-mamu` and `newday-kevit-1987` `final-2026-11-12`, and the VoiceStudio 0.5.7 app in `claude-skills` release
-`machine-move-2026-11-12`. Upload script: scratchpad `upload_finals.py` (smallest first, retries, skips what is there).
+Exported videos are NOT to be pushed. Mid-upload the user said: "dont push the videos", then "but push the videos which are required,
+our exported one videos are not required". I had started uploading 17.8 GB of finals as release assets; stopped at 3.6 GB. A partial
+set remains in `elephants-bees` release `finals-2026-11-12` (74 files) and `newday-super-mamu` release `final-2026-11-12` (not deleted:
+nobody asked for deletion). A scan found no project that needs a video as input. Required files over git's 100 MB limit are release
+assets: VoiceStudio app zip (`claude-skills` / `machine-move-2026-11-12`), `utkal_full_village_movie.blend` (`cartoon` /
+`large-files-2026-11-12`), `jacaranda_tree.bin` (`newday-kevit-1987` / `assets-2026-11-12`).
 
 Facts learned on the way:
 - Voice profiles are NOT in VoiceStudio's 3.7 GB runtime folder; they are `~/Library/Application Support/OmniVoice/`
@@ -39,8 +41,8 @@ Facts learned on the way:
 Not on GitHub: API key files (`cartoon/gemini-key.textClipping`, `newday/meshy-key.textClipping`, keys in `~/.claude.json`), render
 intermediates, Claude memory of non-video projects, anything outside KevitChannel2DAnimation and the home story folders (not checked).
 
-**How to apply:** after a new short or film, mirror its story folder into `elephants-bees/stories/`, attach its finished videos to a
-release, refresh `claude-skills/_memory` and `_voices` (README section "Add or change a skill later"), then commit and push. On a new
+**How to apply:** after a new short or film, mirror its story folder into `elephants-bees/stories/`, attach a file to a
+release only if it is a required source file (never the exported video), refresh `claude-skills/_memory` and `_voices` (README section "Add or change a skill later"), then commit and push. On a new
 machine follow `claude-skills/README.md`.
 
 Related: [[cartoon-shorts-pipeline]], [[cartoon-3d-film-skill]], [[mountain-man-film]], [[blender-blenderkit-pipeline]].
