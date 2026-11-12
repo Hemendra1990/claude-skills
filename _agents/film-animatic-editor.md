@@ -1,7 +1,6 @@
 ---
 name: film-animatic-editor
 description: Stage 5. Records guide voices and builds the timed animatic.
-tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

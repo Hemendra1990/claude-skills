@@ -1,7 +1,6 @@
 ---
 name: film-editor
 description: Stage 10. Assembles the 480p draft for the producer.
-tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

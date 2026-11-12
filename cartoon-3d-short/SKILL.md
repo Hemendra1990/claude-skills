@@ -16,6 +16,10 @@ The style reference is a channel studied privately (`references/`: STYLE_BIBLE.m
 - Never say the channel's name in a voice-over or description.
 
 User rules that apply:
+- **Version 2 (2026-11-11):** total length 51-58 s; the last 2.6 s are a real-reference end card (real photo with credit + real headlines as text);
+  the look is the crisp look in retention-story-short `references/crisp_look.md` (detailed textures, standing grass, sharpened neutral grade,
+  ornamented costumes in different colours, objects at least a quarter of the frame when named); start from retention-story-short
+  `templates/crisp_world/`. Where older lines below give 55-70 s, "cut after the last word" or the lit/painted world, this bullet wins.
 - Captions ON for new shorts (user decision 2026-11-05, see the retention-story-short skill). Older rule was none.
 - English only.
 - Voice: one steady tone, generated with **VoiceStudio** (never macOS `say`). Continuous and loud: no gaps or silences
@@ -31,6 +35,7 @@ User rules that apply:
 - Every short starts from live internet research (step 0) and passes the engagement checklist (step 2b).
 - Backgrounds are always crowded: extras and dense set dressing behind the action in every shot (user rule 2026-11-08; the bar is in retention-story-short SKILL.md, Crowded backgrounds).
 - World look for new shorts: the lit three.js world in retention-story-short `references/lit_world.md` (real sun shadows, N8AO, thin navy outlines, bloom), which replaces the two-tone painted world below (user feedback 2026-11-08).
+- Trees, plants, vehicles and furniture are modelled assets (BlenderKit to GLB, retention-story-short `templates/blender_kit/` and `templates/crisp_world/bk.ts`), never sphere-and-cylinder stand-ins (blind reviews 2026-11-12).
 
 ## Pipeline
 0. **Trend research (every short, never skip).** The topic must answer what is working on YouTube THIS WEEK.

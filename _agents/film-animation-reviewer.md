@@ -1,7 +1,6 @@
 ---
 name: film-animation-reviewer
 description: Stage 7 reviewer. Checks acting, staging and continuity on 480p shots.
-tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

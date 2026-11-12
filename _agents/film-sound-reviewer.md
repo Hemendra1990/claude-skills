@@ -1,7 +1,6 @@
 ---
 name: film-sound-reviewer
 description: Stage 9 reviewer. Verifies the mix by measurement.
-tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

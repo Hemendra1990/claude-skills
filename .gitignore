@@ -17,6 +17,12 @@
 !mem-audit/**
 !graphify/
 !graphify/**
+!cartoon-3d-film/
+!cartoon-3d-film/**
+!cartoon-3d-long/
+!cartoon-3d-long/**
+!village-world-3d/
+!village-world-3d/**
 __pycache__/
 *.pyc
 .DS_Store

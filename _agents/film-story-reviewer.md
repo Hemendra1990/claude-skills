@@ -1,7 +1,6 @@
 ---
 name: film-story-reviewer
 description: Stage 1 reviewer. Independently judges packaging, story and retention map.
-tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

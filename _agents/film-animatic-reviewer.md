@@ -1,7 +1,6 @@
 ---
 name: film-animatic-reviewer
 description: Stage 5 reviewer. Watches the animatic as a viewer.
-tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

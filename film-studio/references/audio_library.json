@@ -3507,6 +3507,1637 @@
 "path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/ambience/SC18.wav"
 },
 {
+"name": "atchoo_trumpet",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/atchoo_trumpet.wav"
+},
+{
+"name": "baby_monkey_sniff",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.79,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/baby_monkey_sniff.wav"
+},
+{
+"name": "bamboo_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bamboo_creak.wav"
+},
+{
+"name": "bamboo_slide",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bamboo_slide.wav"
+},
+{
+"name": "bamboo_tap",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bamboo_tap.wav"
+},
+{
+"name": "bamboo_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.35,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bamboo_tick.wav"
+},
+{
+"name": "banana_chew_far",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.85,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_chew_far.wav"
+},
+{
+"name": "banana_drop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_drop.wav"
+},
+{
+"name": "banana_dump",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_dump.wav"
+},
+{
+"name": "banana_glint_ting",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_glint_ting.wav"
+},
+{
+"name": "banana_handover",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_handover.wav"
+},
+{
+"name": "banana_heap_settle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_heap_settle.wav"
+},
+{
+"name": "banana_hook_clink",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.44,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_hook_clink.wav"
+},
+{
+"name": "banana_last_thud",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.82,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_last_thud.wav"
+},
+{
+"name": "banana_plop_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_plop_soft.wav"
+},
+{
+"name": "banana_rising_whoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_rising_whoosh.wav"
+},
+{
+"name": "banana_river",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_river.wav"
+},
+{
+"name": "banana_roll",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.65,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_roll.wav"
+},
+{
+"name": "banana_rumble",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_rumble.wav"
+},
+{
+"name": "banana_slide",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_slide.wav"
+},
+{
+"name": "banana_sniff",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.96,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_sniff.wav"
+},
+{
+"name": "banana_squish",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_squish.wav"
+},
+{
+"name": "banana_stack_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.1,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_stack_creak.wav"
+},
+{
+"name": "banana_thud",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_thud.wav"
+},
+{
+"name": "banana_tip",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_tip.wav"
+},
+{
+"name": "banana_whoosh_in",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/banana_whoosh_in.wav"
+},
+{
+"name": "basket_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.55,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/basket_creak.wav"
+},
+{
+"name": "belly_slide_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/belly_slide_soft.wav"
+},
+{
+"name": "bird_squawk",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bird_squawk.wav"
+},
+{
+"name": "bite_crunch_small",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bite_crunch_small.wav"
+},
+{
+"name": "body_sit_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/body_sit_soft.wav"
+},
+{
+"name": "branch_snap",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/branch_snap.wav"
+},
+{
+"name": "branch_swoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/branch_swoosh.wav"
+},
+{
+"name": "bundle_open",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bundle_open.wav"
+},
+{
+"name": "bustle_drops",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/bustle_drops.wav"
+},
+{
+"name": "cart_harness",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.06,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cart_harness.wav"
+},
+{
+"name": "cart_roll",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 3.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cart_roll.wav"
+},
+{
+"name": "cheer_continues",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.06,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cheer_continues.wav"
+},
+{
+"name": "chest_puff",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/chest_puff.wav"
+},
+{
+"name": "chestpiece_tap",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/chestpiece_tap.wav"
+},
+{
+"name": "claw_scrabble",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/claw_scrabble.wav"
+},
+{
+"name": "cloth_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cloth_rustle.wav"
+},
+{
+"name": "cloth_tie",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cloth_tie.wav"
+},
+{
+"name": "comic_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/comic_tick.wav"
+},
+{
+"name": "crack_echo",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/crack_echo.wav"
+},
+{
+"name": "creeper_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/creeper_rustle.wav"
+},
+{
+"name": "cricket_chirr_close",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cricket_chirr_close.wav"
+},
+{
+"name": "cricket_land",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.13,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/cricket_land.wav"
+},
+{
+"name": "crickets_close",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/crickets_close.wav"
+},
+{
+"name": "crowd_cheer_big",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.24,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/crowd_cheer_big.wav"
+},
+{
+"name": "crowd_inhale",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/crowd_inhale.wav"
+},
+{
+"name": "crowd_part",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/crowd_part.wav"
+},
+{
+"name": "ding_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/ding_soft.wav"
+},
+{
+"name": "door_knock",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/door_knock.wav"
+},
+{
+"name": "droop_whistle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/droop_whistle.wav"
+},
+{
+"name": "dust_settle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/dust_settle.wav"
+},
+{
+"name": "dust_whoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/dust_whoosh.wav"
+},
+{
+"name": "ear_ring_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/ear_ring_soft.wav"
+},
+{
+"name": "ear_tip_pop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.32,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/ear_tip_pop.wav"
+},
+{
+"name": "echo_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/echo_tick.wav"
+},
+{
+"name": "eyebrow_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.23,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/eyebrow_tick.wav"
+},
+{
+"name": "feather_droop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/feather_droop.wav"
+},
+{
+"name": "feather_fold",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/feather_fold.wav"
+},
+{
+"name": "feather_shake",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/feather_shake.wav"
+},
+{
+"name": "fish_flop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/fish_flop.wav"
+},
+{
+"name": "foot_back_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/foot_back_soft.wav"
+},
+{
+"name": "foot_stop_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/foot_stop_tick.wav"
+},
+{
+"name": "footsteps_fast",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/footsteps_fast.wav"
+},
+{
+"name": "footsteps_group",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/footsteps_group.wav"
+},
+{
+"name": "footsteps_run",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/footsteps_run.wav"
+},
+{
+"name": "footsteps_run_kids",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/footsteps_run_kids.wav"
+},
+{
+"name": "fur_ruffle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/fur_ruffle.wav"
+},
+{
+"name": "gamchha_flap",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/gamchha_flap.wav"
+},
+{
+"name": "gamchha_flutter",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/gamchha_flutter.wav"
+},
+{
+"name": "grass_slide",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/grass_slide.wav"
+},
+{
+"name": "gulp_small",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/gulp_small.wav"
+},
+{
+"name": "hand_pat",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hand_pat.wav"
+},
+{
+"name": "hands_pat",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hands_pat.wav"
+},
+{
+"name": "hands_pat_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hands_pat_soft.wav"
+},
+{
+"name": "head_tilt_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/head_tilt_tick.wav"
+},
+{
+"name": "head_turn",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/head_turn.wav"
+},
+{
+"name": "heartbeat_close",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/heartbeat_close.wav"
+},
+{
+"name": "hoof_bound",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_bound.wav"
+},
+{
+"name": "hoof_gallop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.61,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_gallop.wav"
+},
+{
+"name": "hoof_shift",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_shift.wav"
+},
+{
+"name": "hoof_skid",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_skid.wav"
+},
+{
+"name": "hoof_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_soft.wav"
+},
+{
+"name": "hoof_tiptoe",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_tiptoe.wav"
+},
+{
+"name": "hoof_trot",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hoof_trot.wav"
+},
+{
+"name": "hook_clink",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hook_clink.wav"
+},
+{
+"name": "hug_cloth",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hug_cloth.wav"
+},
+{
+"name": "hush_sweep",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/hush_sweep.wav"
+},
+{
+"name": "idea_ting",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/idea_ting.wav"
+},
+{
+"name": "kids_cheer",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.16,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/kids_cheer.wav"
+},
+{
+"name": "knee_ground_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/knee_ground_soft.wav"
+},
+{
+"name": "knock_knock",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/knock_knock.wav"
+},
+{
+"name": "knot_pop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/knot_pop.wav"
+},
+{
+"name": "laddoo_pat",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.27,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/laddoo_pat.wav"
+},
+{
+"name": "laddoo_whip",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/laddoo_whip.wav"
+},
+{
+"name": "lantern_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/lantern_creak.wav"
+},
+{
+"name": "leaf_crash",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.88,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/leaf_crash.wav"
+},
+{
+"name": "leaf_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/leaf_rustle.wav"
+},
+{
+"name": "leaf_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.22,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/leaf_tick.wav"
+},
+{
+"name": "lean_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.56,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/lean_creak.wav"
+},
+{
+"name": "leaves_fall",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/leaves_fall.wav"
+},
+{
+"name": "leaves_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/leaves_rustle.wav"
+},
+{
+"name": "legs_boing",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/legs_boing.wav"
+},
+{
+"name": "lips_clamp",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.1,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/lips_clamp.wav"
+},
+{
+"name": "look_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/look_tick.wav"
+},
+{
+"name": "mime_boing",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/mime_boing.wav"
+},
+{
+"name": "mime_flop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/mime_flop.wav"
+},
+{
+"name": "mime_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/mime_tick.wav"
+},
+{
+"name": "monkey_chatter",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/monkey_chatter.wav"
+},
+{
+"name": "moral_swell",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 5.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/moral_swell.wav"
+},
+{
+"name": "morning_birds",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/morning_birds.wav"
+},
+{
+"name": "mud_drip",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/mud_drip.wav"
+},
+{
+"name": "mud_slab_slide",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.41,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/mud_slab_slide.wav"
+},
+{
+"name": "mud_splat",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/mud_splat.wav"
+},
+{
+"name": "nest_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/nest_rustle.wav"
+},
+{
+"name": "nod_ticks",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/nod_ticks.wav"
+},
+{
+"name": "owl_blink",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/owl_blink.wav"
+},
+{
+"name": "owl_far",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/owl_far.wav"
+},
+{
+"name": "owl_mumble",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/owl_mumble.wav"
+},
+{
+"name": "owl_shuffle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/owl_shuffle.wav"
+},
+{
+"name": "owl_yawn",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.13,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/owl_yawn.wav"
+},
+{
+"name": "pallu_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/pallu_rustle.wav"
+},
+{
+"name": "palm_open_whoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/palm_open_whoosh.wav"
+},
+{
+"name": "pat_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/pat_soft.wav"
+},
+{
+"name": "paw_touch",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/paw_touch.wav"
+},
+{
+"name": "pebble_plink",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.29,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/pebble_plink.wav"
+},
+{
+"name": "peel_crinkle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/peel_crinkle.wav"
+},
+{
+"name": "peel_squish",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/peel_squish.wav"
+},
+{
+"name": "point_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/point_tick.wav"
+},
+{
+"name": "pop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/pop.wav"
+},
+{
+"name": "pose_flourish",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/pose_flourish.wav"
+},
+{
+"name": "queue_lean_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/queue_lean_creak.wav"
+},
+{
+"name": "queue_murmur",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/queue_murmur.wav"
+},
+{
+"name": "queue_ooh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.15,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/queue_ooh.wav"
+},
+{
+"name": "rain_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 3.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/rain_soft.wav"
+},
+{
+"name": "rope_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/rope_creak.wav"
+},
+{
+"name": "rope_drop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/rope_drop.wav"
+},
+{
+"name": "sign_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sign_creak.wav"
+},
+{
+"name": "single_small_limp",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.35,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/single_small_limp.wav"
+},
+{
+"name": "sit_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sit_soft.wav"
+},
+{
+"name": "skid",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/skid.wav"
+},
+{
+"name": "skid_soft",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/skid_soft.wav"
+},
+{
+"name": "slate_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/slate_tick.wav"
+},
+{
+"name": "sled_bump",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.35,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sled_bump.wav"
+},
+{
+"name": "sled_scrape",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sled_scrape.wav"
+},
+{
+"name": "sled_settle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sled_settle.wav"
+},
+{
+"name": "sled_stop",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.45,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sled_stop.wav"
+},
+{
+"name": "slow_turn_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/slow_turn_creak.wav"
+},
+{
+"name": "soft_heart_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/soft_heart_tick.wav"
+},
+{
+"name": "soft_nudge",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/soft_nudge.wav"
+},
+{
+"name": "soft_rumble",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/soft_rumble.wav"
+},
+{
+"name": "sparkle_ting",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/sparkle_ting.wav"
+},
+{
+"name": "spit_mud",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/spit_mud.wav"
+},
+{
+"name": "stamp_flourish",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stamp_flourish.wav"
+},
+{
+"name": "stamp_thud",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stamp_thud.wav"
+},
+{
+"name": "stethoscope_jingle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stethoscope_jingle.wav"
+},
+{
+"name": "stethoscope_poke",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.34,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stethoscope_poke.wav"
+},
+{
+"name": "stethoscope_tick",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.27,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stethoscope_tick.wav"
+},
+{
+"name": "stone_tap",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stone_tap.wav"
+},
+{
+"name": "stool_creak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/stool_creak.wav"
+},
+{
+"name": "swing_land",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/swing_land.wav"
+},
+{
+"name": "tail_stretch",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tail_stretch.wav"
+},
+{
+"name": "tail_swish",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tail_swish.wav"
+},
+{
+"name": "tail_tap",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.27,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tail_tap.wav"
+},
+{
+"name": "tail_unbend_twinkle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tail_unbend_twinkle.wav"
+},
+{
+"name": "thump_rise",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.45,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/thump_rise.wav"
+},
+{
+"name": "thup_far",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.02,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/thup_far.wav"
+},
+{
+"name": "timelapse_whoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/timelapse_whoosh.wav"
+},
+{
+"name": "tiny_boing",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_boing.wav"
+},
+{
+"name": "tiny_gulp",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.53,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_gulp.wav"
+},
+{
+"name": "tiny_rustle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_rustle.wav"
+},
+{
+"name": "tiny_scamper",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.07,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_scamper.wav"
+},
+{
+"name": "tiny_skitter",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.8,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_skitter.wav"
+},
+{
+"name": "tiny_sniff",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_sniff.wav"
+},
+{
+"name": "tiny_tug",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.25,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tiny_tug.wav"
+},
+{
+"name": "title_stamp_thud",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/title_stamp_thud.wav"
+},
+{
+"name": "tortoise_shuffle",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tortoise_shuffle.wav"
+},
+{
+"name": "toss_whoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/toss_whoosh.wav"
+},
+{
+"name": "trumpet_happy",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/trumpet_happy.wav"
+},
+{
+"name": "trunk_cup_whoosh",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/trunk_cup_whoosh.wav"
+},
+{
+"name": "trunk_curl",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/trunk_curl.wav"
+},
+{
+"name": "trunk_inhale",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/trunk_inhale.wav"
+},
+{
+"name": "trunk_squeak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/trunk_squeak.wav"
+},
+{
+"name": "tummy_rumble_tiny",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/tummy_rumble_tiny.wav"
+},
+{
+"name": "water_rise",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 2.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/water_rise.wav"
+},
+{
+"name": "water_splash",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 1.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/water_splash.wav"
+},
+{
+"name": "whimper_comic",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/whimper_comic.wav"
+},
+{
+"name": "whisper_swish",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/whisper_swish.wav"
+},
+{
+"name": "whoosh_streak",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/whoosh_streak.wav"
+},
+{
+"name": "whump",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.87,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/whump.wav"
+},
+{
+"name": "zip_mouth",
+"kind": "sfx",
+"film": "ramu_monkey_doctor",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/zip_mouth.wav"
+},
+{
+"name": "SC01",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 4.83,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 11.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 18.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 24.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 19.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 15.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 17.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 21.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 19.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 15.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 11.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 19.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 18.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC13.wav"
+},
+{
+"name": "SC14",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 11.08,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC14.wav"
+},
+{
+"name": "SC15",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 14.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC15.wav"
+},
+{
+"name": "SC16",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 21.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC16.wav"
+},
+{
+"name": "SC17",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 10.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC17.wav"
+},
+{
+"name": "SC18",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 8.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC18.wav"
+},
+{
+"name": "SC19",
+"kind": "music",
+"film": "ramu_monkey_doctor",
+"seconds": 29.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/music/SC19.wav"
+},
+{
+"name": "SC01",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 4.83,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC01.wav"
+},
+{
+"name": "SC02",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 11.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC02.wav"
+},
+{
+"name": "SC03",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 18.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC03.wav"
+},
+{
+"name": "SC04",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 24.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC04.wav"
+},
+{
+"name": "SC05",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 19.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC05.wav"
+},
+{
+"name": "SC06",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 15.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC06.wav"
+},
+{
+"name": "SC07",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 17.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC07.wav"
+},
+{
+"name": "SC08",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 21.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC08.wav"
+},
+{
+"name": "SC09",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 19.17,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC09.wav"
+},
+{
+"name": "SC10",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 15.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC10.wav"
+},
+{
+"name": "SC11",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 11.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC11.wav"
+},
+{
+"name": "SC12",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 19.75,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC12.wav"
+},
+{
+"name": "SC13",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 18.33,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC13.wav"
+},
+{
+"name": "SC14",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 11.08,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC14.wav"
+},
+{
+"name": "SC15",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 14.92,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC15.wav"
+},
+{
+"name": "SC16",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 21.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC16.wav"
+},
+{
+"name": "SC17",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 10.42,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC17.wav"
+},
+{
+"name": "SC18",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 8.58,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC18.wav"
+},
+{
+"name": "SC19",
+"kind": "ambience",
+"film": "ramu_monkey_doctor",
+"seconds": 29.67,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/ambience/SC19.wav"
+},
+{
 "name": "birds",
 "kind": "sfx",
 "film": "ramu_pond",
@@ -3813,6 +5444,272 @@
 "film": "ramu_pond",
 "seconds": 20.0,
 "path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/ambience/SC10.wav"
+},
+{
+"name": "birds",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 59.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/birds.wav"
+},
+{
+"name": "boing",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/boing.wav"
+},
+{
+"name": "bounce",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.25,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/bounce.wav"
+},
+{
+"name": "bull_moo",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/bull_moo.wav"
+},
+{
+"name": "clack",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.15,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/clack.wav"
+},
+{
+"name": "clatter",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/clatter.wav"
+},
+{
+"name": "comedy_wobble",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/comedy_wobble.wav"
+},
+{
+"name": "crack",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/crack.wav"
+},
+{
+"name": "goat_bleat",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/goat_bleat.wav"
+},
+{
+"name": "magic_chime",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/magic_chime.wav"
+},
+{
+"name": "poof",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/poof.wav"
+},
+{
+"name": "rooster",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/rooster.wav"
+},
+{
+"name": "sizzle_kadhai",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/sizzle_kadhai.wav"
+},
+{
+"name": "steps_2s",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/steps_2s.wav"
+},
+{
+"name": "steps_4s",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/steps_4s.wav"
+},
+{
+"name": "steps_fast",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/steps_fast.wav"
+},
+{
+"name": "tock",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/tock.wav"
+},
+{
+"name": "whistle",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/whistle.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/whoosh.wav"
+},
+{
+"name": "whoosh_slow",
+"kind": "sfx",
+"film": "ramu_samosa_pilot",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_samosa_pilot/audio/sfx/whoosh_slow.wav"
+},
+{
+"name": "birds",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 59.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/birds.wav"
+},
+{
+"name": "boing",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/boing.wav"
+},
+{
+"name": "bounce",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.25,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/bounce.wav"
+},
+{
+"name": "bull_moo",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 1.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/bull_moo.wav"
+},
+{
+"name": "clack",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.15,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/clack.wav"
+},
+{
+"name": "clatter",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.7,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/clatter.wav"
+},
+{
+"name": "comedy_wobble",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/comedy_wobble.wav"
+},
+{
+"name": "crack",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.6,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/crack.wav"
+},
+{
+"name": "goat_bleat",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/goat_bleat.wav"
+},
+{
+"name": "poof",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.9,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/poof.wav"
+},
+{
+"name": "rooster",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 1.4,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/rooster.wav"
+},
+{
+"name": "steps_2s",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 2.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/steps_2s.wav"
+},
+{
+"name": "steps_4s",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/steps_4s.wav"
+},
+{
+"name": "steps_fast",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 4.0,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/steps_fast.wav"
+},
+{
+"name": "tock",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.3,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/tock.wav"
+},
+{
+"name": "whistle",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 3.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/whistle.wav"
+},
+{
+"name": "whoosh",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 0.5,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/whoosh.wav"
+},
+{
+"name": "whoosh_slow",
+"kind": "sfx",
+"film": "utkal_hindi_comedy",
+"seconds": 1.2,
+"path": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/utkal_hindi_comedy/audio/sfx/whoosh_slow.wav"
 },
 {
 "name": "birds",

@@ -7,6 +7,7 @@ Private. Our own Claude Code skills for the Kevit channel shorts and films, plus
 | `retention-story-short` | High-retention vertical story shorts: script linter, voice check, scorer, cast gate, art direction |
 | `cartoon-3d-short` | The render pipeline under it (three.js + Remotion, VoiceStudio narration, synth audio) |
 | `film-studio` | Long films through 11 stages with maker + reviewer agents (`_agents/`) |
+| `village-world-3d` | Blender Python village: leafy trees, six driven vehicles, the channel cast as jointed 3D figures |
 | `retention-long-video` | Retention study, plan checker and scorer for 5-15 min videos |
 | `mem-audit` | RAM audit for this Mac |
 | `graphify` | Knowledge-graph skill used by the global CLAUDE.md rules |

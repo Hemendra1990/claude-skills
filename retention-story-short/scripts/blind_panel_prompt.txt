@@ -1,0 +1,25 @@
+You are a strict senior art director reviewing the LOOK of two animated vertical shorts made for phone viewers. You are not told who made either one. Judge only what is in the frames.
+
+Folder: {DIR}
+It holds six frames of short A (A1.jpg to A6.jpg) and six frames of short B (B1.jpg to B6.jpg). Each set is sampled across its own film. Open and look at all twelve images at full size before you score (use the Read tool on each file). Do not look at any other folder or file.
+
+Ignore: the story, the captions' wording, the drawing style of the characters as a matter of taste (one may use simple figures, the other detailed ones; score how well each style is executed, not which style you prefer).
+
+Score each short from 1 to 10 on each of these eight criteria (half points allowed). Be strict: 5 is an ordinary web cartoon, 7 is good professional work, 9 is rare.
+1. Colour: palette, harmony, appeal.
+2. Texture and materials: surface quality, do materials read as what they are, any visible tiling or flat untextured areas.
+3. Lighting: direction, shadows, light on the characters, mood.
+4. Depth: layers from near to far, atmosphere, sense of a real place.
+5. Costume and character finish: detail, ornament, readability of the figures.
+6. Props and set dressing: quality and consistency of objects, trees, vehicles, furniture.
+7. Composition: framing, where the eye goes, crowding, anything cut off or covered by captions.
+8. Phone clarity: would it read crisp and clear on a small phone screen.
+
+Reply in exactly this form and nothing else:
+A: colour x, texture x, lighting x, depth x, costume x, props x, composition x, clarity x, TOTAL xx
+B: colour x, texture x, lighting x, depth x, costume x, props x, composition x, clarity x, TOTAL xx
+Winner: A or B (or tie)
+A weakest points: three short bullets naming specific frames
+B weakest points: three short bullets naming specific frames
+A strongest points: two short bullets
+B strongest points: two short bullets

@@ -11,6 +11,23 @@ Read that skill too and follow its pipeline, except where this file overrides it
 The reference is private study material. Take structure, numbers and technique. Never reuse its stories, scripts, characters, shots or voice, and never name it in a video or description.
 When the user asks for an exact copy of a reference video, explain that it would be a re-upload of someone else's work, then offer an original short on the same true mechanism told through a different true story. Search YouTube for the topic first: a viral short draws same-title clones within a day, so pick an angle none of them uses (the loop short did this, 2026-11-08).
 
+## Version 2 (2026-11-11): what changed
+The user reviewed the langur short against a new reference short and asked for a clearer, richer look and a fixed ending. These rules now lead:
+- **Crisp look:** start from `templates/crisp_world/` and read `references/crisp_look.md`. Detailed tiling textures with bump maps, standing grass,
+  leafy trees, a neutral tone map with a final sharpen, no grain, thin world lines, high-resolution actors.
+- **Real assets:** CC0 photographic materials, a sky HDRI for light and GLTF props from Poly Haven, loaded in three.js (`scripts/polyhaven_get.py`,
+  `templates/crisp_world/assets.ts`); hold the render from the outer component until they load.
+- **Modelled assets:** trees, plants, vehicles and furniture come from BlenderKit through the open Blender (`templates/blender_kit/`:
+  search, fetch, export to GLB) and load through `templates/crisp_world/bk.ts`. Sphere and cylinder trees are called placeholder geometry.
+  Read the last section of `references/crisp_look.md` (modelled assets round) before building the world.
+- **Judging the look:** blind A/B panels only (`scripts/blind_panel.py`, `scripts/blind_panel_prompt.txt`), eight reviewers, reported as returned.
+- **Ornamented, colourful cast:** every costume carries a pattern or ornament (quilt, stripes, checks, dots, sash, epaulettes, necklace, garland),
+  and no two leads share a colour. A uniformed crowd varies its colours. Colour animals from a real photo.
+- **Objects clearly visible:** a named object is at least a quarter of the frame width on its word; a lead's head is at least a fifth of it.
+- **Length 51-58 s** including the end card (about 200-210 words).
+- **Real-reference ending:** the last 2.6 s show "TRUE STORY", a freely licensed real photo with credit, and one or two real headlines as typed text.
+Earlier text below still applies where it does not contradict these five.
+
 ## How the audience is held
 
 Twenty videos, 175M views in three weeks from a 142K-subscriber channel. Production metrics barely vary between its hits and misses, so production is the entry ticket, and the story decides the outcome.
@@ -34,10 +51,10 @@ Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
 3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
 4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
 5. **Cast: stop and show the user. This is the one approval gate, and it is not optional.** Read `references/character_design.md`. Design a cast for this story, render the three sheets it describes, review them at full size, open them for the user, and wait for a clear yes. Change what they ask and show again. Do not stage shots, build the final world or render the video until they approve. Everything else in this skill runs without approval, this does not.
-6. **Read `references/lit_world.md` and `references/literal_visuals.md`, then plan the picture** before staging: give every spoken line its own literal, moving picture (see Show every line), one hero object, one continuous camera path, the light plan, the mechanism view, and the crowd for every shot (see Crowded backgrounds). Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
+6. **Read `references/crisp_look.md` (the current look), `references/lit_world.md` and `references/literal_visuals.md`, then plan the picture** before staging: give every spoken line its own literal, moving picture (see Show every line), one hero object, one continuous camera path, the light plan, the mechanism view, and the crowd for every shot (see Crowded backgrounds). Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
 7. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
-8. **Build** from `templates/lit_world/` (one connected three.js world, PNG cast cards, word-keyed `story.ts`), using `cartoon-3d-short` steps 4-10 for voice, sound and render, the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
-9. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 20/24 or more (the reference median); voice pitch is an expected miss for now. The score covers pacing, motion, colour statistics and sound. The four ART checks measure surface richness but not taste, so still build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
+8. **Build** from `templates/crisp_world/` (one connected three.js world with the crisp surface kit, live rigged actors, ornamented cast, word-keyed `dstory.ts`, end card; `templates/lit_world/` is the older base), using `cartoon-3d-short` steps 4-10 for voice, sound and render, the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
+9. **Score:** `$PY scripts/score_short.py final.mp4` (about 2 min). Each MISS names a measured gap. Fix misses caused by craft and re-render. Target 20/24 or more (the reference median); voice pitch is an expected miss for now, and with the real-reference end card "tail after last word" and "% of time voiced" are expected misses too. The score covers pacing, motion, colour statistics and sound. The four ART checks measure surface richness but not taste, so still build a side-by-side with a sheet from `references/sheets/` and judge the picture by eye. Check that the final wide shot reads on a phone, and report the art gap honestly.
 10. **Check every shot at full size, then deliver.** Thumbnails hide faults, and the score cannot see them: a broken final shot and a necklace across a face both passed 20/24. Extract one frame from each beat at 1080 wide and look at each one, especially the first shot and the last. In each frame, check that the beat's subject is actually in frame and matches its line, no caption covers a face, no half-face sits at the bottom edge, no sign is clipped, and the background is crowded. The last frame must read instantly as a picture. Do not call anything the best yet from contact sheets. Deliver with the score and YOUTUBE.md (title rules are in `script_craft.md`). Files over 30 MB do not reach the user's phone through SendUserFile, so also send a 720p share copy (`scale=720:1280`, about 2.8 Mbit/s, about 23 MB for 63 s).
 
 ## Crowded backgrounds (user rule 2026-11-08)
@@ -75,12 +92,12 @@ The percentages are where reference beats usually fall, not slots to fill. If th
 These replace base guidance because measurement contradicts it. None conflicts with a user rule.
 
 - **Hard cuts:** the base says "hard cuts on big jumps", which led to about 34 per video. Target under 6. Join shots into continuous camera paths.
-- **Ending:** the base asks for a visual button after the voice ends, which gives 1.5 s of tail. Cut about 0.3 s after the last word.
+- **Ending:** the narration still ends on the payoff word. Then hold the last shot for the 2.6 s real-reference end card (user rule 2026-11-11, `references/crisp_look.md`); the older rule was to cut 0.3 s after the last word.
 - **Camera:** creeping push-ins are not movement. Target about 40 % of frames in real moves.
 - **Brightness and detail:** target mean brightness about 0.64, not 0.76, and denser line detail. Build real darks.
-- **World look:** the lit three.js world in `references/lit_world.md`, replacing the base skill's two-tone painted toon world.
+- **World look:** the crisp look in `references/crisp_look.md` (version 2), built on the lit three.js world in `references/lit_world.md`.
 - **Hook:** no dates in the first sentence. Put years later as colour.
-- **Length:** default 50-66 s, not 68. Shorter is fine for a single twist.
+- **Length:** 51-58 s in total, end card included (user rule 2026-11-11); the older default was 50-66 s.
 - **Captions:** on (user decision 2026-11-05). See Captions below.
 - **Music level:** a real tune (melody and bass), about 12 LU under the voice between words (user feedback 2026-11-05, "Add bgm": the earlier reference-level bed at 19 LU under was inaudible on a phone). Per-word ducking keeps every word clear.
 

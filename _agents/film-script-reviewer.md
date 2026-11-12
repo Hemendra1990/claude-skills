@@ -1,7 +1,6 @@
 ---
 name: film-script-reviewer
 description: Stage 2 reviewer. Independently judges dialogue, shot plan and pacing.
-tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

@@ -1,0 +1,72 @@
+{
+ "textures": {
+  "red_sandstone_wall": {
+   "diff": "tex/red_sandstone_wall_diff.jpg",
+   "nor": "tex/red_sandstone_wall_nor.jpg",
+   "rough": "tex/red_sandstone_wall_rough.jpg"
+  },
+  "white_sandstone_blocks_02": {
+   "diff": "tex/white_sandstone_blocks_02_diff.jpg",
+   "nor": "tex/white_sandstone_blocks_02_nor.jpg",
+   "rough": "tex/white_sandstone_blocks_02_rough.jpg"
+  },
+  "clean_asphalt": {
+   "diff": "tex/clean_asphalt_diff.jpg",
+   "nor": "tex/clean_asphalt_nor.jpg",
+   "rough": "tex/clean_asphalt_rough.jpg"
+  },
+  "red_sandstone_pavement": {
+   "diff": "tex/red_sandstone_pavement_diff.jpg",
+   "nor": "tex/red_sandstone_pavement_nor.jpg",
+   "rough": "tex/red_sandstone_pavement_rough.jpg"
+  },
+  "brown_planks_03": {
+   "diff": "tex/brown_planks_03_diff.jpg",
+   "nor": "tex/brown_planks_03_nor.jpg",
+   "rough": "tex/brown_planks_03_rough.jpg"
+  },
+  "oak_wood_planks": {
+   "diff": "tex/oak_wood_planks_diff.jpg",
+   "nor": "tex/oak_wood_planks_nor.jpg",
+   "rough": "tex/oak_wood_planks_rough.jpg"
+  },
+  "bark_brown_02": {
+   "diff": "tex/bark_brown_02_diff.jpg",
+   "nor": "tex/bark_brown_02_nor.jpg",
+   "rough": "tex/bark_brown_02_rough.jpg"
+  },
+  "marble_tiles": {
+   "diff": "tex/marble_tiles_diff.jpg",
+   "nor": "tex/marble_tiles_nor.jpg",
+   "rough": "tex/marble_tiles_rough.jpg"
+  },
+  "plastered_wall": {
+   "diff": "tex/plastered_wall_diff.jpg",
+   "nor": "tex/plastered_wall_nor.jpg",
+   "rough": "tex/plastered_wall_rough.jpg"
+  },
+  "concrete_pavers": {
+   "diff": "tex/concrete_pavers_diff.jpg",
+   "nor": "tex/concrete_pavers_nor.jpg",
+   "rough": "tex/concrete_pavers_rough.jpg"
+  },
+  "leafy_grass": {
+   "diff": "tex/leafy_grass_diff.jpg",
+   "nor": "tex/leafy_grass_nor.jpg",
+   "rough": "tex/leafy_grass_rough.jpg"
+  }
+ },
+ "models": {
+  "painted_wooden_bench": "models/painted_wooden_bench/painted_wooden_bench.gltf",
+  "bananas": "models/bananas/bananas.gltf",
+  "planter_box_01": "models/planter_box_01/planter_box_01.gltf",
+  "potted_plant_02": "models/potted_plant_02/potted_plant_02.gltf",
+  "metal_office_desk": "models/metal_office_desk/metal_office_desk.gltf",
+  "wooden_crate_01": "models/wooden_crate_01/wooden_crate_01.gltf",
+  "wooden_picnic_table": "models/wooden_picnic_table/wooden_picnic_table.gltf",
+  "street_lamp_02": "models/street_lamp_02/street_lamp_02.gltf"
+ },
+ "hdris": {
+  "kloofendal_48d_partly_cloudy_puresky": "hdri/kloofendal_48d_partly_cloudy_puresky_1k.hdr"
+ }
+}

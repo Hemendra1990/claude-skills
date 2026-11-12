@@ -15,6 +15,14 @@ Take these principles, not the designs. Never use egg heads or stick limbs: the 
 ## The approved look
 The user approved this style on 2026-11-05: `approved_cast/royal_cast_sheet.jpg`, with poses and in-scene frames beside it. Treat it as the channel's house style for shorts and start every new cast from `templates/cast_vector_example.ts` (library copy: `cartoon-3d-short/templates/characters/royal_cast.ts`). Reuse faces, head shape, outline weight and helpers; design new costumes for each story. Reusable characters: Maharaja, priest, Edward VII, duke, prince, queen, sailor, surgeon.
 
+## Ornament and colour (version 2, user rule 2026-11-11)
+"The dress has to be ornament ready and colourful and different colours." A plain single-colour garment is no longer enough.
+- Give every costume a fabric pattern or an ornament: `pattern` (quilt, stripes, checks, dots, bandhani), `sash`, `epaul`, `neck`, `garland`
+  on a `Look`; `sash`, `epaul`, `vest`, `tie`, `scarf` on a rig animal. Code: `templates/crisp_world/ornament.ts`.
+- No two leads in one colour. A uniformed group shares one element (cap, sash) and varies garment colour and pattern.
+- Colour an animal from a real photo before the sheet (the flat silver langur read as metal).
+- Draw actors at canvas scale 1.25 so patterns stay sharp in a 2K close-up.
+
 ## Rules
 - Design the cast for this story. Every character's costume must be right for the place and period. Never put a period prop on a modern sprite, and never reuse a sprite whose clothes do not belong.
 - Real people should look like themselves in spirit: Edward VII gets a grey beard and stout build. Keep them dignified.

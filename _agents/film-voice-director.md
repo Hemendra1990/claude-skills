@@ -1,7 +1,6 @@
 ---
 name: film-voice-director
 description: Stage 8. Final performances, reactions, lip sync and dubs.
-tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

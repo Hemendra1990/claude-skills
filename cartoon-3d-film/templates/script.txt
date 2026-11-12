@@ -1,0 +1,207 @@
+# SCENE 1: रहस्यमयी आवाज़ | गाँव से शहर जाने वाली सड़क।
+@ 2.6 open_bus: old bus rattles through paddy fields, low tracking shot
+@ 1.5 open_in: inside, passengers dozing and chatting
+@ 1.7 bark1: BARK BARK BARK, everybody jumps
+BUZURG: अरे! ये कुत्ता कहाँ से आ गया?
+YATRI: कौन-सा कुत्ता? मुझे तो कुछ दिखाई नहीं दे रहा!
+NANDU: अरे भाई! बस में कुत्ता किसने चढ़ा दिया?
+BHOLA (ड्राइवर): अरे नंदू! पहले पता तो कर, आवाज़ कहाँ से आ रही है!
+@ 2.0 bark2: whine and a bark from the back, darkness under the last seat
+CHINTU (डरते हुए): दादी... मुझे लगता है बस में कोई छिपा हुआ है!
+@ 1.2 hold_hand: Dadi takes his hand, push in on the dark under the seat
+NARRATOR (रहस्यमयी आवाज़ में): आखिर उस चलती बस में कौन छिपा था? और वह यहाँ आया कैसे?
+NARRATOR (रहस्यमयी आवाज़ में): ये जानने के लिए हमें चलना होगा उस सुबह... जब इस सफर की शुरुआत हुई थी।
+@ 2.2 title: title over the village at sunrise
+
+# SCENE 2: गाँव की सुबह | रामपुर गाँव।
+@ 3.2 vill_wide: Rampur wakes up: well, women with pots, cattle, children off to school
+@ 2.2 vill_pack: Chintu stuffs his bag, Dadi ties parathas in a cloth
+CHINTU: दादी! जल्दी करो ना! बस छूट जाएगी!
+DADI (हँसते हुए): अरे महाराज! शहर भागा नहीं जा रहा है। पहले नाश्ता तो कर लो।
+CHINTU: लेकिन दादी, मैंने कभी इतनी लंबी बस यात्रा नहीं की!
+DADI: तो आज कर लेना। बहुत मजा आएगा।
+DADI: रास्ते में खेत देखना, नदी देखना, और सबसे जरूरी... खिड़की से हाथ बाहर मत निकालना!
+CHINTU: अरे दादी! मैं छोटा बच्चा नहीं हूँ!
+@ 0.8 vill_smile: Dadi smiles
+DADI: हाँ-हाँ, तुम तो बहुत बड़े हो गए हो!
+@ 1.4 vill_laugh: both laugh
+@ 1.8 vill_walk: they set off down the lane
+
+# SCENE 3: गाँव का बस स्टैंड | बरगद के पेड़ के नीचे छोटा बस स्टॉप।
+@ 2.8 stop_wide: the banyan bus stop: bench, chai stall, people with baskets, a farmer with his cycle
+@ 2.2 stop_horn: PAA PAA PAA far away, heads turn
+@ 3.0 stop_arrive: the bus arrives in a cloud of dust, board reads Rampur - Sonpur
+BHOLA: अरे रामपुर वालों! तैयार हो जाओ! शहर जाने वाली बस आ गई!
+CHAIWALA: भोला भैया! आज फिर बस की आवाज़ ट्रैक्टर जैसी आ रही है!
+BHOLA: अरे भाई, ये आवाज़ नहीं है... हमारी बस का संगीत है!
+@ 1.3 stop_laugh: people laugh
+@ 1.1 stop_door: Nandu swings the door open
+NANDU: चलो-चलो! जल्दी चढ़ो! शहर जाना है तो बस में बैठो, पेड़ पर नहीं!
+@ 1.4 stop_go: Chintu pulls Dadi toward the bus
+CHINTU: दादी! कितनी पुरानी बस है!
+DADI: पुरानी जरूर है, लेकिन इसने न जाने कितने लोगों को उनकी मंजिल तक पहुँचाया है।
+@ 2.6 stop_board: everybody climbs in
+
+# SCENE 4: बस के अंदर की दुनिया | बस का अंदरूनी हिस्सा।
+@ 2.4 in_wide: inside: blue seats, grilled windows, Nandu comes down the aisle with tickets
+@ 1.4 in_sit: Chintu takes the window, Dadi beside him
+NANDU: टिकट! टिकट! कहाँ जाना है?
+DADI: दो टिकट सोनपुर के।
+NANDU: दो टिकट सोनपुर के... और एक टिकट इस छोटे साहब का?
+CHINTU: मैं भी तो जा रहा हूँ!
+NANDU (मजाक में): अरे! मुझे लगा तुम बस में खेलने आए हो!
+@ 1.3 in_laugh: everyone laughs
+@ 1.8 in_notice: Chintu looks back: a girl sits sadly with a red collar in her hands
+CHINTU: दादी, वो लड़की रो क्यों रही है?
+DADI: पता नहीं बेटा। कभी-कभी किसी का मन उदास होता है।
+@ 0.9 in_turn: Chintu turns round to her
+CHINTU: क्या हुआ? तुम रो रही हो?
+MUNNI: मेरा शेरू खो गया है।
+CHINTU: शेरू कौन?
+MUNNI: मेरा छोटा-सा कुत्ता। सुबह से नहीं मिल रहा।
+@ 1.2 in_collar: she holds up the red collar
+MUNNI: ये उसका पट्टा है।
+@ 1.4 in_sad: Chintu's face falls
+
+# SCENE 5: सफर की शुरुआत | गाँव से बाहर निकलती सड़क और खेत।
+@ 2.4 go_start: Bhola starts the engine, the whole bus shakes
+@ 2.4 go_move: the bus pulls away from the banyan
+@ 3.6 go_fields: out of the window: paddy, a pond full of ducks, birds, farmers
+CHINTU (उत्साहित होकर): दादी! देखो-देखो! कितनी सारी बत्तखें!
+DADI: हाँ बेटा। ये सब इसी गाँव की खूबसूरती है।
+@ 2.4 go_cart: a bullock cart ahead, the bus slows behind it
+BHOLA (हॉर्न बजाते हुए): अरे रामू भैया! जरा रास्ता तो दीजिए!
+@ 0.9 go_ramu: the cart driver looks back
+RAMU: अरे भोला! बैल हैं, हवाई जहाज नहीं! थोड़ा सब्र रखो!
+@ 1.2 go_laugh1: the bus laughs
+NANDU: भाइयों! हमारी बस में सब्र मुफ्त है, लेकिन टिकट लेना जरूरी है!
+@ 1.2 go_laugh2: more laughing
+@ 2.2 go_scratch: khrr khrr from somewhere behind, Chintu looks round
+CHINTU: दादी, आपने कुछ सुना?
+DADI: क्या हुआ?
+CHINTU: जैसे कोई सीट के नीचे कुछ कर रहा हो।
+DADI: अरे बेटा, पुरानी बस है। कभी-कभी आवाज़ करती रहती है।
+@ 1.6 go_pass: the bus overtakes the cart
+
+# SCENE 6: रास्ते में चाय की दुकान | सड़क किनारे छोटा ढाबा।
+@ 2.8 dh_arrive: the bus stops at a roadside dhaba: clay stove, chai boiling, men on a charpai
+BHOLA: पाँच मिनट का आराम! जिसे चाय पीनी है, पी लो!
+@ 1.8 dh_off: Nandu and the passengers climb down
+CHINTU: दादी, मुझे बिस्कुट चाहिए!
+DADI: अभी तो घर से पराठे खाकर आए हो!
+CHINTU: दादी, बस में सफर करने से भूख जल्दी लगती है!
+NANDU (हँसते हुए): अरे छोटे साहब! फिर तो तुम्हारे लिए पूरी दुकान खरीदनी पड़ेगी!
+@ 1.1 dh_smile: smiles all round
+@ 1.8 dh_whine: a soft whine from inside the bus, Chintu freezes
+CHINTU: दादी! इस बार मैंने जरूर सुना!
+DADI: क्या सुना? || क्या सुना।
+CHINTU: किसी छोटे जानवर की आवाज़!
+@ 2.4 dh_search: Nandu climbs back in and looks under the seats
+NANDU: अरे! यहाँ तो कुछ भी नहीं है।
+@ 2.4 dh_prints: under the last seat: little muddy paw prints
+CHINTU (धीरे से): ये पैर के निशान किसके हैं?
+@ 1.1 dh_horn: Bhola honks
+BHOLA: चलो भाई! समय हो गया!
+@ 1.6 dh_board: everybody back on
+NARRATOR: चिंटू को अब यकीन होने लगा था कि बस में कुछ तो जरूर है... लेकिन वह क्या था?
+
+# SCENE 7: नदी का छोटा पुल | खेतों के बीच एक छोटा पुल और नदी।
+@ 2.8 br_clouds: clouds gather, the bus heads for a narrow bridge over a clear little river
+@ 1.8 br_river: Chintu watches the river from the window
+CHINTU: दादी! नदी कितनी सुंदर है!
+DADI: हाँ बेटा। बारिश में तो ये और भी सुंदर हो जाती है।
+@ 2.0 br_goats: goats wander onto the road, Bhola brakes hard
+BHOLA: अरे भाई! ये बकरियाँ भी आज शहर घूमने निकली हैं क्या?
+@ 1.4 br_herd: a goatherd comes running
+CHARWAHA: माफ करना भोला काका! अभी हटा देता हूँ!
+@ 0.8 br_peek: Nandu leans out
+NANDU: अरे जल्दी करो भाई! हमारी बस में लोग बैठे हैं, बकरियाँ नहीं!
+@ 1.1 br_laugh: laughter
+@ 2.0 br_bark: whine and BARK from the back, louder, something moves under the seat
+CHINTU: वही आवाज़! दादी, इस बार बिल्कुल पीछे से आई!
+@ 1.5 br_munni: Munni spins round too
+
+# SCENE 8: बस का रहस्य खुला! | पुल के आगे सड़क किनारे।
+@ 2.0 rv_go: the goats clear, the bus rolls over the bridge
+@ 1.5 rv_bump: DHADAAM, a pothole, everybody bounces
+@ 2.4 rv_out: a small white-and-brown puppy tumbles out from under the back seat and stands in the aisle
+@ 0.9 rv_gasp: gasps
+BUZURG: अरे बाप रे! कुत्ता!
+YATRI: इसी की आवाज़ आ रही थी!
+NANDU: अरे! ये महाराज कहाँ से आ गए?
+CHINTU: दादी! देखो! कुत्ते का बच्चा!
+@ 1.8 rv_walk: the puppy pads toward Munni
+MUNNI (हैरानी और खुशी से): शेरू!!!
+@ 2.4 rv_run: he runs, she scoops him up
+MUNNI: शेरू! तू यहाँ कैसे आ गया? मैं तुझे सुबह से ढूँढ रही थी!
+@ 1.6 rv_hug: she hugs him, the bus smiles
+CHINTU: तो ये पूरे समय बस में हमारे साथ था!
+NANDU: वाह रे शेरू! बिना टिकट के पूरा शहर घूमने जा रहा था!
+@ 1.8 rv_laugh: the whole bus roars
+
+# SCENE 9: शेरू बस में कैसे आया? | बस के अंदर।
+@ 1.8 how_wide: Munni cuddles Sheru, Nandu and Chintu gather round
+CHINTU: मुन्नी, लेकिन शेरू बस में आया कैसे?
+MUNNI: मुझे नहीं पता। सुबह जब मैं घर से निकली, तब शेरू कहीं दिखाई नहीं दिया।
+MAA: शायद जब हम बस में चढ़ रहे थे, तब ये चुपके से हमारे पीछे-पीछे बस में आ गया होगा।
+MUNNI: देखो ना माँ! ये मेरा पीछा करते-करते शहर तक आ गया!
+NANDU: अरे वाह! मालिक का इतना प्यार! और ऊपर से बिना टिकट का सफर!
+BHOLA (पीछे देखकर मुस्कुराते हुए): कोई बात नहीं नंदू! आज शेरू का टिकट हमारी तरफ से!
+@ 1.4 how_laugh: laughter
+CHINTU: शेरू, अगली बार बस में चढ़ना तो पहले बता देना!
+@ 1.4 how_pet: Chintu pets the puppy
+DADI: देखा बेटा, कभी-कभी सफर में अनजान लोग भी अपने बन जाते हैं।
+@ 1.4 how_smile: Chintu smiles
+
+# SCENE 10: रास्ते में एक छोटी परेशानी | बारिश से गीली ग्रामीण सड़क।
+@ 3.0 rn_rain: light rain, a big branch lies across the road, the bus stops
+@ 1.0 rn_horn: PON PON
+BHOLA: अरे! लगता है बारिश में पेड़ की बड़ी टहनी टूटकर रास्ते में गिर गई है।
+NANDU: अब क्या होगा काका?
+BHOLA: क्या होगा? सब मिलकर हटाएँगे!
+@ 2.4 rn_down: Bhola and the passengers climb down into the rain
+DADI: अरे बेटा, ध्यान से! फिसलना मत।
+@ 3.2 rn_work: Chintu and the children drag away the small branches
+@ 2.8 rn_heave: Nandu and Bhola heave the big branch aside
+MUNNI: देखो शेरू! सब मिलकर रास्ता साफ कर रहे हैं!
+@ 1.8 rn_clear: the road is clear
+BHOLA: चलो भाई! रास्ता साफ हो गया। सब अपनी जगह बैठ जाओ!
+@ 1.6 rn_back: Chintu climbs back in, pleased
+DADI: आज तो तुमने बहुत अच्छा काम किया।
+CHINTU: दादी, जब सब मिलकर काम करते हैं, तो मुश्किल काम भी आसान हो जाता है!
+@ 1.2 rn_smile: Dadi smiles
+
+# SCENE 11: शहर की ओर आखिरी सफर | ग्रामीण सड़क से छोटे शहर की ओर।
+@ 3.2 tw_sun: the rain stops, sunbeams through the clouds, the bus rolls past villages and shops
+@ 2.8 tw_pass: children on cycles, women selling vegetables, a temple, a chai stall
+CHINTU: दादी! मुझे तो पता ही नहीं था कि बस में सफर करना इतना मजेदार होता है!
+DADI: सफर हमेशा अच्छा होता है बेटा, बस देखने वाली नज़र होनी चाहिए।
+CHINTU: आज मैंने कितनी सारी चीजें देखीं! खेत, नदी, पुल, ढाबा और शेरू भी!
+DADI: और एक बात सीखी? || और एक बात सीखी।
+CHINTU: कौन-सी? || कौन सी।
+DADI: मुश्किल समय में सबको एक-दूसरे की मदद करनी चाहिए।
+CHINTU: हाँ दादी! आज तो सबने मिलकर रास्ता साफ किया था!
+@ 1.4 tw_play: at the back Munni and Sheru play
+MUNNI: चिंटू! शहर पहुँचकर हम फिर मिलेंगे ना?
+CHINTU: बिल्कुल! और अगली बार शेरू को पहले से सीट दिलवाएँगे!
+@ 1.4 tw_laugh: laughter
+@ 2.4 tw_town: the little town ahead
+
+# SCENE 12: मंजिल पर पहुँच गए! | सोनपुर का छोटा बस स्टैंड।
+@ 2.8 st_enter: the bus turns into Sonpur bus stand: buses, shops, rickshaws, a crowd
+@ 1.4 st_stop: it wheezes to a stop
+NANDU: सोनपुर आ गया! सोनपुर! जिनको उतरना है, अपना सामान संभाल लो!
+@ 1.6 st_up: Chintu lifts his bag, Munni stands with Sheru in her arms
+MUNNI: चिंटू, आज तुम्हारे साथ बहुत मजा आया!
+CHINTU: मुझे भी! शेरू का ध्यान रखना!
+NANDU: और अगली बार शेरू का टिकट जरूर कटवाना!
+@ 1.2 st_laugh: laughter
+@ 2.4 st_down: Dadi and Chintu climb down
+@ 1.1 st_look: Chintu looks back at the bus
+CHINTU: दादी! अगली बार मैं फिर इसी बस से सफर करूँगा!
+DADI: जरूर बेटा। लेकिन इस बार सफर में पराठे तुम बनाकर लाना!
+@ 1.4 st_laugh2: Chintu laughs
+NARRATOR: कभी-कभी हमारी जिंदगी के सबसे खूबसूरत पल किसी बड़ी मंजिल पर नहीं,
+NARRATOR: बल्कि उस रास्ते में मिलते हैं... जिस पर हम दूसरों के साथ सफर करते हैं।
+@ 3.0 st_leave: PAA PAA PAA, the bus pulls away
+@ 4.5 end_card: end card

@@ -1,6 +1,6 @@
 ---
 name: film-studio
-description: Produce a long animated film (5-15 minutes) for any audience, kids, family or general, through eleven stages, Story, Script, Character Design, Storyboard, Animatic, Backgrounds, Animation, Voice, Sound, Editing and Final Film, with a maker and an independent reviewer at each stage, plus a retention doctor for the first minute and an analyst for YouTube Studio data. Built because our films lost viewers inside a minute. Use this whenever the user wants a long video, a film, a long cartoon, a story video, a new Kevit or Ramu Kaka film, a new episode, or asks for the film crew or production agents, even if they do not name this skill. Vertical shorts use retention-story-short instead.
+description: Produce a long animated film (5-15 minutes) for any audience, kids, family or general, through eleven stages, Story, Script, Character Design, Storyboard, Animatic, Backgrounds, Animation, Voice, Sound, Editing and Final Film, with a maker and an independent reviewer at each stage, plus a retention doctor for the first minute and an analyst for YouTube Studio data. Built because our films lost viewers inside a minute. Use this whenever the user wants a long video, a film, a long cartoon, a story video, a new Kevit or Ramu Kaka film, a new episode, or asks for the film crew or production agents, even if they do not name this skill. Vertical shorts use retention-story-short instead; a single-director long video in the cartoon shorts' 3D style uses cartoon-3d-long.
 ---
 
 # Film studio

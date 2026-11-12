@@ -1,7 +1,6 @@
 ---
 name: film-retention-doctor
 description: Independent retention reviewer at stages 1, 2, 5 and 10. Hunts the six causes of early exits, above all in the first minute.
-tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

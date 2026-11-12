@@ -1,7 +1,6 @@
 ---
 name: film-character-designer
 description: Stage 3. Designs the cast and renders the sheets for producer approval.
-tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.
