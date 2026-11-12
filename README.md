@@ -41,17 +41,20 @@ The other repositories (all private, account `Hemendra1990`):
 
 The newday films read each other's assets by relative path (`../village_vehicles`, `../super_mamu`), so keep those folder names.
 
-Finished videos are too large for git and are attached to releases instead:
+Exported videos (the finished shorts and films) are deliberately **not** backed up on GitHub: the sources rebuild them, and the
+published ones are on the channel. No project needs a video as an input. (An upload of the exports was started on 2026-11-12 and
+stopped on request; the release `finals-2026-11-12` on `elephants-bees` and `final-2026-11-12` on `newday-super-mamu` hold a partial
+set. Do not rely on them.)
 
-| Release | Holds |
-|---|---|
-| `elephants-bees` / `finals-2026-11-12` | every short's and film's master, phone and share copy, named `<story folder>__<file>` |
-| `cartoon` / `masters-2026-11-12` | ToonStudio film masters, Gully Cricket, Utkal village movies and Blender file |
-| `newday-village-vehicles` / `finals-2026-11-12` | village family films |
-| `newday-super-mamu` / `final-2026-11-12`, `newday-kevit-1987` / `final-2026-11-12` | the two masters (and one large model file) |
-| `claude-skills` / `machine-move-2026-11-12` | the VoiceStudio app |
+Required files over git's 100 MB limit are release assets:
 
-Download, for example: `gh release download finals-2026-11-12 -R Hemendra1990/elephants-bees -p "mountain-man-film__*"`.
+| Release | File | Goes to |
+|---|---|---|
+| `claude-skills` / `machine-move-2026-11-12` | `VoiceStudio-0.5.7-macOS.zip` | `/Applications` (step 7) |
+| `cartoon` / `large-files-2026-11-12` | `utkal_full_village_movie.blend` | the `cartoon` repository root |
+| `newday-kevit-1987` / `assets-2026-11-12` | `jacaranda_tree.bin` | `kevit_1987/assets/polyhaven/models/jacaranda_tree/` |
+
+Download, for example: `gh release download large-files-2026-11-12 -R Hemendra1990/cartoon`.
 
 ## Set up a new machine
 
@@ -171,6 +174,8 @@ drive it are in the repositories (`elephants-bees/blender/`, `cartoon/projects/v
 
 ## Not on GitHub at all
 
+- Exported videos: the masters, phone and share copies in the story folders (`~/*-short`, `~/*-film`, `~/funny-series`) and the
+  film masters that `cartoon` ignores. Copy by disk if you want the files.
 - API key files: `cartoon/gemini-key.textClipping`, `newday/meshy-key.textClipping`, and the keys inside `~/.claude.json`. Carry them by hand.
 - Render intermediates (frames, stems, drafts): about 60 GB across the story folders and the repositories' ignored folders. All of
   it is rebuilt from the sources.
