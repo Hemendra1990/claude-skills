@@ -21,6 +21,7 @@ Last full backup: 2026-11-12 (before a machine change).
 | `village-world-3d/` | Blender Python village: trees, vehicles, the cast as jointed 3D figures | `~/.claude/skills/` |
 | `mem-audit/`, `graphify/` | RAM audit; knowledge-graph skill used by the global rules | `~/.claude/skills/` |
 | `_agents/` | The 24 `film-*` agents that `film-studio` uses | `~/.claude/agents/` |
+| `_config/agents_installed/` | The same agents exactly as installed on the old machine (they still carry a fixed `tools:` line that `_agents/` dropped on 9 November; use these if an agent misbehaves) | `~/.claude/agents/` |
 | `_claude_ai_skills/` | Backup copies of `film-director` and `cartoon-scene-builder` (they live in the claude.ai account) | see step 5 |
 | `_memory/` | Claude's project memory for the three video project folders | `~/.claude/projects/<same name>/memory/` |
 | `_config/` | Global `CLAUDE.md`, `settings.json`, hooks, plugin list, Python package lists, tool versions | `~/.claude/` (see step 6) |
