@@ -26,12 +26,31 @@ Last full backup: 2026-11-12 (before a machine change).
 | `_config/` | Global `CLAUDE.md`, `settings.json`, hooks, plugin list, Python package lists, tool versions | `~/.claude/` (see step 6) |
 | `_voices/` | VoiceStudio voice profiles: database, reference recordings, the list in `profiles.md` | `~/Library/Application Support/OmniVoice/` |
 
-The other two repositories (both private, same account):
+The other repositories (all private, account `Hemendra1990`):
 
-- `Hemendra1990/elephants-bees`: the Remotion + three.js project with every short and film, and `stories/` (script, YouTube kit,
-  audio scripts, voice text and cast sheets of each story). Work is on the branch `calf-short`.
-- `Hemendra1990/cartoon`: ToonStudio films, the score engine (`toonstudio/film/music.py`), Blender village projects. Work is on the
-  branch `film-7-more-than-a-smile`.
+| Repository | What it holds | Clone to | Branch |
+|---|---|---|---|
+| `elephants-bees` | Remotion + three.js project with every short and film; `stories/` has the script, YouTube kit, audio scripts, voice text and cast sheets of each story | `/Volumes/Learning/KevitChannel2DAnimation/elephants-bees` | `calf-short` |
+| `cartoon` | ToonStudio films, the score engine (`toonstudio/film/music.py`), Blender village projects | `/Volumes/Learning/KevitChannel2DAnimation/cartoon` | `film-7-more-than-a-smile` |
+| `newday-village-vehicles` | Village family films (Blender + Meshy) and the 3D asset library the newday films share | `.../KevitChannel2DAnimation/newday/village_vehicles` | `meshy-assets` |
+| `newday-super-mamu` | Super Mamu film | `.../KevitChannel2DAnimation/newday/super_mamu` | `main` |
+| `newday-kevit-1987` | Kevit 1987 Mein film | `.../KevitChannel2DAnimation/newday/kevit_1987` | `main` |
+| `newday-indian-3d-asset-library` | Asset library tools and catalogue | `.../KevitChannel2DAnimation/newday/Indian_3D_Asset_Library` | `main` |
+| `blender-demos` | Hindi Blender demos v1-v7 and live stage tools | `.../KevitChannel2DAnimation/blender-demos` | `main` |
+
+The newday films read each other's assets by relative path (`../village_vehicles`, `../super_mamu`), so keep those folder names.
+
+Finished videos are too large for git and are attached to releases instead:
+
+| Release | Holds |
+|---|---|
+| `elephants-bees` / `finals-2026-11-12` | every short's and film's master, phone and share copy, named `<story folder>__<file>` |
+| `cartoon` / `masters-2026-11-12` | ToonStudio film masters, Gully Cricket, Utkal village movies and Blender file |
+| `newday-village-vehicles` / `finals-2026-11-12` | village family films |
+| `newday-super-mamu` / `final-2026-11-12`, `newday-kevit-1987` / `final-2026-11-12` | the two masters (and one large model file) |
+| `claude-skills` / `machine-move-2026-11-12` | the VoiceStudio app |
+
+Download, for example: `gh release download finals-2026-11-12 -R Hemendra1990/elephants-bees -p "mountain-man-film__*"`.
 
 ## Set up a new machine
 
@@ -57,6 +76,13 @@ gh auth login
 mkdir -p /Volumes/Learning/KevitChannel2DAnimation && cd /Volumes/Learning/KevitChannel2DAnimation
 git clone -b film-7-more-than-a-smile https://github.com/Hemendra1990/cartoon.git
 git clone -b calf-short https://github.com/Hemendra1990/elephants-bees.git
+git clone https://github.com/Hemendra1990/blender-demos.git
+mkdir -p newday && cd newday
+git clone -b meshy-assets https://github.com/Hemendra1990/newday-village-vehicles.git village_vehicles
+git clone https://github.com/Hemendra1990/newday-super-mamu.git super_mamu
+git clone https://github.com/Hemendra1990/newday-kevit-1987.git kevit_1987
+git clone https://github.com/Hemendra1990/newday-indian-3d-asset-library.git Indian_3D_Asset_Library
+cd ..
 cd elephants-bees && npm install
 mkdir -p /Volumes/Learning/remotion-tmp          # render scratch space the scripts expect
 ```
@@ -142,9 +168,10 @@ drive it are in the repositories (`elephants-bees/blender/`, `cartoon/projects/v
 5. To refresh the backups before the next move: copy `~/.claude/projects/<project>/memory/` into `_memory/`, copy
    `~/Library/Application Support/OmniVoice/` (`omnivoice.db`, `voices/`, `prefs.json`) into `_voices/OmniVoice/`, and commit.
 
-## Not in any repository
+## Not on GitHub at all
 
-- Finished videos, renders, audio stems: `~/*-short`, `~/*-film` on the old machine (about 38 GB). Copy by disk if you want the files
-  themselves.
-- Files over GitHub's 100 MB limit in `cartoon` (listed at the end of its `.gitignore`).
-- API keys and logins.
+- API key files: `cartoon/gemini-key.textClipping`, `newday/meshy-key.textClipping`, and the keys inside `~/.claude.json`. Carry them by hand.
+- Render intermediates (frames, stems, drafts): about 60 GB across the story folders and the repositories' ignored folders. All of
+  it is rebuilt from the sources.
+- Claude memory of projects other than the three video folders (`~/.claude/projects/*/memory`), and anything outside
+  `/Volumes/Learning/KevitChannel2DAnimation` and the story folders in the home folder. These were not looked at.
