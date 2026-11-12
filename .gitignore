@@ -23,6 +23,14 @@
 !cartoon-3d-long/**
 !village-world-3d/
 !village-world-3d/**
+!_claude_ai_skills/
+!_claude_ai_skills/**
+!_memory/
+!_memory/**
+!_config/
+!_config/**
+!_voices/
+!_voices/**
 __pycache__/
 *.pyc
 .DS_Store

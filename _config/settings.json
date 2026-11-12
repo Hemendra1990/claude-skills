@@ -1,0 +1,172 @@
+{
+  "cleanupPeriodDays": 3650000,
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "model": "fable",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/Users/hemendra/.nvm/versions/node/v20.11.0/bin/node\" \"/Users/hemendra/.claude/hooks/caveman-activate.js\"",
+            "timeout": 5,
+            "statusMessage": "Loading caveman mode..."
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/Users/hemendra/.nvm/versions/node/v20.11.0/bin/node\" \"/Volumes/Learning/claude-graphify/collectors/claude-code-collector/src/hooks/session-start.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/Users/hemendra/.nvm/versions/node/v20.11.0/bin/node\" \"/Users/hemendra/.claude/hooks/caveman-mode-tracker.js\"",
+            "timeout": 5,
+            "statusMessage": "Tracking caveman mode..."
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/Users/hemendra/.nvm/versions/node/v20.11.0/bin/node\" \"/Volumes/Learning/claude-graphify/collectors/claude-code-collector/src/hooks/user-prompt-submit.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/Users/hemendra/.nvm/versions/node/v20.11.0/bin/node\" \"/Volumes/Learning/claude-graphify/collectors/claude-code-collector/src/hooks/post-tool-use.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/Users/hemendra/.nvm/versions/node/v20.11.0/bin/node\" \"/Volumes/Learning/claude-graphify/collectors/claude-code-collector/src/hooks/stop.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash /Users/hemendra/.claude/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "frontend-design@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": false,
+    "caveman@caveman": true,
+    "mattpocock-skills@claude-plugins-official": true,
+    "typesafe@typesafe-ai": true,
+    "cc-plugin-you-should-know@builtin": true,
+    "21st@21st": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    },
+    "typesafe-ai": {
+      "source": {
+        "source": "github",
+        "repo": "typesafe-ai/skills"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    "21st": {
+      "source": {
+        "source": "github",
+        "repo": "21st-dev/claude-code-plugin"
+      }
+    }
+  },
+  "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-fable-5-1": {
+      "effortLevel": "high"
+    },
+    "claude-opus-5": {
+      "effortLevel": "xhigh"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high"
+    }
+  },
+  "tui": "fullscreen",
+  "skipDangerousModePermissionPrompt": true,
+  "skipWorkflowUsageWarning": true,
+  "switchModelsOnFlag": false,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Bash(mvn clean package -DskipTests:*) in unity-common-config or service subdirectories of this repo — frequent build step but skips test verification, worth a confirm",
+      "Writes to tools/security/prod_secrets.py or .claude/tools/payments-webhook-secret in this repo"
+    ],
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: Not queryable here (no git remotes configured for this repo — origin/HEAD unset); assume private until confirmed otherwise",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: None configured",
+      "**Default / protected branches**: Not queryable here (no remotes, gh lookup unavailable)",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine with open internet",
+      "**Source control**: The trusted repo (/Volumes/Java/Projects/CRM/All-UnitySphere) only — no remotes configured, no additional orgs",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: unity-gateway-service (API Gateway, port 8089), unity-identity-service (Auth, port 8070), unity-config-service (Config Server, port 9191), unity-crm-service (Core CRM, port 8080/8083), unity-fd-app-service (Form designer runtime, port 8085) — local dev services defined in this repo's CLAUDE.md and compose.yml",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: .claude/tools/payments-webhook-secret and tools/security/prod_secrets.py (filenames suggest payment/secret material) — share only with audiences cleared at the [named+specifics] bar; .env and .env.*.local files per .gitignore",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries prod or production as a whole word or name segment — includes tools/security/prod_secrets.py and any -prod.properties config variants referenced in this repo's CLAUDE.md",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries prod or production as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development (enterprise CRM platform — Unity Sphere, multi-service Java/Spring Boot + Next.js monorepo)",
+      "**Trusted repo**: /Volumes/Java/Projects/CRM/All-UnitySphere (no remotes configured)",
+      "**Org-specific CLIs**: None configured"
+    ]
+  }
+}

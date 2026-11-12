@@ -1,0 +1,8 @@
+- [2.5D character goal](2-5d-character-goal.md) — agent-only animation of moustached village character; reference image is a stock style target
+- [No film-director skill](no-film-director-skill.md) — user finds it too lengthy; build directly instead
+- [Meshy for characters](meshy-for-characters.md) — use Meshy MCP + meshyrig.py for 3D characters; confirm credits first
+- [No extreme close-ups on Meshy models](no-extreme-closeups-meshy.md) — faces head-and-shoulders or wider, no hand inserts, thumbnails from 4K stills
+- [Lip-sync required](lip-sync-required.md) — speaking characters need moving mouths synced to voice; use kevit_1987/src/mouth.py
+- [Film quality bar](film-quality-bar.md) — user rejected first Kevit 1987 cut: blink, eye contact, mouth placement, real-looking sets, prop contact, camera moves, childish voice, old-style BGM; Katoon spec; test clips before long renders
+- [Royalty-free music + credits](royalty-free-music-credits.md) — recorded no-copyright Indian music/SFX, not synth; credits and licences in YOUTUBE.md
+- [One render worker on 16 GB](one-render-worker-16gb.md) — heavy Blender sets: 1 worker 2.4 s/frame, parallel workers thrash memory

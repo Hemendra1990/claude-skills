@@ -1,0 +1,42 @@
+{
+  "analytics_last_version": "0.5.7",
+  "asr_model_faster": "Systran/faster-whisper-small",
+  "asr_backend": "faster-whisper",
+  "translation_backend": "argos",
+  "performance_profile": {
+    "global": "quality",
+    "resolved": {
+      "tts": "quality",
+      "asr": "balanced",
+      "dictation": "fast",
+      "diarisation": "quality",
+      "translation": "fast",
+      "llm": "quality"
+    }
+  },
+  "hf_endpoint_auto": {
+    "endpoint": "https://huggingface.co",
+    "reachable": true,
+    "latency_ms": 73.3,
+    "checked_at": 1793101975.0487459,
+    "results": [
+      {
+        "endpoint": "https://huggingface.co",
+        "reachable": true,
+        "latency_ms": 73.3,
+        "error": ""
+      },
+      {
+        "endpoint": "https://hf-mirror.com",
+        "reachable": true,
+        "latency_ms": 459.2,
+        "error": ""
+      }
+    ]
+  },
+  "dictation.model_id": "sherpa-whisper-tiny",
+  "generation_history_cap": 200,
+  "analytics_enabled": false,
+  "analytics_prompted": true,
+  "hf_endpoint_mode": "manual"
+}

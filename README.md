@@ -1,26 +1,150 @@
 # claude-skills
 
-Private. Our own Claude Code skills for the Kevit channel shorts and films, plus the 24 `film-*` agents that `film-studio` uses.
+Private. Everything Claude needs to make the Kevit channel shorts and films: our own skills, the film crew agents, backups of
+the video skills kept in the claude.ai account, the project memory, the Claude configuration and the voice profiles.
 
-| Skill | What it does |
-|---|---|
-| `retention-story-short` | High-retention vertical story shorts: script linter, voice check, scorer, cast gate, art direction |
-| `cartoon-3d-short` | The render pipeline under it (three.js + Remotion, VoiceStudio narration, synth audio) |
-| `film-studio` | Long films through 11 stages with maker + reviewer agents (`_agents/`) |
-| `village-world-3d` | Blender Python village: leafy trees, six driven vehicles, the channel cast as jointed 3D figures |
-| `retention-long-video` | Retention study, plan checker and scorer for 5-15 min videos |
-| `mem-audit` | RAM audit for this Mac |
-| `graphify` | Knowledge-graph skill used by the global CLAUDE.md rules |
+**Keep this repository private.** `references/` folders hold study frames from other channels, `_voices/` holds reference
+recordings of real voices, and `_memory/` holds working notes.
 
-`references/` folders contain private study frames from reference channels. Do not make this repository public.
+Last full backup: 2026-11-12 (before a machine change).
 
-## Install on another machine
+## What is here
+
+| Folder | What it is | Where it goes on a machine |
+|---|---|---|
+| `cartoon-3d-short/` | Render pipeline for vertical shorts (three.js + Remotion, VoiceStudio narration, synth audio) | `~/.claude/skills/` |
+| `retention-story-short/` | High-retention shorts: script linter, voice check, scorer, cast gate, lit world kit, crisp look, blind panel, Blender kit | `~/.claude/skills/` |
+| `cartoon-3d-long/` | 5-10 minute narrator-led 16:9 videos in the shorts' look | `~/.claude/skills/` |
+| `cartoon-3d-film/` | Supplied screenplay to a long dialogue film (character voices, lip-sync, chunked render) | `~/.claude/skills/` |
+| `film-studio/` | Long films through 11 stages with maker and reviewer agents | `~/.claude/skills/` |
+| `retention-long-video/` | Retention study, plan checker and scorer for 5-15 minute videos | `~/.claude/skills/` |
+| `village-world-3d/` | Blender Python village: trees, vehicles, the cast as jointed 3D figures | `~/.claude/skills/` |
+| `mem-audit/`, `graphify/` | RAM audit; knowledge-graph skill used by the global rules | `~/.claude/skills/` |
+| `_agents/` | The 24 `film-*` agents that `film-studio` uses | `~/.claude/agents/` |
+| `_claude_ai_skills/` | Backup copies of `film-director` and `cartoon-scene-builder` (they live in the claude.ai account) | see step 5 |
+| `_memory/` | Claude's project memory for the three video project folders | `~/.claude/projects/<same name>/memory/` |
+| `_config/` | Global `CLAUDE.md`, `settings.json`, hooks, plugin list, Python package lists, tool versions | `~/.claude/` (see step 6) |
+| `_voices/` | VoiceStudio voice profiles: database, reference recordings, the list in `profiles.md` | `~/Library/Application Support/OmniVoice/` |
+
+The other two repositories (both private, same account):
+
+- `Hemendra1990/elephants-bees`: the Remotion + three.js project with every short and film, and `stories/` (script, YouTube kit,
+  audio scripts, voice text and cast sheets of each story). Work is on the branch `calf-short`.
+- `Hemendra1990/cartoon`: ToonStudio films, the score engine (`toonstudio/film/music.py`), Blender village projects. Work is on the
+  branch `film-7-more-than-a-smile`.
+
+## Set up a new machine
+
+Paths matter. The skills, the memory and several scripts name `/Volumes/Learning/KevitChannel2DAnimation/...` and `/Users/hemendra/...`.
+The simplest way is to recreate the same paths: use the same macOS user name (`hemendra`), and in Disk Utility add an APFS volume
+called `Learning` (it shares the disk's space, no partitioning) so that `/Volumes/Learning` exists. If you choose other paths, search
+the skills for the old ones and change them, and see step 4 for the memory.
+
+### 1. Tools
+
+Versions on the old machine are in `_config/versions.txt`.
+
+```bash
+# Claude Code, then:
+brew install ffmpeg git gh
+# Node 24 through nvm, Python 3.13 from python.org, Blender 5.2 LTS, VoiceStudio 0.5.7
+gh auth login
+```
+
+### 2. The projects
+
+```bash
+mkdir -p /Volumes/Learning/KevitChannel2DAnimation && cd /Volumes/Learning/KevitChannel2DAnimation
+git clone -b film-7-more-than-a-smile https://github.com/Hemendra1990/cartoon.git
+git clone -b calf-short https://github.com/Hemendra1990/elephants-bees.git
+cd elephants-bees && npm install
+mkdir -p /Volumes/Learning/remotion-tmp          # render scratch space the scripts expect
+```
+
+To go on with one story, copy its folder back to where the skills look for it, for example
+`cp -R elephants-bees/stories/mountain-man-film ~/mountain-man-film`. Renders, audio stems and masters are not in git; they are rebuilt
+from these sources (or copied from the old disk).
+
+### 3. Skills and agents
+
 ```bash
 git clone https://github.com/Hemendra1990/claude-skills.git ~/.claude/skills
 mkdir -p ~/.claude/agents && cp ~/.claude/skills/_agents/*.md ~/.claude/agents/
-bash ~/.claude/skills/retention-story-short/scripts/setup.sh   # analysis venv for the linter/scorer
+bash ~/.claude/skills/retention-story-short/scripts/setup.sh      # analysis venv at ~/.cache/retention-short-venv
 ```
-Machine-specific paths inside the skills (VoiceStudio on localhost:3900, the Remotion project under /Volumes/Learning/...,
-`~/elephants-bees-short/asr-venv`) must exist or be adjusted on the new machine.
 
-Keep `_agents/` in sync after editing an agent: `cp ~/.claude/agents/film-*.md ~/.claude/skills/_agents/`.
+If `~/.claude/skills` already exists, clone somewhere else and copy the skill folders into it instead.
+The full package list of the old venv is `_config/requirements-retention-short-venv.txt`
+(`~/.cache/retention-short-venv/bin/pip install -r ...` if `setup.sh` leaves something out). The word-timing venv
+(`faster-whisper`) is listed in `_config/requirements-asr-venv.txt`; the skills expect it at `~/elephants-bees-short/asr-venv`.
+
+Start a new Claude Code session; it reads `~/.claude/skills/<name>/SKILL.md` at start, so the skills appear without any further step.
+Check with `/skills` or by asking "which skills do you have?".
+
+### 4. Memory
+
+Claude keeps memory per project folder, in a folder named after the project's path.
+
+```bash
+for k in ~/.claude/skills/_memory/*; do mkdir -p ~/.claude/projects/$(basename $k)/memory && cp $k/* ~/.claude/projects/$(basename $k)/memory/; done
+```
+
+This works as it stands only when the projects sit at the same paths as before. With a different path, copy the files into the folder
+Claude creates for the new path (`~/.claude/projects/<path with slashes turned into dashes>/memory/`).
+
+### 5. Skills from the claude.ai account
+
+`film-director` and `cartoon-scene-builder` belong to the claude.ai account and arrive by themselves when Claude Code is signed in with
+that account. `_claude_ai_skills/` is only a backup. If one is missing: copy its folder into `~/.claude/skills/`, or in claude.ai add it
+under Settings, Capabilities, Skills as a zip of the folder (menu names written from memory; they may have moved).
+
+### 6. Configuration
+
+```bash
+cp ~/.claude/skills/_config/CLAUDE.md ~/.claude/CLAUDE.md          # the global working rules
+mkdir -p ~/.claude/hooks && cp ~/.claude/skills/_config/hooks/* ~/.claude/hooks/
+```
+
+`_config/settings.json` is the old settings file. Do not copy it blindly: its hooks name the old Node path
+(`~/.nvm/versions/node/v20.11.0/bin/node`) and the graphify collectors under `/Volumes/Learning/claude-graphify`. Take from it what
+you want (plugin list, hooks, status line) and fix the paths. Plugins to reinstall are listed in `_config/installed_plugins.json`
+(marketplaces: `JuliusBrussee/caveman`, `typesafe-ai/skills`, `nextlevelbuilder/ui-ux-pro-max-skill`, `21st-dev/claude-code-plugin`, and
+the official one).
+
+API keys are in no repository. Re-enter them by hand: Meshy (`MESHY_API_KEY` for the Meshy MCP server), ElevenLabs, Gemini, BlenderKit
+login inside Blender.
+
+### 7. Voices
+
+Every narrator and character voice is a VoiceStudio profile. The profiles are small and are all in `_voices/OmniVoice/`
+(the list with ids is `_voices/profiles.md`).
+
+1. Install VoiceStudio 0.5.7 (a zip of the app is attached to this repository's release `machine-move-2026-11-12`), start it once so
+   it builds its runtime and downloads its models, then quit it.
+2. `cp -R ~/.claude/skills/_voices/OmniVoice/ ~/Library/Application\ Support/OmniVoice/`
+3. Start it again and check: `curl -s localhost:3900/profiles | head -c 300` must list the profiles, for example the Hindi narrator
+   `6c838cac` and the English narrator `ca2b8a4d`.
+
+### 8. Blender
+
+Blender 5.2 with two add-ons: BlenderKit (log in), and "MCP for Blender" by ahujasid listening on `127.0.0.1:9876`. The scripts that
+drive it are in the repositories (`elephants-bees/blender/`, `cartoon/projects/village_play/tools/`,
+`retention-story-short/templates/blender_kit/`).
+
+## Add or change a skill later
+
+1. Make the folder `~/.claude/skills/<name>/` with a `SKILL.md` (front matter `name` and `description`, then the instructions).
+   Claude Code loads it in the next session.
+2. This repository's `.gitignore` is a whitelist: a new folder is invisible to git until you add two lines for it,
+   `!<name>/` and `!<name>/**`. Three skills were missing from GitHub for this reason until 2026-11-12.
+3. `cd ~/.claude/skills && git add -A && git commit -m "<what changed>" && git push`
+4. After editing an agent: `cp ~/.claude/agents/film-*.md ~/.claude/skills/_agents/` and commit.
+5. To refresh the backups before the next move: copy `~/.claude/projects/<project>/memory/` into `_memory/`, copy
+   `~/Library/Application Support/OmniVoice/` (`omnivoice.db`, `voices/`, `prefs.json`) into `_voices/OmniVoice/`, and commit.
+
+## Not in any repository
+
+- Finished videos, renders, audio stems: `~/*-short`, `~/*-film` on the old machine (about 38 GB). Copy by disk if you want the files
+  themselves.
+- Files over GitHub's 100 MB limit in `cartoon` (listed at the end of its `.gitignore`).
+- API keys and logins.

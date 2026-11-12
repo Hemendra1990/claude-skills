@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "plugins": {
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/claude-plugins-official/frontend-design/1.1.1",
+        "version": "1.1.1",
+        "installedAt": "2026-04-16T16:36:27.878Z",
+        "lastUpdated": "2026-10-28T03:51:18.614Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/claude-plugins-official/code-review/1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-04-16T16:37:34.977Z",
+        "lastUpdated": "2026-10-28T03:51:18.615Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/claude-plugins-official/playwright/e0ab6e51219e",
+        "version": "e0ab6e51219e",
+        "installedAt": "2026-04-16T16:37:34.982Z",
+        "lastUpdated": "2026-11-12T07:06:36.899Z",
+        "gitCommitSha": "e0ab6e51219eef74e417a0e1d89e5d53e5e763d4"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/claude-plugins-official/claude-md-management/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-04-16T16:37:34.991Z",
+        "lastUpdated": "2026-04-16T16:37:34.991Z"
+      }
+    ],
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/caveman/caveman/655b7d9c5431",
+        "version": "655b7d9c5431",
+        "installedAt": "2026-06-12T10:24:33.394Z",
+        "lastUpdated": "2026-06-12T10:24:33.394Z",
+        "gitCommitSha": "655b7d9c5431f822264b7732e9901c5578ac84cf"
+      }
+    ],
+    "mattpocock-skills@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1",
+        "version": "1.3.1",
+        "installedAt": "2026-08-19T15:08:41.065Z",
+        "lastUpdated": "2026-10-16T05:28:33.729Z",
+        "gitCommitSha": "49dd158d1076134a641b33efb035946536778336"
+      }
+    ],
+    "typesafe@typesafe-ai": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/typesafe-ai/typesafe/0.5.7",
+        "version": "0.5.7",
+        "installedAt": "2026-09-17T10:20:01.515Z",
+        "lastUpdated": "2026-09-17T10:20:01.515Z",
+        "gitCommitSha": "65a39f393687675ce170e6094757de20370365b9"
+      }
+    ],
+    "21st@21st": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/21st/21st/0.4.1",
+        "version": "0.4.1",
+        "installedAt": "2026-10-22T08:25:44.437Z",
+        "lastUpdated": "2026-10-22T08:25:44.437Z",
+        "gitCommitSha": "f76b07aec6e65a582abe4b20bf3ec7b0fa64968a"
+      }
+    ],
+    "ui-ux-pro-max@ui-ux-pro-max-skill": [
+      {
+        "scope": "user",
+        "installPath": "/Users/hemendra/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.15.0",
+        "version": "2.15.0",
+        "installedAt": "2026-10-22T08:26:00.516Z",
+        "lastUpdated": "2026-10-22T08:26:00.516Z",
+        "gitCommitSha": "623a9a9037d006ea727f8213f084d02a6b6f11b5"
+      }
+    ]
+  }
+}

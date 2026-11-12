@@ -1,0 +1,6 @@
+- [Voice pace natural](voice-pace-natural.md) — never slow; per-scene pace targets
+- [Long takes preferred](long-takes-preferred.md) — continuous camera, cut only on location change
+- [Kevit Football series](series-kevit-football.md) — Episode 1 project, reuse rules, YouTube publishing
+- [Kevit v3 3D pipeline](kevit-v3-3d-pipeline.md) — user demands for 3D world rebuild, code map, lip-sync root cause
+- [YouTube upload workflow](youtube-upload-workflow.md) — chunked upload via Chrome, radios, gotchas (default Public, Odia, stale chapters)
+- [Shorts SFX and music louder](shorts-sfx-music-louder.md) — user wants beds about 9-10 dB under voice; settings in gateway_audio.py
