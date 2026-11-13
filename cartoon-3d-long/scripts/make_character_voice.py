@@ -12,7 +12,7 @@ import argparse, json, os, subprocess, sys
 import numpy as np
 
 API = "localhost:3900"
-ASR_PY = "/Users/hemendra/elephants-bees-short/asr-venv/bin/python"
+ASR_PY = os.path.expanduser("~/.cache/retention-short-venv/bin/python")  # old elephants-bees-short/asr-venv is gone
 
 NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million and".split())
 def words_nonum(t):

@@ -19,7 +19,7 @@ import argparse, difflib, json, os, re, subprocess, sys
 import numpy as np
 
 API = "localhost:3900"
-ASR_PY = "/Users/hemendra/elephants-bees-short/asr-venv/bin/python"
+ASR_PY = os.path.expanduser("~/.cache/retention-short-venv/bin/python")  # old elephants-bees-short/asr-venv is gone
 LANG = {"hi": ("Hindi", "large-v3-turbo"), "en": ("English", "small")}
 
 def norm(t, lang):

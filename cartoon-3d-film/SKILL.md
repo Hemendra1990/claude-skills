@@ -23,6 +23,8 @@ mid-build in the same project and break the shared bundle.
 
 ## Pipeline
 
+**Blender host: ask first (user rule 2026-11-13).** In the first reply to a new film request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
+
 0. **Intake.** Save the user's text untouched as `source_script.md`.
    `$PY $S/parse_screenplay.py source_script.md parsed --roles roles.json` writes `parsed/script.txt` and lists every speaker; fill
    `roles.json` (source name -> ROLE id, merging spellings) and run again. It prints lines, words and speech-only minutes.

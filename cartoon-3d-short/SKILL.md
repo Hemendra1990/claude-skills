@@ -38,6 +38,8 @@ User rules that apply:
 - Trees, plants, vehicles and furniture are modelled assets (BlenderKit to GLB, retention-story-short `templates/blender_kit/` and `templates/crisp_world/bk.ts`), never sphere-and-cylinder stand-ins (blind reviews 2026-11-12).
 
 ## Pipeline
+**Blender host: ask first (user rule 2026-11-13).** In the first reply to a new short request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
+
 0. **Trend research (every short, never skip).** The topic must answer what is working on YouTube THIS WEEK.
    - Read YouTube itself: navigate Playwright to a search page, run `templates/research/yt_trends.js` in `browser_evaluate` (this-week filter, a dozen queries). WebSearch alone gives stale listicles, not a ranking; say so if YouTube is unreachable.
    - Rank by views per day, ignore spam, politics and kids-channel farms. Extract the FORMAT that is working ("dramatic animals", "caught on camera", "worst day ever"), not a video to imitate. Never copy a trending video's content, characters or jokes.
@@ -64,7 +66,8 @@ User rules that apply:
    - **Deadpan double line** and **one quotable line** a viewer would repeat in the comments.
    - **Payoff in the last 3 s:** the last line calls back to the hook and lands a laugh, and the last frame still has a visual button after the voice ends (the loop point). Prefer an ending that makes viewers rewatch or comment. Never end on a moral or a "subscribe".
    - **Length:** 55-68 s; cut anything that only explains. Write `TITLE`, `DESCRIPTION` and a thumbnail idea into YOUTUBE.md as a curiosity gap that does not lie.
-3. **Voice (VoiceStudio).** The VoiceStudio app (`/Applications/VoiceStudio.app`, local OmniVoice backend on
+3. **Voice (VoiceStudio).** Ask the voice pace first, default or 1999 style (retention-story-short Narrator, user rule 2026-11-13); skip the question when the request names it.
+   The VoiceStudio app (`/Applications/VoiceStudio.app`, local OmniVoice backend on
    `http://localhost:3900`, check `curl localhost:3900/health`; ask the user to open the app if it is down) generates the
    narration with the saved profile **"Shorts Narrator (EN)"** (id `3fd58826`: design voice "male, middle-aged, low pitch,
    american accent", seed 42) so every short has the same narrator. Run `templates/voice/make_voice.py voice.txt` in the

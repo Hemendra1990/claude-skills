@@ -14,7 +14,7 @@ import numpy as np
 from scipy import signal, ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ASR_PY = "/Users/hemendra/elephants-bees-short/asr-venv/bin/python"
+ASR_PY = os.path.expanduser("~/.cache/retention-short-venv/bin/python")  # the old elephants-bees-short/asr-venv is gone
 SR = 48000
 
 
@@ -43,18 +43,30 @@ from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8", download_root="/Users/hemendra/.cache/huggingface/hub")
 out = {}
 for f in sys.argv[1:]:
-    segs, _ = m.transcribe(f, language="en", beam_size=5)
+    _ld = lambda f: __import__("numpy").frombuffer(__import__("subprocess").run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, dtype="float32")  # PyAV in the venv rejects metadata_errors: decode with ffmpeg
+    segs, _ = m.transcribe(_ld(f), language="en", beam_size=5)
     out[f] = " ".join(s.text for s in segs)
 print(json.dumps(out))
 """
 
 
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def spell(n):
+    """digits as a narrator reads them: 953 -> nine hundred fifty three, 1799 -> seventeen ninety nine, 2003 -> two thousand three"""
+    def two(k): return _ONES[k] if k < 20 else _TENS[k // 10] + ("" if k % 10 == 0 else " " + _ONES[k % 10])
+    def three(k): return (_ONES[k // 100] + " hundred" + ("" if k % 100 == 0 else " " + two(k % 100))) if k >= 100 else two(k)
+    if 1100 <= n <= 1999 and n % 100 != 0: return two(n // 100) + " " + (two(n % 100) if n % 100 >= 10 else "oh " + _ONES[n % 100])
+    if n >= 1000: return three(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + three(n % 1000))
+    return three(n)
+
+
 def norm_words(t):
     import re
     t = t.lower().replace("%", " percent").replace("-", " ")
-    nums = {"15": "fifteen", "2003": "two thousand three", "2020": "twenty twenty", "42": "forty two", "0": "zero", "5": "five", "7": "seven", "3": "three"}
-    t = " ".join(nums.get(w, w) for w in re.findall(r"[a-z0-9']+", t))
-    return t.split()
+    return " ".join(spell(int(w)) if w.isdigit() and len(w) < 7 else w for w in re.findall(r"[a-z0-9']+", t)).split()
 
 
 def similarity(a, b):
@@ -69,6 +81,8 @@ def generate_lines(lines, profile, speed, seed, tries=4, need=0.9):
     todo = list(range(len(lines)))
     for attempt in range(tries):
         for i in todo:
+            if attempt == 0 and os.environ.get("REUSE") and os.path.exists(files[i]):
+                continue                                   # REUSE=1: keep takes already generated (e.g. after a crash in the ASR step)
             generate(lines[i], profile, speed, seeds[i], files[i])
         res = json.loads(subprocess.run([ASR_PY, "-c", ASR_CHECK, *[files[i] for i in todo]], capture_output=True, text=True).stdout.strip().splitlines()[-1])
         bad = []
@@ -143,7 +157,7 @@ def limit(x, ceil_db=-1.5):
 
 
 def lufs(x):
-    sys.path.insert(0, "/Users/hemendra/elephant-ants-short/audio")
+    sys.path.insert(0, os.path.expanduser("~/.claude/skills/cartoon-3d-short/templates/audio"))  # old elephant-ants-short path is gone
     from dsp import integrated
     return integrated(np.stack([x, x])) - 3.01  # mono as one channel
 
@@ -193,7 +207,8 @@ from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8", download_root="/Users/hemendra/.cache/huggingface/hub")
 out = []
 for f in sys.argv[1:]:
-    segs, _ = m.transcribe(f, word_timestamps=True, language="en", vad_filter=False)
+    _ld = lambda f: __import__("numpy").frombuffer(__import__("subprocess").run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, dtype="float32")  # PyAV in the venv rejects metadata_errors: decode with ffmpeg
+    segs, _ = m.transcribe(_ld(f), word_timestamps=True, language="en", vad_filter=False)
     out.append([{"word": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)} for s in segs for w in s.words])
 print(json.dumps(out))
 """

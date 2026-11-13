@@ -63,16 +63,20 @@ void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }`;
 // (map + alphaTest, e.g. the sign board, the church clock) keep their shape: see onBeforeRender in the constructor.
 const NORMAL_VERT = /* glsl */ `
 #include <common>
+#include <skinning_pars_vertex>
 uniform mat3 cutUv;
 varying vec3 vN;
 varying vec3 vV;
 varying vec2 vCut;
 void main() {
   #include <beginnormal_vertex>
+  #include <skinbase_vertex>
+  #include <skinnormal_vertex>
   #include <defaultnormal_vertex>
   vN = transformedNormal;
   vCut = (cutUv * vec3(uv, 1.0)).xy;
   #include <begin_vertex>
+  #include <skinning_vertex>
   #include <project_vertex>
   vV = mvPosition.xyz;
 }`;

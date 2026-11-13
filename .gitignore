@@ -31,6 +31,8 @@
 !_config/**
 !_voices/
 !_voices/**
+!colab-blender/
+!colab-blender/**
 __pycache__/
 *.pyc
 .DS_Store

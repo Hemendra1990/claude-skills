@@ -33,6 +33,8 @@ overrides what long form changes.
 ## Pipeline
 `PY=~/.cache/retention-short-venv/bin/python`  `S=~/.claude/skills/cartoon-3d-long/scripts`  Video folder: `~/<slug>-long/`.
 
+**Blender host: ask first (user rule 2026-11-13).** In the first reply to a new long video request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
+
 0. **Trend research and topic.** As `cartoon-3d-short` step 0 (YouTube this-week search via Playwright, `templates/research/yt_trends.js`
    in that skill), adding long-form queries and checking which shorts topics have long versions doing well. A long topic needs 5-8
    escalating true episodes, a person with a hidden reason, and a payoff. Search the topic on YouTube to find an unused angle.

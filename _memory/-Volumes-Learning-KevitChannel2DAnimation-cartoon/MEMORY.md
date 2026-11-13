@@ -61,3 +61,12 @@
 - [Lost wagon short](wagon-short.md) — overnight 2026-11-13: "Why One Train Wagon Took Almost 4 Years to Arrive", wagon 107462; DONE 2K 22/24 52.0 s after wagon model + trees + yard crowd fixes
 - [Taj mud pack short](taj-short.md) — overnight 2026-11-13: "Why India Gives the Taj Mahal a Mud Face Pack", monkey critic, aunty face-pack payoff; DONE 2K 22/24 54.8 s after motion + set fixes
 - [Odisha cyclone short](odisha-cyclone-short.md) — "Why the Sea Walked Into Odisha", 1999 super cyclone, slower voice 0.76, BlenderKit assets; DONE 2K 21/24 (80.7 s) 2026-11-13; storm-short scorer lessons
+- [Voice pace question](shorts-voice-pace-question.md) — ask every short: default 0.875 or 1999 style 0.76 (cyclone); asked at cast gate
+- [Himalaya short](himalaya-short.md) — "Why the Himalayas Exist", every asset built in Blender (SDF kit, heightfields, globe); 1999 voice; 2K 18/24 + motion FAIL after 6 renders, preview sent 2026-11-13; gotchas + what did not fix motion
+- [Blender host question](blender-host-question.md) — user rule 2026-11-13: every new short/film/long film, ask first: Blender on Colab or this Mac
+- [Colab Blender workspace](colab-blender-workspace.md) — Pro+ colab CLI + skill colab-blender (cb.py), L4 default: Eevee 6x / Cycles 1.5x vs M5; T4 slower than Mac; gotchas
+- [Hawa Mahal short](hawa-mahal-short.md) — "Why a King Built a Palace With 953 Windows and No Front Door"; palace/town/vehicles built in Blender on Colab; rev 3: Meshy elephant rigged on Colab, queens inside window, palki bearers, new peacock (2026-11-13); motion-gate lessons
+- [3D animal framing](shorts-3d-animal-framing.md) — 2026-11-13: no big 3D animal face close-ups; aerial of a group; show motion literally; dense drone-shot jungles
+- [Opening: place first](shorts-opening-place-first.md) — monument/place shorts open on the place aerial, then dive to the characters; big rideable animals = Meshy 3D rigged in Blender (BlenderKit one rejected) (2026-11-13)
+- [Meshy quadruped pipeline](meshy-quadruped-pipeline.md) — design image -> image-to-3D (36 cr); Meshy rig humanoid-only, ele_rig.py rigs + walks animals on Colab
+- [Staging must make sense](shorts-staging-plausibility.md) — people inside windows, carriers under carried things, real animal anatomy/gait (2026-11-13)

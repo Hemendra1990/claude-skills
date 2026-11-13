@@ -11,7 +11,8 @@ for i, l in enumerate(lines):
     w = wave.open(f); x = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768; sr = w.getframerate()
     y = np.concatenate([np.zeros(sr), x, np.zeros(sr)])
     o = wave.open(f"{d}/_wc.wav", "wb"); o.setnchannels(1); o.setsampwidth(2); o.setframerate(sr); o.writeframes((y * 32767).astype("<i2").tobytes()); o.close()
-    segs, _ = m.transcribe(f"{d}/_wc.wav", language="en", beam_size=5)
+    _ld = lambda f: __import__("numpy").frombuffer(__import__("subprocess").run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, dtype="float32")  # PyAV in the venv rejects metadata_errors: decode with ffmpeg
+    segs, _ = m.transcribe(_ld(f"{d}/_wc.wav"), language="en", beam_size=5)
     got = norm(" ".join(s.text for s in segs)); want = norm(l)
     ops = [(a, want[i1:i2], got[j1:j2]) for a, i1, i2, j1, j2 in difflib.SequenceMatcher(None, want, got).get_opcodes() if a != "equal"]
     print(i, "OK" if not ops else ops, flush=True)

@@ -52,6 +52,8 @@ Reviewers never fix anything, and a maker never passes its own work.
 
 **Hear the voices first.** Film 8 reached the final render before the producer heard a voice. They disliked the Hindi voice and found the dialogue slow, and by then every shot was timed to it. So voice is now a gate, with the cast. `film-voice-director` builds `draft/voice_reel.wav` (`references/crew_rules.md`, Voice) and the producer hears it beside the cast sheets. Nobody records the full script, times the animatic, or animates until the producer has said yes to that reel.
 
+**Blender host: ask first (user rule 2026-11-13).** In the first reply to a new film request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
+
 ## Producer gates
 
 Stop and show the producer at each gate, then wait for a clear yes:
