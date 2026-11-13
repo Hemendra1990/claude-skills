@@ -40,8 +40,13 @@ Facts learned on the way:
 Not on GitHub: API key files (`cartoon/gemini-key.textClipping`, `newday/meshy-key.textClipping`, keys in `~/.claude.json`), render
 intermediates, Claude memory of non-video projects, anything outside KevitChannel2DAnimation and the home story folders (not checked).
 
-**How to apply:** after a new short or film, mirror its story folder into `elephants-bees/stories/`, attach a file to a
+**How to apply:** after a new short or film, mirror its story folder into `elephants-bees/stories/` with
+`python3 elephants-bees/scripts/mirror_story.py ~/<story-folder>` (added 2026-11-13; applies the copy rule), attach a file to a
 release only if it is a required source file (never the exported video), refresh `claude-skills/_memory` and `_voices` (README section "Add or change a skill later"), then commit and push. On a new
 machine follow `claude-skills/README.md`.
 
 Related: [[cartoon-shorts-pipeline]], [[cartoon-3d-film-skill]], [[mountain-man-film]], [[blender-blenderkit-pipeline]].
+
+2026-11-13 push (user: "please commit and push, work from other sessions too which are completed"): elephants-bees 82b2a35 on calf-short
+(8 new shorts + stories mirrors), claude-skills c1a0cb0 on main. Skipped newday-kevit-1987: its src was being edited by the busy
+newday session that morning (in progress, not completed). Agent backups in _agents differ from ~/.claude/agents on purpose (tools line dropped).
