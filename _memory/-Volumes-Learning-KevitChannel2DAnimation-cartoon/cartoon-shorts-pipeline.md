@@ -62,3 +62,5 @@ Goat + lemon shorts (DONE 2026-11-05, 2K, 68.4 / 68.5 s, -14 LUFS, automated QA 
 (farm.ts, goat.ts puppets, ~/fainting-goat-short/Please_Do_Not_Clap_2K.mp4) and LemonShort = src/videos/lemon (town.ts interior sets, CCTV overlay + 2D inserts in Bridge.tsx/fx.ts,
 ~/lemon-juice-short/But_I_Wore_the_Juice_2K.mp4). Topics picked from YouTube this-week search (dramatic animals; caught-on-camera fails). Render speed: 2K about 25 min for both at --concurrency 3 --gl=angle.
 Shared helpers ~/shorts-cast (render_cast.py, wordcheck.py, sheet.py, frames.py). Shell is zsh: `set -- $spec` does not word-split; use a function with explicit args.
+
+- Disk (2026-11-12): every Remotion render or stills run leaves a ~600 MB remotion-webpack-bundle-* in $TMPDIR (56 of them = 30 GB filled the disk, ENOSPC mid-session). Clean with `find $TMPDIR /Volumes/Learning/remotion-tmp -maxdepth 1 -name "remotion-webpack-bundle-*" -type d -exec rm -rf {} +` (a zsh rm glob aborts when one path has no match).

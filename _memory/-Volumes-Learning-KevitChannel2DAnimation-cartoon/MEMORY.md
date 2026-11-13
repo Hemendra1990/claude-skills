@@ -30,7 +30,7 @@
 - [Viking Greenland short](viking-greenland-short.md) — Erik names ice "Greenland", Leif Wineland payoff; first 2D skeletal-rig cast live in three.js; v2 rebuilt opening + thorn hedge, 19/24 2026-11-09
 - [Pink cell short](pink-cell-short.md) — Bo papers over Iowa pink locker room; Navy 1979 + Swiss 2015 null study; wolverine critic; DONE 2K 21/24 2026-11-09
 - [Great hedge short](great-hedge-short.md) — "Why 14,000 Men Guarded a Hedge", 1870s salt hedge, Hume/smugglers/camel/Moxham; v2 rebuilt opening + thorn hedge, 19/24 2026-11-09
-- [Show every line](shorts-show-every-line.md) — each spoken line gets a literal moving picture (14,000 -> drone crowd, day/night time-lapse, travel for places); hero object must look like its name
+- [Show every line/word](shorts-show-every-line.md) — 2026-11-13: every key WORD gets its own scene; each spoken line gets a literal moving picture (14,000 -> drone crowd, day/night time-lapse, travel for places); hero object must look like its name
 - [cartoon-3d-long skill](cartoon-3d-long-skill.md) — new 5-10 min 16:9 version of the shorts pipeline: chapters, character voices + lip-sync, one gate, chunked render (2026-11-09, untested on a real video)
 - [Howrah bridge short](howrah-bridge-short.md) — "Why India's Toughest Bridge Wears Raincoats": paan spit vs bombers, pigeon critic; DONE 2K 22/24 2026-11-10, published and reported viral by user; say "How-rah"/"pahn" for the voice; lateral/depth staging maths
 - [Dino gas short](dino-gas-short.md) — "Why Nobody Stood Behind This Dinosaur": Gus the Apatosaurus + 2012 sauropod methane study; DONE 2K 21/24 2026-11-10; dino-only Remotion entry, 3/4 row staging, gamma grade
@@ -39,7 +39,7 @@
 - [Voice picks by ear](voice-picks-by-ear.md) — ask for A/B picks per role before recording; my pitch-based picks were overruled (bus film: mostly Voice B)
 - [Spy pigeon short](spy-pigeon-short.md) — "Why India Jailed a Pigeon for 8 Months": Mumbai spy pigeon = lost Taiwan racer; open world Mumbai-ocean-Taiwan; zoom bubbles, anchored camera keys, 1,500-bird flock; DONE 2K 22/24 2026-11-11, gate waived that session only
 - [Langur men short](langur-men-short.md) — "Why India Pays Men to Scream Like Monkeys": build 23 DONE 2K 20/24 2026-11-12 with BlenderKit GLB assets; blind panels 53.1 vs reference 56.4 of 80, not passed (gap 3.4)
-- [Shorts length 51-58 s](shorts-length-51-58.md) — user target 2026-11-11: total 51-58 s, about 200-210 words
+- [Shorts length (cap lifted)](shorts-length-51-58.md) — 51-58 s cap lifted 2026-11-13 ("remove the short limits duration")
 - [Real reference ending](shorts-real-reference-ending.md) — end each short on the real thing: free-licence photo + typed headlines, about 2.6 s
 - [Crisp ornamented look](shorts-crisp-ornamented-look.md) — user rule 2026-11-11: crystal-clear textures, ornamented costumes in different colours, visible objects; skills version 2 (crisp_look.md, crisp_world, real CC0 assets via polyhaven_get.py + assets.ts)
 - [Blind panel review](blind-panel-honest-review.md) — look claims are judged by blind A/B reviewer panels (eight reviewers) and reported as returned (user: "you can't fake it")
@@ -47,3 +47,17 @@
 - [Mountain man film](mountain-man-film.md) — long Hindi dialogue film of the mountain short; build 3 DONE 1080p 5:50 2026-11-12 (song, village theme, lament), awaiting user's verdict
 - [Folk score and pauses](film-folk-score-and-pauses.md) — Hindi village films: ToonStudio folk engine for village and sad music; pause between repeated shouted names
 - [GitHub repos + machine move](github-repos-and-machine-move.md) — 2026-11-12 push: cartoon, new private elephants-bees (stories/ mirror), claude-skills on a branch; what is not on GitHub
+- [Cockatoo bin short](cockatoo-bin-short.md) — comedy "Why Sydney Is Losing a War to Parrots": cockatoos vs bins, Gary; DONE 2K 20/24 2026-11-12; +x is screen-left lesson
+- [Follow camera + fresh faces](shorts-follow-camera.md) — user rule 2026-11-12: camera rides a mover into each next place, no glide-and-hold; leads not on the repeated house face
+- [Moon ocean short](moon-ocean-short.md) — dream project: what-if Moon with oceans, Dad day trip = one Moon day; v1 18/24 called static; v2 DONE 2K 22/24 2026-11-12; white-tile glitch fixer
+- [Score floor 22/24](shorts-score-floor-22.md) — user rule: every short >= 22/24; only bed + pitch may miss; narrated end card, real detail, follow pans
+- [No static feel](shorts-no-static-feel.md) — "feels like static images" rejected; optical-flow check vs past shorts before delivery
+- [Pressure cooker short](pressure-cooker-short.md) — "Why Indians Cook in Whistles"; v1 3D cast rejected, v2 Howrah 2D lane rebuild 2026-11-13; scorer camera-move = pans, not orbits
+- [3D Blender cast REJECTED](shorts-3d-blender-cast.md) — 2026-11-13: user disliked 3D cast + indoor shots; use Howrah 2D vector cast, open colourful crowded world
+- [First 2 seconds](shorts-first-2-seconds.md) — Sydney 41 % vs Howrah 20 % swiped away: face at frame 0, hold one shot to ~2 s, nothing across the lens; skill section + scorer line
+- [Why + India format](shorts-format-why-india.md) — user rule 2026-11-13: "Why [surprising true story]" shorts, India topics when possible
+- [Gir one-voter short](girvote-short.md) — overnight 2026-11-13: "Why India Built a Polling Booth for One Man", lion critic; DONE 2K 22/24 55.5 s after crocodile + camera fixes
+- [Konark sand short](konark-short.md) — overnight 2026-11-13: "Why the British Filled an Indian Temple With Sand", crab critic, hourglass payoff; DONE 2K 22/24 51.4 s
+- [Lost wagon short](wagon-short.md) — overnight 2026-11-13: "Why One Train Wagon Took Almost 4 Years to Arrive", wagon 107462; DONE 2K 22/24 52.0 s after wagon model + trees + yard crowd fixes
+- [Taj mud pack short](taj-short.md) — overnight 2026-11-13: "Why India Gives the Taj Mahal a Mud Face Pack", monkey critic, aunty face-pack payoff; DONE 2K 22/24 54.8 s after motion + set fixes
+- [Odisha cyclone short](odisha-cyclone-short.md) — "Why the Sea Walked Into Odisha", 1999 super cyclone, slower voice 0.76, BlenderKit assets; DONE 2K 21/24 (80.7 s) 2026-11-13; storm-short scorer lessons

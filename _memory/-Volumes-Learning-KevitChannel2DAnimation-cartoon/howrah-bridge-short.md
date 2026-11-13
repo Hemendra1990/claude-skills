@@ -49,3 +49,5 @@ Lessons:
 - Night and dim scenes pulled mean brightness to 0.512; brighter blackout/dim presets plus brightness +0.035 and contrast 0.27 passed.
 
 Related: [[retention-story-short-skill]], [[character-approval-gate]], [[shorts-crowded-background]], [[shorts-show-every-line]], [[great-hedge-short]].
+
+Retention (user, YouTube Studio, 2026-11-13): 20 % swiped away at the start, our best measured opening (Sydney 41 %). Its opening is the model: [[shorts-first-2-seconds]].

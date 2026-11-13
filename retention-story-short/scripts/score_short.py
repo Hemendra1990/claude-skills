@@ -15,6 +15,7 @@ import art_metrics
 
 W, H = 270, 480
 CAP = (int(.60 * H), int(.78 * H))
+OPEN_MAX = 33.0   # provisional: Howrah 28.5 (20 % swiped away), Sydney 39.9 (41 %); two shorts only
 
 
 def sh(c):
@@ -91,7 +92,7 @@ def picture(f):
     b = cv2.calcHist([C[-8]], [0, 1, 2], None, [8] * 3, [0, 256] * 3)
     return dict(dur=round(dur, 1), cuts=len(cuts), hold_pct=round(float((move < .25).mean() * 100), 1),
                 move_pct=round(float((move >= 2).mean() * 100), 1), moves_10s=round(moves / dur * 10, 1),
-                frame_change=round(float(diff[1:].mean()), 2), brightness=round(float(R[:, 0].mean()), 3),
+                frame_change=round(float(diff[1:].mean()), 2), open_change=round(float(diff[1:31].mean()), 2), brightness=round(float(R[:, 0].mean()), 3),
                 saturation=round(float(R[:, 1].mean()), 3),
                 edges=round(float(np.mean([cv2.Canny(g, 80, 180)[keep].mean() / 255 for g in F[::7]])), 3),
                 dip_60=round(float(dec[5:7, 0].mean() - dec[:, 0].mean()), 3),
@@ -221,3 +222,8 @@ if __name__ == '__main__':
         print(f'\n{os.path.basename(v)}  score {sum(r[4] for r in R)}/{len(R)}')
         for k, lab, val, b, ok in R:
             print(f"  {'ok  ' if ok else 'MISS'} {lab:32} {val:>8}   ref {b['low']} / {b['med']} / {b['high']}")
+        # First 2 s (user rule 2026-11-13): not part of the /24 score. Howrah 20 % swiped away, Sydney 41 %.
+        oc = m.get('open_change')
+        if oc is not None:
+            print(f"  {'ok  ' if oc <= OPEN_MAX else 'OPEN'} {'picture change per frame 0-2 s':32} {oc:>8}   "
+                  f"max {OPEN_MAX} (measured: Howrah 28.5 / Sydney 39.9), info only; it cannot see a missing face, see SKILL.md First 2 seconds")
