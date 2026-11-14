@@ -109,6 +109,25 @@ Three sources, marked on each row:
 | `ZDError: ... has no colour attribute` | effect layer asked for a mask that is not painted | `ms.paint_vertex_mask` first |
 | `ZDError: save the .blend before baking smoke` | the smoke cache is written beside the file | save first |
 
+## First real short (Lingaraj, 2026-11-14)
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| A character vanishes; its rig sits at z = -1e9 | its feet-to-floor lift was measured while keyed hidden | measure all poses first, add visibility keys last; refuse any lift over 5 m |
+| Render far slower than one test frame suggested | scene sync of every rigged character on every frame (4-8 s of 18 s) | hide characters while outside the camera view plus a margin (`hide_offscreen` in `lingaraj-short/blender/short.py` skipped half the character-frames) |
+| 64 EEVEE samples cost twice 32 for no visible gain | | 32 samples matched 64 on a full-size close-up |
+| The camera clips through scenery on a long continuous move | Bezier keys swing wide between places | sample the camera curve every frame against object bounds; hide small set pieces it crosses, re-key around the rest |
+| A graphic parented to a character (an X over a head) shows for the whole short | a later pass re-keyed the visibility of the character and all its children, wiping the graphic's own keys | run any pass that keys a character's visibility before adding props parented to it, or skip objects that are not part of the character; found at full size after 480 frames had rendered |
+| A crowd placed on the set is missing from a medium shot | it stands outside the narrow 9:16 view | place extras along the camera's actual sight line (work out the frame's ground footprint) |
+| The "peek over a wall" reads as people on a balcony | camera above the wall top sees their whole body | camera just below the wall top inside, faces above the edge; then rise over it |
+| House score 13/24: pale, flat, little surface detail (version 1) | plain gradient sky, untextured procedural stone and ground, AgX Base Contrast plus haze | CC0 photo surfaces projected in world space, a cloudy sky HDRI, lighter haze, and a finishing grade on the frames (`lingaraj-short/blender/look.py`, `lingaraj-short/grade/grade.py`) |
+| A camera swing shows nothing but sky for half a second | the look target is Bezier-interpolated between a high target and a low one behind the camera, so the view passes through the zenith | add look keys that turn along the horizon or the ground; never swing more than about 90 degrees between two keys |
+| "ART flat areas" stays high after texturing | blue sky between clouds: a 54 px tile of smooth gradient has a tone spread under 3 | a sky with dense cumulus all round the horizon (Poly Haven `sunflowers_puresky`), and less sky in the frame |
+| Image texture stretched into streaks on scaled or rotated copies | Box projection uses object space | project from world position: upright faces u = position along the face's horizontal direction from the world normal, v = height; level faces x, y (`look.photo`) |
+| Trees look white and speckled, like frost; light outlines round objects against the sky | EEVEE motion blur with a moving camera in front of a detailed HDRI sky | turn motion blur off (`render.use_motion_blur = False`); it also renders faster |
+| A thin hard band at the horizon in aerials | the ground plane's far edge shows below the sky's horizon, and the haze colour does not match the sky there | ground plane 200 km wide; haze colour sampled from the sky's own horizon row |
+| Motion gate fails on dialogue beats | a static two-shot moves almost nothing: subject motion needs about a tenth of the frame moving 3 px a frame at 180 x 320 | slow arcs round the speakers (about 0.5 to 1 degree a frame), extras walking behind them, low travel past near objects between beats |
+
 ## When a problem is not here
 
 1. Run `scripts/selftest.py`. A failure names the area.

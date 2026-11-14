@@ -22,6 +22,8 @@ is **not re-run**.
 | Sequencer | `sequence_editor.sequences` | `sequence_editor.strips`; `strips.new_image(name, filepath, channel, frame_start)` | `rs.sequence_to_mp4_vse` |
 | Boolean solver | Fast, Exact | `FLOAT`, `EXACT`, `MANIFOLD`; plus `material_mode` `INDEX` or `TRANSFER` | not wrapped |
 | AgX look | shown as "Base Contrast" | identifier `"AgX - Base Contrast"`; `"Base Contrast"` raises | preset |
+| Compositor Mix, Math, Map Range | `CompositorNodeMixRGB`, `CompositorNodeMath`, `CompositorNodeMapRange` | those ids are undefined; use `ShaderNodeMix`, `ShaderNodeMath`, `ShaderNodeMapRange` inside the compositor node group | `lingaraj-short/blender/temple.py` `atmosphere()` |
+| Mist pass | same | `view_layer.use_pass_mist = True`; `world.mist_settings.start/depth/falloff`; Render Layers gains a `Mist` output; the sky reads exactly 1.0 | same |
 
 ## Calls that work as expected in 5.2.2 (tested)
 
@@ -57,6 +59,9 @@ is **not re-run**.
 - **`matrix_world` and `dimensions` are stale** until `bpy.context.view_layer.update()`. Reading either straight
   after setting location, rotation or scale gives the old value. This lost a rotation in
   `parent_keep_transform` and hid an effect; the helper now updates first.
+- **Keyed visibility flushes back to the original object on a depsgraph update.** Measuring a mesh (bounds, lowest vertex)
+  while its `hide_render` is keyed off at the current frame reads nothing. In the Lingaraj short this placed two characters
+  a billion metres underground. Take every measurement before adding visibility keys.
 - **Hex colours are sRGB, sockets are linear.** `#E7280F` is `(0.7991, 0.0212, 0.0048)` linear, not
   `(0.906, 0.157, 0.059)`. Use `zc.hex_rgba`.
 - **The Mix node has hidden sockets with the same names.** After `mix.data_type = "RGBA"`, pick the sockets named

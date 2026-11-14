@@ -85,7 +85,13 @@ Identical PNG file sizes do not mean identical frames at low compression; compar
 | Demo: the above plus 96 frames at 540 x 960 and the mp4 | about 127 s |
 | So one EEVEE frame at 540 x 960, 100 samples, motion blur steps 3 | about 1.1 s |
 
-Full-size animation time and any Cycles time were **not measured** on this Mac. The tutorials' own figures:
+Full-size animation time and any Cycles time were **not measured** on this Mac by the demo.
+
+**First real short (Lingaraj, 2026-11-14), measured:** 1440 x 2560, EEVEE, 13 MPFB characters, about 2,500 set objects, haze
+compositor. One frame: scene sync 4-8 s, sampling 13.5 s at 64 samples, compositing 0.5 s. At 32 samples with off-screen
+characters hidden: 7.7-16 s a frame while another session's Blender job ran on the same Mac (swap 13 of 14 GB in use).
+Peak memory of the build-and-render process: 2.3 GB. Version 2 (photo textures, 8K sky HDRI, motion blur off, Mac to itself): 4.2-6.3 s a frame, 1252 frames in about 62 min; a quarter-size draft was no faster while another Blender job shared the Mac (scene sync, not sampling, dominates). Set `render.use_overwrite = False` and `use_placeholder = True`
+so an interrupted render resumes. The tutorials' own figures:
 about 4.5 s a frame for EEVEE at full size, about 8 s for Cycles at 256 samples on an 8 GB GPU.
 
 ## Colab

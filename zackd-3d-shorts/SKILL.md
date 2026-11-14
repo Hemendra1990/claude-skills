@@ -16,6 +16,9 @@ Built 2026-11-14 from two tutorials, studied frame by frame (20 segment breakdow
 | Structure | one file, one camera, frames 1 to 289 | one .blend per shot, 100 to 200 frames each as built on screen |
 | Post | Glare + Lens Distortion in the compositor | none in Blender |
 
+First real short made with it: `~/lingaraj-short` (2026-11-14), a 44 s Lingaraj temple story; its `blender/short.py` is a
+complete one-file, one-camera shot with MPFB characters, and the lessons are in `references/troubleshooting/common-problems.md`.
+
 Both teach **assemble and hand-key**: buy-in assets, a stock rigged human, poses keyed every 6 to 12 frames, timing fixed by sliding keys in the Timeline. Neither opens the Graph Editor, builds a rig, or models a character.
 
 **What the tutorials give and what they do not.** Methods, panel values, node graphs and key frame numbers were read on screen and are recorded with timestamps. Poses, camera transforms, sun rotations and most light positions were set by eye and never shown as numbers. Treat those as inputs you design, not values to look up. Never fill such a gap with a "typical" number and present it as the tutorials'.
