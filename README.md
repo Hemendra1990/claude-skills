@@ -19,6 +19,7 @@ Last full backup: 2026-11-12 (before a machine change).
 | `film-studio/` | Long films through 11 stages with maker and reviewer agents | `~/.claude/skills/` |
 | `retention-long-video/` | Retention study, plan checker and scorer for 5-15 minute videos | `~/.claude/skills/` |
 | `village-world-3d/` | Blender Python village: trees, vehicles, the cast as jointed 3D figures | `~/.claude/skills/` |
+| `zackd-3d-shorts/` | Blender workflow for Zack D style 3D shorts, from two tutorials: references, a script library tested in Blender 5.2, a demo shot | `~/.claude/skills/` |
 | `mem-audit/`, `graphify/` | RAM audit; knowledge-graph skill used by the global rules | `~/.claude/skills/` |
 | `_agents/` | The 24 `film-*` agents that `film-studio` uses | `~/.claude/agents/` |
 | `_config/agents_installed/` | The same agents exactly as installed on the old machine (they still carry a fixed `tools:` line that `_agents/` dropped on 9 November; use these if an agent misbehaves) | `~/.claude/agents/` |

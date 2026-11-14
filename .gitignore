@@ -33,6 +33,8 @@
 !_voices/**
 !colab-blender/
 !colab-blender/**
+!zackd-3d-shorts/
+!zackd-3d-shorts/**
 __pycache__/
 *.pyc
 .DS_Store
