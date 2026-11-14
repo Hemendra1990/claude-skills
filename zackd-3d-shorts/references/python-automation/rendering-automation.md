@@ -105,7 +105,12 @@ Notes that matter for these scripts:
 - Background Blender does not carry preferences: Cycles needs the GPU enabled in the script or by that skill's
   GPU helper. `setup_shot("T2_CYCLES")` tries the available backends itself.
 - An in-memory cloth bake lives in the saved .blend. Bake, save, then push.
-- This skill's scripts have **not been run on Colab**.
+- **Lingaraj v3 (2026-11-15) rendered its 1252 frames on a Colab L4**: about 1.6-1.8 s a frame for one EEVEE job at 1440 x 2560, 32 samples.
+  Pack the file first (`bpy.ops.file.pack_all()`, 145 images there) so MPFB, texture and tree folders need not be pushed. Render JPEG q95 for the
+  pull (2K PNG frames were 5.1 MB each, JPEG q95 0.9 MB, and the pull runs at about 2 MB/s); pull in batches by file prefix with retries, since single calls
+  fail with 503s. Split the range into several jobs with `use_overwrite = False` and placeholders: duplicate jobs from a retried `cb.py bg`
+  are then harmless. Never put `&` inside `cb.py sh`: it hung the kernel (`colab restart-kernel -s kevit-blender` fixes it).
+- The library scripts themselves (`selftest.py`, `render_setup.py`) have still **not been run on Colab**.
 
 ## Caches
 
