@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 588129c9-641a-463c-b9c1-f8c11071b630
-  modified: 2026-11-12T01:38:12.456Z
+  modified: 2026-11-13T04:00:30.629Z
 ---
 
 On 2026-11-11 the user rejected the first full cut of `kevit_1987` ("the current film is dead. Robots like feel there is no life") with this list, and pasted a quality spec titled "Blender 3D Animation Quality Improvement – Katoon" (channel name: Katoon). Their words, condensed:
@@ -31,3 +31,5 @@ So for an old Indian village: mud walls, thatch or country-tile roofs, houses sc
 **How to apply:** Before any long render, show the user test stills and a short test clip of the worst-case shots (close-up dialogue, a prop interaction, a wide exterior) and get a yes. Never build visible environment from primitive boxes and blobs; use real models and PBR textures (Poly Haven CC0, existing Meshy props). Send the user the 1080p file or a high-bitrate copy, not a 540p proxy (the 30 MiB upload limit forced a 540p copy; say so plainly). Related: [[lip-sync-required]], [[no-extreme-closeups-meshy]], [[meshy-for-characters]].
 
 Third round, 2026-11-12: the user sent a still of the dahibara man ("person and the cycle is not connected"), the same contact fault as the first cut. Cause: the IK pinned his wrist on the grip, so the 20 cm finger-less Meshy hand hung past it, and the cycle moved on its own linear keys. Fix in `kevit_1987`: `cine.aim_rig` lays the hand palm-down over the bar (wrist behind and above the grip), and the cycle is keyed every frame from his track. Before showing any shot where a hand uses a prop, render the contact from a close test camera (`film.py --lookat x,y,z,tx,ty,tz,lens`) as well as from the film camera.
+
+2026-11-13 sweep of every hold before the full render: two more holds were out of reach. Mausi's pump target sat 0.43 m below her shoulder, and Mishra's scooter holds were crossed (right hand to the grip on his left, left hand to a saddle 0.6 m away), so his arm vanished behind the headset. The adult Meshy arms reach only 0.37-0.38 m from shoulder to wrist. Before adding any hold, check the reach: `--ikdebug` prints target, wrist and shoulder, and any wrist more than 2 cm off target is a hand in mid-air. Measure the prop's geometry (handle or grip) rather than guessing.

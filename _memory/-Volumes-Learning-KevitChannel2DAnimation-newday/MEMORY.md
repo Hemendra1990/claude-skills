@@ -6,3 +6,6 @@
 - [Film quality bar](film-quality-bar.md) — user rejected first Kevit 1987 cut: blink, eye contact, mouth placement, real-looking sets, prop contact, camera moves, childish voice, old-style BGM; Katoon spec; test clips before long renders
 - [Royalty-free music + credits](royalty-free-music-credits.md) — recorded no-copyright Indian music/SFX, not synth; credits and licences in YOUTUBE.md
 - [One render worker on 16 GB](one-render-worker-16gb.md) — heavy Blender sets: 1 worker 2.4 s/frame, parallel workers thrash memory
+- [3D animals + no square faces](shorts-3d-animals-and-faces.md) — shorts: Meshy rigged 3D animals + lead, never square cartoon faces
+- [Hook: no long face hold](hook-no-long-face-hold.md) — shorts: face close-up only ~2 s, then a real move to the next line's picture
+- [Move metric vs parallax](score-move-metric-parallax.md) — score_short counts zoom/pan/tilt as camera move, not close orbits/dollies

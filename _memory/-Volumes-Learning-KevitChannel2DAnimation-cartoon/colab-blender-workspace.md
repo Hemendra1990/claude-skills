@@ -20,3 +20,6 @@ Set up 2026-11-13 at the user's request ("setup our workspace in google colab fo
   was listed as active although it had been stopped at the cast gate: always run `colab sessions` at the very end and stop anything left.
 
 **How to apply:** when the user picks Colab ([[blender-host-question]]), read the colab-blender SKILL.md, `cb.py up`, push, run, pull results at once, then `cb.py down`. Related: [[blender-blenderkit-pipeline]], [[himalaya-short]].
+- 2026-11-14 Piplantri: `colab exec` calls hung for 10+ min (kernel left BUSY). cb.py now has an exec watchdog, idempotent job start with retry,
+  and `colab restart-kernel` after two misses (setsid jobs survive). The user then said "colab is busy... you can try locally": when Colab
+  stalls, fall back to the local Blender instead of waiting.

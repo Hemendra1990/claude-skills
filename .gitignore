@@ -42,6 +42,8 @@
 !reverse-engineer-anything/**
 !_agent_skills/
 !_agent_skills/**
+!_project_skills/
+!_project_skills/**
 __pycache__/
 *.pyc
 .DS_Store

@@ -46,7 +46,7 @@
 - [Mountain man short](mountain-man-short.md) — Dashrath Manjhi, first shaded-cast short; DONE 2K 20/24 2026-11-12; blind panels 48.2 then 50.6 vs 57.6 / 56.3, not passed; long Hindi dialogue film requested next
 - [Mountain man film](mountain-man-film.md) — long Hindi dialogue film of the mountain short; build 3 DONE 1080p 5:50 2026-11-12 (song, village theme, lament), awaiting user's verdict
 - [Folk score and pauses](film-folk-score-and-pauses.md) — Hindi village films: ToonStudio folk engine for village and sad music; pause between repeated shouted names
-- [GitHub repos + machine move](github-repos-and-machine-move.md) — 2026-11-12 push: cartoon, new private elephants-bees (stories/ mirror), claude-skills on a branch; what is not on GitHub
+- [GitHub repos + machine move](github-repos-and-machine-move.md) — 9 private repos + release bundles; 2026-11-15 laptop backup (google-babu repo, Blender scene + MPFB bundles); claude-skills README = restore guide; follow up yawn/irula/two-wheelers
 - [Cockatoo bin short](cockatoo-bin-short.md) — comedy "Why Sydney Is Losing a War to Parrots": cockatoos vs bins, Gary; DONE 2K 20/24 2026-11-12; +x is screen-left lesson
 - [Follow camera + fresh faces](shorts-follow-camera.md) — user rule 2026-11-12: camera rides a mover into each next place, no glide-and-hold; leads not on the repeated house face
 - [Moon ocean short](moon-ocean-short.md) — dream project: what-if Moon with oceans, Dad day trip = one Moon day; v1 18/24 called static; v2 DONE 2K 22/24 2026-11-12; white-tile glitch fixer
@@ -70,3 +70,20 @@
 - [Opening: place first](shorts-opening-place-first.md) — monument/place shorts open on the place aerial, then dive to the characters; big rideable animals = Meshy 3D rigged in Blender (BlenderKit one rejected) (2026-11-13)
 - [Meshy quadruped pipeline](meshy-quadruped-pipeline.md) — design image -> image-to-3D (36 cr); Meshy rig humanoid-only, ele_rig.py rigs + walks animals on Colab
 - [Staging must make sense](shorts-staging-plausibility.md) — people inside windows, carriers under carried things, real animal anatomy/gait (2026-11-13)
+- [Piplantri short](piplantri-short.md) — "Why This Village Plants 111 Trees for Every Baby Girl", first realistic-3D Blender short: MPFB cast + CMU mocap retarget + agent env; Eevee speed recipe; MPFB gotchas
+- [ZackD/Ricks/Wendy study](zackd-ricks-wendy-study.md) — 2026-11-14 what viewers like: mystery hook + warm/clever answer, 22-35 s, realistic 3D people
+- [zackd-3d-shorts skill](zackd-3d-shorts-skill.md) — Blender skill from two Zack D tutorials; proven on Lingaraj; 2026-11-15 world kit + finish tools + playbook + worked example (edc740d); start a Blender short from its Fast path
+- [Lingaraj short](lingaraj-short.md) — "Why the British Had to Peek Over This Temple's Wall": v3 DONE 2K 22/24 + motion PASS 2026-11-15 (blink, flag, crowd fixes; Colab L4 render); ground/aerial depth-fight lessons
+- [Donut Panic film](donut-panic-film.md) — silent three.js robot-vs-chick comedy, 4:39, cartoon/donut-panic; silent = no speech, music+SFX confirmed; arches not laps for giant donut halves
+- [Dharmapada short](dharmapada-short.md) — "Why 1,200 Builders Feared a 12-Year-Old's Perfect Work", Meshy Konark + storm sea kit + 1,200 GN crowd; DONE 22/24 2026-11-15 (~9 h: speed lessons inside)
+- [Meshy for monuments](meshy-monuments.md) — named landmarks via Meshy multi-view from a reference; procedural Konark rejected 2026-11-15
+- [Why question bank](why-question-bank.md) — Katoon_4000_Why_Questions.xlsx (2026-11-15): 4 categories x 1,000, 800 top picks, 200-day plan of 4 Shorts a day; fact-check each premise first
+- [Katoon channel stats](katoon-channel-stats.md) — @Katoon-n2e 36 Shorts on 2026-11-15: Why + India median 16K vs non-Why 1.5K; growth may explain part of the gap
+- [Four shorts 2026-11-15](four-shorts-2026-11-15.md) — day batch from the question bank: golconda, trainx, cobra, yawn; 4 forks, cast gate ON, Colab L4, voice 0.875; workbook rows to update
+- [Yawn wedding short](yawn-short.md) — "Why One Yawn Knocked Out an Entire Indian Wedding" (bank sheet 4 No. 1); v1 reworked from user review; v2 DONE 2K 22/24 + motion PASS 52.6 s 2026-11-15 (user-sheet Bunty Chacha + photographer, Meshy mandap, dawn)
+- [Scenes, not stickers](shorts-scenes-not-stickers.md) — yawn review 2026-11-15: explain in-world (no bubble/chart overlays), no face held >1.5 s on a long line, venue aerial first, light matches line, real fire, true 3D venue + varied angles
+- [Golconda clap short](golconda-short.md) — "Why India's Clap-Alarm Fort Fell Without a Sound" (bank sheet 1 No. 1); FINAL = second cut 55.7 s 22/24 + motion PASS 2026-11-15; src has unfinished 3rd-pass edits; Published 15-Nov-2026 in workbook
+- [Cobra pungi short](cobra-short.md) — "Why India's Dancing Cobras Were Never Dancing" (bank sheet 3 No. 457); 2D-cobra cut 22/24 REJECTED by user 2026-11-15, rework with 3D Meshy cobra + yawn-review rules
+- [Train X short](trainx-short.md) — "Why One Missing Letter Stops Indian Trains" (bank sheet 2 No. 1); v2 after user review + loud Pixabay train SFX; FINAL, user "I like it", Published 15-Nov-2026 in workbook
+- [Reuse 3D animals](shorts-reuse-3d-animals.md) — 2026-11-15 cobra rejected: use existing rigged Meshy animals (public/sanchi/cobra.glb etc.) as hero animals, not 2D puppets
+- [Real SFX under vehicles](shorts-real-sfx.md) — 2026-11-15 user supplied Pixabay train horn + running SFX: real recorded bed under every moving vehicle, credit Pixabay authors in YOUTUBE.md

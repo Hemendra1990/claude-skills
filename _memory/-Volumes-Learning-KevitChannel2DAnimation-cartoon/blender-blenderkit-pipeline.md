@@ -34,3 +34,8 @@ Traps: excluding a parent layer collection also excludes its children for good (
 exports 100k+ triangles (decimate 0.04-0.3); glass materials export as transmission (replace with a dark glossy material in three.js);
 `rm -rf $VAR/...` is blocked by the harness, write panels to new folder names instead. See [[langur-men-short]].
 
+2026-11-14 incident: `blender -b --factory-startup -c extension install-file -r user_default -e mpfb.zip` (local MPFB install) SAVED the
+factory preferences over userpref.blend: MCP add-on and BlenderKit disabled, BlenderKit login gone (no backup exists). Repaired by
+enabling blender_mcp + bl_ext.user_default.blenderkit + bl_ext.user_default.mpfb and save_userpref() from the open GUI; the user must
+log in to BlenderKit again. Never combine --factory-startup with `extension install-file -e`; install without --factory-startup, or
+back up config/userpref.blend first.
