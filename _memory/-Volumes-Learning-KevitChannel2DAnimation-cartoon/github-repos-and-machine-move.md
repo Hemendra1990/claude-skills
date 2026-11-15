@@ -76,3 +76,5 @@ Lessons and gotchas:
 Follow-up needed: yawn (rendering), irula (just started) and india-two-wheelers (GeminiBlenderAsset, finishing) were snapshotted
 mid-work; mirror and commit them again when they finish. Found but NOT backed up (outside the brief): /Volumes/Learning/CarbonCartoons
 (separate three.js studio, no git, ~4.7 GB with node_modules and a 516 MB mp4) and /Volumes/Learning/GeminiBlenderAsset/demo.
+
+**Rendered videos (user, 2026-11-15):** "I dont need the rendered videos in git, we can ignore them." All 9 repos got `*.mp4 *.mov *.webm *.mkv *.avi` in .gitignore. The rule sits at the end of claude-skills' whitelist. Videos tracked from earlier commits stayed tracked: cartoon has 275 (finals, drafts and raw shot clips), blender-demos 227, super_mamu 2 and skills 1. Removing them from history would need a force-push, which only happens if the user asks.
