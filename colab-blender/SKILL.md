@@ -70,7 +70,16 @@ python3 $CB down                   # STOP the VM when the batch is done (idle VM
 - Do not name a helper `gpu.py`: Blender has a built-in `gpu` module, so the helper is `cb_gpu.py`.
 - **Idle VMs get reclaimed.** An idle T4 was gone within about 25 minutes, along with everything in `/content`. Pull results
   as soon as a job ends, and run `cb.py up` again before the next batch (Blender reinstalls in ~45 s).
-- **Transfers are slow, about 2 MB/s each way.** `colab upload` sends base64 through the Jupyter contents API (162 MB took 81 s).
+- **Push sends its 40 MB parts 6 at a time** (2026-11-14; `CB_PUSH_JOBS` to change), 6-9 MB/s instead of ~1.5, with a 900 s timeout and 3 tries per part:
+  a single stuck upload had hung a push for 2 hours. A 1.5 GB set now reaches a fresh VM in 4-9 minutes.
+- **A VM that waits idle after setup gets reclaimed** (2026-11-14: a G4 and an L4, ready but never given work, were gone within 2 hours).
+  Start rendering on a VM the moment its push ends. A render farm should download each finished chunk at once, so a lost VM costs one chunk.
+- **Push everything the render reads.** Pushing a project with `--exclude ./out` left out `out/timeline.json`, so every chunk failed in seconds.
+- **The `colab exec` client can hang on a finished `job`** (14 minutes on 2026-11-14). In a farm, kill any `colab exec` older than about
+  twice a chunk's time; `cb.py job` then polls again and reads the result.
+- **`colab sessions` can list `[?]` assignments with no local name**, which `colab stop` cannot reach. Stop one by its endpoint with the CLI's
+  own Python: `~/.local/share/uv/tools/google-colab-cli/bin/python -c "from colab_cli.common import state; state.client.unassign('ENDPOINT')"`.
+- **Transfers are slow, about 2 MB/s each way per upload.** `colab upload` sends base64 through the Jupyter contents API (162 MB took 81 s).
   Push sources and .blend files once and pull only the outputs. Big downloads (Poly Haven, Blender releases, pip) should run
   on the VM itself, where the network is fast.
 - BlenderKit is not set up on the VM: it needs the user's API key, and we never type keys. Download BlenderKit assets on the Mac

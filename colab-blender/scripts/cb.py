@@ -42,7 +42,7 @@ def colab(*args, capture=True, check=True, timeout=None):
     return p
 
 
-def remote_py(code, timeout=0, capture=False, env=None):
+def remote_py(code, timeout=0, capture=False, env=None, watchdog=0):
     """Run Python in the session kernel, streaming output. A line __CB_RC__=N sets the return code."""
     args = [COLAB, "exec", "-s", SESSION, "--timeout", str(timeout)]
     for k, v in (env or {}).items():
@@ -64,6 +64,14 @@ def remote_py(code, timeout=0, capture=False, env=None):
     p.stdin.write(wrapped)
     p.stdin.close()
     out, rc = [], None
+    # watchdog: `colab exec` sometimes never connects or never prints (2026-11-14: several calls hung for 10+ min with no
+    # output). With a deadline, a silent client is killed and the caller gets TimeoutError instead of waiting forever.
+    timer = None
+    if watchdog:
+        import threading
+        timer = threading.Timer(watchdog, p.kill)
+        timer.daemon = True
+        timer.start()
     for line in p.stdout:
         m = re.search(r"__CB_RC__=(-?\d+)", line)
         if m:
@@ -83,13 +91,32 @@ def remote_py(code, timeout=0, capture=False, env=None):
             prc = 0
     else:
         prc = p.wait()
+    if timer:
+        timer.cancel()
+        if rc is None and prc and prc < 0:
+            raise TimeoutError("colab exec gave no result within %ss" % watchdog)
     text = "".join(out)
     if "authorization code" in text:
         sys.exit("colab is not signed in: run `colab sessions` in a Terminal, open the URL, paste the code back.")
     return (rc if rc is not None else prc), text
 
 
-def remote_sh(cmd, cwd="/content", timeout=0, capture=False):
+def retried(fn, what, tries=4):
+    """Run fn() with up to `tries` attempts; a TimeoutError from the exec watchdog triggers a retry, and after the
+    second miss the session kernel is restarted (a kernel left BUSY by a hung exec queues every later call)."""
+    for attempt in range(tries):
+        try:
+            return fn()
+        except TimeoutError:
+            print(f"[cb] {what} timed out, retrying ({attempt + 1})", flush=True)
+            if attempt >= 1:
+                print("[cb] restarting the session kernel", flush=True)
+                colab("restart-kernel", "-s", SESSION, check=False, timeout=120)
+    sys.exit(f"[cb] {what} failed after {tries} attempts")
+
+
+
+def remote_sh(cmd, cwd="/content", timeout=0, capture=False, watchdog=0):
     code = (
         "import subprocess, os\n"
         f"os.makedirs({cwd!r}, exist_ok=True)\n"
@@ -98,7 +125,7 @@ def remote_sh(cmd, cwd="/content", timeout=0, capture=False):
         "for _l in _p.stdout: print(_l, end='', flush=True)\n"
         "print('__CB_RC__=%d' % _p.wait(), flush=True)\n"
     )
-    return remote_py(code, timeout=timeout, capture=capture)
+    return remote_py(code, timeout=timeout, capture=capture, watchdog=watchdog)
 
 
 def must(rc_out, what):
@@ -113,7 +140,7 @@ def rel(path):                    # contents-API path for colab upload/download
 
 
 def upload_file(local, remote):
-    colab("upload", "-s", SESSION, local, rel(remote))
+    colab("upload", "-s", SESSION, local, rel(remote), timeout=900)
 
 
 def download_file(remote, local):
@@ -212,8 +239,19 @@ def cmd_push(a):
     print(f"[cb] push {src} -> {dst}: {size / 2**20:.1f} MB in {len(parts)} part(s)")
     t0 = time.time()
     tag = f"push_{int(time.time())}"
-    for i, part in enumerate(parts):
-        upload_file(part, f"{XFER}/{tag}.{i:03d}")
+    # parts go up in parallel: one `colab upload` runs at ~1.5 MB/s, several at once add up
+    from concurrent.futures import ThreadPoolExecutor
+    def up(ip):
+        i, part = ip
+        for attempt in range(3):
+            try:
+                return upload_file(part, f"{XFER}/{tag}.{i:03d}")
+            except BaseException:           # colab() exits on failure; a stuck upload times out
+                if attempt == 2:
+                    raise
+                time.sleep(5)
+    with ThreadPoolExecutor(int(os.environ.get("CB_PUSH_JOBS", "6"))) as ex:
+        list(ex.map(up, enumerate(parts)))
     must(remote_sh(f"mkdir -p {dst!r} && cat {XFER}/{tag}.* | tar -xzf - -C {dst!r} && rm -f {XFER}/{tag}.* "
                    f"&& touch {stamp_path(dst)} && du -sh {dst!r}", capture=True), "unpack")
     shutil.rmtree(tmp, ignore_errors=True)
@@ -261,7 +299,7 @@ def cmd_pull(a):
         "print('CBJSON' + json.dumps({'files': files, 'parts': parts}))\n"
         "print('__CB_RC__=0')\n"
     )
-    out = must(remote_py(code, timeout=0, capture=True), "pack")
+    out = retried(lambda: must(remote_py(code, timeout=0, capture=True, watchdog=150), "pack"), "pack")
     info = json.loads(out.split("CBJSON", 1)[1].splitlines()[0])
     if not info["files"]:
         print("[cb] nothing new on the VM (use --all to pull everything)")
@@ -327,8 +365,23 @@ def cmd_bl(a):
 def cmd_bg(a):
     # the exit code lands in NAME.rc when the job ends, so `log`/`job` can report it after any connection drop
     inner = f"{a.cmd}; echo $? > {LOGS}/{a.name}.rc"
-    must(remote_sh(f"rm -f {LOGS}/{a.name}.rc; cd {sh_quote(a.cwd)} && setsid nohup bash -c {sh_quote(inner)} > {LOGS}/{a.name}.log 2>&1 < /dev/null & "
-                   f"echo $! > {LOGS}/{a.name}.pid; echo started pid $(cat {LOGS}/{a.name}.pid)", capture=True), "bg")
+    start = (f"if [ -f {LOGS}/{a.name}.pid ] && [ ! -f {LOGS}/{a.name}.rc ] && kill -0 $(cat {LOGS}/{a.name}.pid) 2>/dev/null; then "
+             f"echo already running pid $(cat {LOGS}/{a.name}.pid); else "
+             f"rm -f {LOGS}/{a.name}.rc; cd {sh_quote(a.cwd)} && setsid nohup bash -c {sh_quote(inner)} > {LOGS}/{a.name}.log 2>&1 < /dev/null & "
+             f"echo $! > {LOGS}/{a.name}.pid; echo started pid $(cat {LOGS}/{a.name}.pid); fi")
+    for attempt in range(4):        # a hung client is killed after 90 s; the check above makes a retry safe
+        try:
+            must(remote_sh(start, capture=True, watchdog=90), "bg")
+            break
+        except TimeoutError:
+            print(f"[cb] start of {a.name} timed out, retrying ({attempt + 1})", flush=True)
+            if attempt >= 1:
+                # a kernel left BUSY by an earlier hung exec queues every new call (2026-11-14); restarting the kernel
+                # does not touch setsid jobs, the Blender server or files
+                print("[cb] restarting the session kernel", flush=True)
+                colab("restart-kernel", "-s", SESSION, check=False, timeout=120)
+    else:
+        sys.exit(f"[cb] could not start {a.name}")
 
 
 def poll(name, n=30):
@@ -336,7 +389,7 @@ def poll(name, n=30):
         try:
             rc, out = remote_sh(f"tail -n {n} {LOGS}/{name}.log; if [ -f {LOGS}/{name}.rc ]; then echo __RC__$(cat {LOGS}/{name}.rc); "
                                 f"elif kill -0 $(cat {LOGS}/{name}.pid) 2>/dev/null; then echo __RUNNING__; else echo __RC__lost; fi",
-                                capture=True, timeout=120)
+                                capture=True, timeout=120, watchdog=150)
             if "__RC__" in out or "__RUNNING__" in out:
                 return out
         except Exception:
