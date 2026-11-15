@@ -1,0 +1,89 @@
+- [Kevit channel films](kevit-channel-films.md) — series pipeline, film list, 1080p default, no game IP, RAM limits
+- [Cartoon shorts pipeline](cartoon-shorts-pipeline.md) — Remotion project path, Ants/Bees/TruckShort, voice/audio recipe, gotchas
+- [Shorts characters + voice](shorts-characters-and-voice.md) — ToonStudio-quality 2D cast only; VoiceStudio narrator, continuous + loud
+- [Blender + BlenderKit pipeline](blender-blenderkit-pipeline.md) — MCP socket 9876, scripted BlenderKit downloads, Rigify kids, Gully Cricket film; GLB export route for three.js shorts
+- [Shorts visual feedback](shorts-visual-feedback.md) — truck review: no heavy blur, no ghost overlays, liquids liquid, exciting voice recipe
+- [Ramu jungle film](ramu-jungle-film.md) — film 6: voice-driven timing, 480p draft gate, tiny voice gaps, SFX every action
+- [More Than a Smile film](more-than-a-smile-film.md) — film 7: script names win, both parents in glasses, delivered 2026-11-04 in English, Hindi, toggle
+- [Shorts delivery rules](shorts-delivery-rules.md) — render 2K directly, no approval; trend research + engagement checklist every short
+- [Retention story short skill](retention-story-short-skill.md) — Ricks Clips re-study layered over cartoon-3d-short; linter + scorer; old shorts 4-7/20, rats short 18/20, reference 17/20; captions on, locked narrator ca2b8a4d
+- [Character approval gate](character-approval-gate.md) — show story-built cast and wait for yes before building; bold saturated, never reused modern sprites
+- [Film studio](film-studio.md) — long films any audience, 53-59 s baseline, retention-long-video + film-studio skills, 24 film-* agents, targets unproven
+- [Legally Dead film](legally-dead-film.md) — film 8, first film-studio run, 480p Hindi draft at producer gate
+- [Film review time limit](film-review-time-limit.md) — reviewers capped, one pass; producer hears voice reel before recording
+- [Film voice speed](film-voice-speed.md) — producer disliked Hindi voice and slow dialogue; voice reel gate, 3.1+ w/s, tempo up to 1.2
+- [Own audio first](film-own-audio-first.md) — agents search audio_library.py and reuse our sound before making new
+- [Sandringham time short](sandringham-time-short.md) — king's clocks 30 min fast; DONE 2K 21/24, code src/videos/clocks
+- [Shorts BGM audible](shorts-bgm-audible.md) — real tune ~12 LU under voice, reference 19 LU bed too quiet on phone
+- [Swamp water short](swamp-water-short.md) — Marshall drinks H. pylori; DONE 2K 20/24, code src/videos/swamp
+- [Bubble wrap short](bubble-wrap-short.md) — "The Wallpaper Nobody Wanted": first flat vector + Blender short, DONE 2K 20/24 2026-11-06; pipeline + Blender keyframe gotchas
+- [Glowing veal short](glowing-veal-short.md) — Boyle 1672 glowing veal, unique topic (0 YT videos); DONE 2K 21/24; AI farms short every known trivia fact, parse Shorts in YT search
+- [Be kind short](be-kind-short.md) — "Why Dave Gave Strangers Free Money", Dunn 2008 prosocial spending, at cast gate 2026-11-06
+- [Whistle dogs Hindi short](whistle-dogs-hindi-short.md) — first Hindi short, Galton cane whistle + lazy Bern dogs, narrator Deepak clone 6c838cac speed 0.85 (Twinkle rejected), turbo ASR for Hindi; DONE 2K 21/24 2026-11-07, first open-world map
+- [Hindi narrator voice](hindi-narrator-voice.md) — all Hindi narration: VoiceStudio Deepak Locked (HI) 6c838cac, speed 0.85
+- [Shorts in English](shorts-language-english.md) — default to English narration; user's Hindi short did not reach (2026-11-07)
+- [Funny series x10](funny-series-10.md) — EN Milo vs Kyle farm + HI Golu vs Sharma ji ka beta, 5 parts each, at cast gate 2026-11-08
+- [Loop gallery short](loop-gallery-short.md) — exact Ricks Clips copy declined; original "paid to watch" coaster short DONE 2K 21/24; NEW three.js lit-world recipe (PBR+shadows+N8AO+navy ink+bloom); skills updated with it
+- [Crowded backgrounds](shorts-crowded-background.md) — every shot crowded with extras + set dressing; lit three.js world is the house look (2026-11-08)
+- [Mad frog short](mad-frog-short.md) — Buck dives at his bullfrog, fair beats lab 1.3 m record; DONE 2K 21/24 2026-11-08
+- [Monkey doctor film](monkey-doctor-film.md) — film 9, Hindi, VoiceStudio at 1.15, Twinkle for Chunmun, no reviewers after script, DONE 1080p 5:13 2026-11-09
+- [Viking Greenland short](viking-greenland-short.md) — Erik names ice "Greenland", Leif Wineland payoff; first 2D skeletal-rig cast live in three.js; v2 rebuilt opening + thorn hedge, 19/24 2026-11-09
+- [Pink cell short](pink-cell-short.md) — Bo papers over Iowa pink locker room; Navy 1979 + Swiss 2015 null study; wolverine critic; DONE 2K 21/24 2026-11-09
+- [Great hedge short](great-hedge-short.md) — "Why 14,000 Men Guarded a Hedge", 1870s salt hedge, Hume/smugglers/camel/Moxham; v2 rebuilt opening + thorn hedge, 19/24 2026-11-09
+- [Show every line/word](shorts-show-every-line.md) — 2026-11-13: every key WORD gets its own scene; each spoken line gets a literal moving picture (14,000 -> drone crowd, day/night time-lapse, travel for places); hero object must look like its name
+- [cartoon-3d-long skill](cartoon-3d-long-skill.md) — new 5-10 min 16:9 version of the shorts pipeline: chapters, character voices + lip-sync, one gate, chunked render (2026-11-09, untested on a real video)
+- [Howrah bridge short](howrah-bridge-short.md) — "Why India's Toughest Bridge Wears Raincoats": paan spit vs bombers, pigeon critic; DONE 2K 22/24 2026-11-10, published and reported viral by user; say "How-rah"/"pahn" for the voice; lateral/depth staging maths
+- [Dino gas short](dino-gas-short.md) — "Why Nobody Stood Behind This Dinosaur": Gus the Apatosaurus + 2012 sauropod methane study; DONE 2K 21/24 2026-11-10; dino-only Remotion entry, 3/4 row staging, gamma grade
+- [Kolkata places short](kolkata-places-short.md) — Howrah sequel for UK + US viewers: why Kolkata's Maidan stays unbuilt (fort never attacked), pigeon returns; DONE 2K 21/24 2026-11-10; tempo-lift voice fix, percussive hook hits, captions vs near faces
+- [cartoon-3d-film skill](cartoon-3d-film-skill.md) — supplied screenplay -> long dialogue film in the shorts' 3D look; proven on the Hindi bus story (6:40, 12 voices) 2026-11-10; engine with auto shots + back-of-head views
+- [Voice picks by ear](voice-picks-by-ear.md) — ask for A/B picks per role before recording; my pitch-based picks were overruled (bus film: mostly Voice B)
+- [Spy pigeon short](spy-pigeon-short.md) — "Why India Jailed a Pigeon for 8 Months": Mumbai spy pigeon = lost Taiwan racer; open world Mumbai-ocean-Taiwan; zoom bubbles, anchored camera keys, 1,500-bird flock; DONE 2K 22/24 2026-11-11, gate waived that session only
+- [Langur men short](langur-men-short.md) — "Why India Pays Men to Scream Like Monkeys": build 23 DONE 2K 20/24 2026-11-12 with BlenderKit GLB assets; blind panels 53.1 vs reference 56.4 of 80, not passed (gap 3.4)
+- [Shorts length (cap lifted)](shorts-length-51-58.md) — 51-58 s cap lifted 2026-11-13 ("remove the short limits duration")
+- [Real reference ending](shorts-real-reference-ending.md) — end each short on the real thing: free-licence photo + typed headlines, about 2.6 s
+- [Crisp ornamented look](shorts-crisp-ornamented-look.md) — user rule 2026-11-11: crystal-clear textures, ornamented costumes in different colours, visible objects; skills version 2 (crisp_look.md, crisp_world, real CC0 assets via polyhaven_get.py + assets.ts)
+- [Blind panel review](blind-panel-honest-review.md) — look claims are judged by blind A/B reviewer panels (eight reviewers) and reported as returned (user: "you can't fake it")
+- [Mountain man short](mountain-man-short.md) — Dashrath Manjhi, first shaded-cast short; DONE 2K 20/24 2026-11-12; blind panels 48.2 then 50.6 vs 57.6 / 56.3, not passed; long Hindi dialogue film requested next
+- [Mountain man film](mountain-man-film.md) — long Hindi dialogue film of the mountain short; build 3 DONE 1080p 5:50 2026-11-12 (song, village theme, lament), awaiting user's verdict
+- [Folk score and pauses](film-folk-score-and-pauses.md) — Hindi village films: ToonStudio folk engine for village and sad music; pause between repeated shouted names
+- [GitHub repos + machine move](github-repos-and-machine-move.md) — 9 private repos + release bundles; 2026-11-15 laptop backup (google-babu repo, Blender scene + MPFB bundles); claude-skills README = restore guide; follow up yawn/irula/two-wheelers
+- [Cockatoo bin short](cockatoo-bin-short.md) — comedy "Why Sydney Is Losing a War to Parrots": cockatoos vs bins, Gary; DONE 2K 20/24 2026-11-12; +x is screen-left lesson
+- [Follow camera + fresh faces](shorts-follow-camera.md) — user rule 2026-11-12: camera rides a mover into each next place, no glide-and-hold; leads not on the repeated house face
+- [Moon ocean short](moon-ocean-short.md) — dream project: what-if Moon with oceans, Dad day trip = one Moon day; v1 18/24 called static; v2 DONE 2K 22/24 2026-11-12; white-tile glitch fixer
+- [Score floor 22/24](shorts-score-floor-22.md) — user rule: every short >= 22/24; only bed + pitch may miss; narrated end card, real detail, follow pans
+- [No static feel](shorts-no-static-feel.md) — "feels like static images" rejected; optical-flow check vs past shorts before delivery
+- [Pressure cooker short](pressure-cooker-short.md) — "Why Indians Cook in Whistles"; v1 3D cast rejected, v2 Howrah 2D lane rebuild 2026-11-13; scorer camera-move = pans, not orbits
+- [3D Blender cast REJECTED](shorts-3d-blender-cast.md) — 2026-11-13: user disliked 3D cast + indoor shots; use Howrah 2D vector cast, open colourful crowded world
+- [First 2 seconds](shorts-first-2-seconds.md) — Sydney 41 % vs Howrah 20 % swiped away: face at frame 0, hold one shot to ~2 s, nothing across the lens; skill section + scorer line
+- [Why + India format](shorts-format-why-india.md) — user rule 2026-11-13: "Why [surprising true story]" shorts, India topics when possible
+- [Gir one-voter short](girvote-short.md) — overnight 2026-11-13: "Why India Built a Polling Booth for One Man", lion critic; DONE 2K 22/24 55.5 s after crocodile + camera fixes
+- [Konark sand short](konark-short.md) — overnight 2026-11-13: "Why the British Filled an Indian Temple With Sand", crab critic, hourglass payoff; DONE 2K 22/24 51.4 s
+- [Lost wagon short](wagon-short.md) — overnight 2026-11-13: "Why One Train Wagon Took Almost 4 Years to Arrive", wagon 107462; DONE 2K 22/24 52.0 s after wagon model + trees + yard crowd fixes
+- [Taj mud pack short](taj-short.md) — overnight 2026-11-13: "Why India Gives the Taj Mahal a Mud Face Pack", monkey critic, aunty face-pack payoff; DONE 2K 22/24 54.8 s after motion + set fixes
+- [Odisha cyclone short](odisha-cyclone-short.md) — "Why the Sea Walked Into Odisha", 1999 super cyclone, slower voice 0.76, BlenderKit assets; DONE 2K 21/24 (80.7 s) 2026-11-13; storm-short scorer lessons
+- [Voice pace question](shorts-voice-pace-question.md) — ask every short: default 0.875 or 1999 style 0.76 (cyclone); asked at cast gate
+- [Himalaya short](himalaya-short.md) — "Why the Himalayas Exist", every asset built in Blender (SDF kit, heightfields, globe); 1999 voice; 2K 18/24 + motion FAIL after 6 renders, preview sent 2026-11-13; gotchas + what did not fix motion
+- [Blender host question](blender-host-question.md) — user rule 2026-11-13: every new short/film/long film, ask first: Blender on Colab or this Mac
+- [Colab Blender workspace](colab-blender-workspace.md) — Pro+ colab CLI + skill colab-blender (cb.py), L4 default: Eevee 6x / Cycles 1.5x vs M5; T4 slower than Mac; gotchas
+- [Hawa Mahal short](hawa-mahal-short.md) — "Why a King Built a Palace With 953 Windows and No Front Door"; palace/town/vehicles built in Blender on Colab; rev 3: Meshy elephant rigged on Colab, queens inside window, palki bearers, new peacock (2026-11-13); motion-gate lessons
+- [3D animal framing](shorts-3d-animal-framing.md) — 2026-11-13: no big 3D animal face close-ups; aerial of a group; show motion literally; dense drone-shot jungles
+- [Opening: place first](shorts-opening-place-first.md) — monument/place shorts open on the place aerial, then dive to the characters; big rideable animals = Meshy 3D rigged in Blender (BlenderKit one rejected) (2026-11-13)
+- [Meshy quadruped pipeline](meshy-quadruped-pipeline.md) — design image -> image-to-3D (36 cr); Meshy rig humanoid-only, ele_rig.py rigs + walks animals on Colab
+- [Staging must make sense](shorts-staging-plausibility.md) — people inside windows, carriers under carried things, real animal anatomy/gait (2026-11-13)
+- [Piplantri short](piplantri-short.md) — "Why This Village Plants 111 Trees for Every Baby Girl", first realistic-3D Blender short: MPFB cast + CMU mocap retarget + agent env; Eevee speed recipe; MPFB gotchas
+- [ZackD/Ricks/Wendy study](zackd-ricks-wendy-study.md) — 2026-11-14 what viewers like: mystery hook + warm/clever answer, 22-35 s, realistic 3D people
+- [zackd-3d-shorts skill](zackd-3d-shorts-skill.md) — Blender skill from two Zack D tutorials; proven on Lingaraj; 2026-11-15 world kit + finish tools + playbook + worked example (edc740d); start a Blender short from its Fast path
+- [Lingaraj short](lingaraj-short.md) — "Why the British Had to Peek Over This Temple's Wall": v3 DONE 2K 22/24 + motion PASS 2026-11-15 (blink, flag, crowd fixes; Colab L4 render); ground/aerial depth-fight lessons
+- [Donut Panic film](donut-panic-film.md) — silent three.js robot-vs-chick comedy, 4:39, cartoon/donut-panic; silent = no speech, music+SFX confirmed; arches not laps for giant donut halves
+- [Dharmapada short](dharmapada-short.md) — "Why 1,200 Builders Feared a 12-Year-Old's Perfect Work", Meshy Konark + storm sea kit + 1,200 GN crowd; DONE 22/24 2026-11-15 (~9 h: speed lessons inside)
+- [Meshy for monuments](meshy-monuments.md) — named landmarks via Meshy multi-view from a reference; procedural Konark rejected 2026-11-15
+- [Why question bank](why-question-bank.md) — Katoon_4000_Why_Questions.xlsx (2026-11-15): 4 categories x 1,000, 800 top picks, 200-day plan of 4 Shorts a day; fact-check each premise first
+- [Katoon channel stats](katoon-channel-stats.md) — @Katoon-n2e 36 Shorts on 2026-11-15: Why + India median 16K vs non-Why 1.5K; growth may explain part of the gap
+- [Four shorts 2026-11-15](four-shorts-2026-11-15.md) — day batch from the question bank: golconda, trainx, cobra, yawn; 4 forks, cast gate ON, Colab L4, voice 0.875; workbook rows to update
+- [Yawn wedding short](yawn-short.md) — "Why One Yawn Knocked Out an Entire Indian Wedding" (bank sheet 4 No. 1); v1 reworked from user review; v2 DONE 2K 22/24 + motion PASS 52.6 s 2026-11-15 (user-sheet Bunty Chacha + photographer, Meshy mandap, dawn)
+- [Scenes, not stickers](shorts-scenes-not-stickers.md) — yawn review 2026-11-15: explain in-world (no bubble/chart overlays), no face held >1.5 s on a long line, venue aerial first, light matches line, real fire, true 3D venue + varied angles
+- [Golconda clap short](golconda-short.md) — "Why India's Clap-Alarm Fort Fell Without a Sound" (bank sheet 1 No. 1); FINAL = second cut 55.7 s 22/24 + motion PASS 2026-11-15; src has unfinished 3rd-pass edits; Published 15-Nov-2026 in workbook
+- [Cobra pungi short](cobra-short.md) — "Why India's Dancing Cobras Were Never Dancing" (bank sheet 3 No. 457); 2D-cobra cut 22/24 REJECTED by user 2026-11-15, rework with 3D Meshy cobra + yawn-review rules
+- [Train X short](trainx-short.md) — "Why One Missing Letter Stops Indian Trains" (bank sheet 2 No. 1); v2 after user review + loud Pixabay train SFX; FINAL, user "I like it", Published 15-Nov-2026 in workbook
+- [Reuse 3D animals](shorts-reuse-3d-animals.md) — 2026-11-15 cobra rejected: use existing rigged Meshy animals (public/sanchi/cobra.glb etc.) as hero animals, not 2D puppets
+- [Real SFX under vehicles](shorts-real-sfx.md) — 2026-11-15 user supplied Pixabay train horn + running SFX: real recorded bed under every moving vehicle, credit Pixabay authors in YOUTUBE.md
