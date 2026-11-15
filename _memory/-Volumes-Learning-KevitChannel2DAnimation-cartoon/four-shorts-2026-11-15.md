@@ -24,3 +24,5 @@ Related: [[why-question-bank]], [[katoon-channel-stats]], [[character-approval-g
 Gate feedback 2026-11-15: the Train X cast sheet was sent back with "please use better train. train is not good looking." The three.js box coaches with copied dirt blotches were rejected. The builder is rebuilding the coach and loco in Blender (GLB, ICF + WAP-7 detail) and will show the sheet again. Lesson: a vehicle that is the hero object must be a modelled asset from the first sheet. Box stand-ins fail at the gate.
 
 Status ~22:30 IST: Train X (v2 with louder Pixabay SFX) and Golconda (second cut) are final. Both workbook rows are set to Published with date 15-Nov-2026 (user's choice). The yawn v3 fix pass is running. The cobra flute short was rejected and its row reset to To do. It was replaced by the new "Why Florida Flew In Two Snake Catchers From India" (Irula, builder at the cast gate; not a bank question).
+
+Yawn v3.1 approved by the user ("yawn video looks good now"). Row set to Published 15-Nov-2026. Three of the four day slots are final; the fourth slot (snake) waits for the irula cast approval.

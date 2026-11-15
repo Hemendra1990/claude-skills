@@ -80,10 +80,11 @@
 - [Why question bank](why-question-bank.md) — Katoon_4000_Why_Questions.xlsx (2026-11-15): 4 categories x 1,000, 800 top picks, 200-day plan of 4 Shorts a day; fact-check each premise first
 - [Katoon channel stats](katoon-channel-stats.md) — @Katoon-n2e 36 Shorts on 2026-11-15: Why + India median 16K vs non-Why 1.5K; growth may explain part of the gap
 - [Four shorts 2026-11-15](four-shorts-2026-11-15.md) — day batch from the question bank: golconda, trainx, cobra, yawn; 4 forks, cast gate ON, Colab L4, voice 0.875; workbook rows to update
-- [Yawn wedding short](yawn-short.md) — "Why One Yawn Knocked Out an Entire Indian Wedding" (bank sheet 4 No. 1); v1 reworked from user review; v2 DONE 2K 22/24 + motion PASS 52.6 s 2026-11-15 (user-sheet Bunty Chacha + photographer, Meshy mandap, dawn)
+- [Yawn wedding short](yawn-short.md) — "Why One Yawn Knocked Out an Entire Indian Wedding" (bank sheet 4 No. 1); v3.1 FINAL after 3 user review rounds, user "looks good now"; Published 15-Nov-2026 in workbook
 - [Scenes, not stickers](shorts-scenes-not-stickers.md) — yawn review 2026-11-15: explain in-world (no bubble/chart overlays), no face held >1.5 s on a long line, venue aerial first, light matches line, real fire, true 3D venue + varied angles
 - [Golconda clap short](golconda-short.md) — "Why India's Clap-Alarm Fort Fell Without a Sound" (bank sheet 1 No. 1); FINAL = second cut 55.7 s 22/24 + motion PASS 2026-11-15; src has unfinished 3rd-pass edits; Published 15-Nov-2026 in workbook
 - [Cobra pungi short](cobra-short.md) — "Why India's Dancing Cobras Were Never Dancing" (bank sheet 3 No. 457); 2D-cobra cut 22/24 REJECTED by user 2026-11-15, rework with 3D Meshy cobra + yawn-review rules
 - [Train X short](trainx-short.md) — "Why One Missing Letter Stops Indian Trains" (bank sheet 2 No. 1); v2 after user review + loud Pixabay train SFX; FINAL, user "I like it", Published 15-Nov-2026 in workbook
 - [Reuse 3D animals](shorts-reuse-3d-animals.md) — 2026-11-15 cobra rejected: use existing rigged Meshy animals (public/sanchi/cobra.glb etc.) as hero animals, not 2D puppets
 - [Real SFX under vehicles](shorts-real-sfx.md) — 2026-11-15 user supplied Pixabay train horn + running SFX: real recorded bed under every moving vehicle, credit Pixabay authors in YOUTUBE.md
+- [Irula python short](irula-short.md) — "Why Florida Flew In Two Snake Catchers From India" (replaced the rejected cobra; not a bank question); Meshy python + 3D Labradors; DONE 2K 22/24 + motion PASS 56.9 s 2026-11-16
