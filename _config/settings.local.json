@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker image prune *)",
+      "Bash(docker system df *)",
+      "Bash(docker builder prune *)"
+    ]
+  }
+}

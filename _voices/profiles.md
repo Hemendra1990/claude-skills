@@ -1,4 +1,4 @@
-# Voice profiles (58)
+# Voice profiles (62)
 
 | id | name | language | kind |
 |---|---|---|---|
@@ -25,13 +25,16 @@
 | demo0001 | Demo Voice | English | clone |
 | bbac447c | Dev (Hindi) | hi | design |
 | 132a1b6e | Dev (LEGO City) | English | design |
-| 88f05f4b | FUnny-test | Hindi | clone |
 | ed9f1bed | Foreman Gopal (Hindi) | hi | design |
 | 6cab4fc5 | Foreman Gus (LEGO City) | English | design |
+| 88f05f4b | FUnny-test | Hindi | clone |
 | a438d3a5 | Granny Marigold (LEGO City) | English | design |
 | 090458b0 | Hindi-Sabya-Angry | Odia | clone |
 | 236dd323 | Hindi-Sabya-Normal | Odia | clone |
 | 7e3076ca | Inspector Deepak (Hindi) | hi | design |
+| 7beaaa25 | Kevit 1987 Child EN | English | design |
+| ff541305 | Kevit-Hindi-Normal | Hindi | clone |
+| 3603a923 | Kevit-Odia-Normal | Hindi | clone |
 | f33ccc48 | Mama-Odia-Angry | Odia | clone |
 | 2eb97450 | Mama-Odia-Excited | Odia | clone |
 | 57c358ef | Mama-Odia-Normal | Hindi | clone |
@@ -60,3 +63,4 @@
 | 6c838cac | Shorts Narrator Deepak Locked (HI) | Hindi | clone |
 | 0a0b5bd5 | Twinkle-Hindi-Angry | Hindi | clone |
 | dd521a36 | Twinkle-Hindi-Normal | Hindi | clone |
+| a35ece55 | Uncle Bishu 1987 EN | English | design |

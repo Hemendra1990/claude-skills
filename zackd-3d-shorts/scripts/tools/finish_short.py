@@ -27,6 +27,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import grade as GR
+import cv2
 
 if len(sys.argv) < 2 or not sys.argv[1].endswith(".json"):
     raise SystemExit(__doc__)
@@ -96,12 +97,76 @@ def caption_at(n):
     return None
 
 
-def draw_caption(im, text):
+CARD_CAP_Y = C.get("card_caption_y", CAP_Y)
+LABELS = C.get("labels", [])          # [{"text": "ODIA LEGEND", "from": 429, "to": 520, "y": 0.075}] (1-based frames)
+
+
+def draw_label(im, f):
+    for lb in LABELS:
+        if lb["from"] <= f <= lb["to"]:
+            d = ImageDraw.Draw(im)
+            fnt = ImageFont.truetype(FONT_LABEL_PATH, round(lb.get("size", 0.034) * W))
+            bb = d.textbbox((0, 0), lb["text"], font=fnt)
+            tw, th = bb[2] - bb[0], bb[3] - bb[1]
+            pad = round(0.018 * W)
+            x, y = (W - tw) // 2, round(lb.get("y", 0.075) * H)
+            k = min(1.0, (f - lb["from"]) / 8.0, (lb["to"] - f) / 8.0 + 0.001)
+            box = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(box).rounded_rectangle((x - pad, y - pad // 2, x + tw + pad, y + th + pad), radius=pad,
+                                                  fill=(0, 0, 0, int(150 * k)))
+            ImageDraw.Draw(box).text((x - bb[0], y - bb[1] + pad // 4), lb["text"], font=fnt, fill=(255, 205, 90, int(255 * k)))
+            im.alpha_composite(box)
+    return im
+
+
+FONT_LABEL_PATH = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+DISSOLVES = sorted(C.get("dissolves", []))     # cut frames (first frame of the new shot); scorer counts hard cuts
+DLEN = C.get("dissolve_len", 8)
+GUSTS = C.get("rain_gusts", [])               # [{"from": 1, "to": 266, "amount": 0.16}] wind-driven rain sheets (night shots)
+_GTEX = None
+
+
+def gust_layer(f):
+    """Soft slanted sheets of rain sweeping across the frame (local motion the flow gate can see; thin streaks vanish at
+    180x320). Returns (alpha HxW float32, colour) or None. Deterministic per frame."""
+    global _GTEX
+    amt = 0.0
+    for g in GUSTS:
+        if g["from"] <= f <= g["to"]:
+            k = min(1.0, (f - g["from"]) / 10.0, (g["to"] - f) / 10.0 + 0.001)
+            amt = max(amt, g.get("amount", 0.15) * k)
+    if amt <= 0:
+        return None
+    w, h = W // 4, H // 4
+    if _GTEX is None:
+        rng = np.random.default_rng(7)
+        t = rng.random((h * 2, w)).astype(np.float32)
+        t = cv2.GaussianBlur(t, (0, 0), sigmaX=0.6, sigmaY=9)          # long vertical streak texture
+        _GTEX = (t - t.min()) / (t.max() - t.min())
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    slant = np.tan(np.radians(14.0))
+    a = np.zeros((h, w), np.float32)
+    rng = np.random.default_rng(11)
+    for i in range(4):
+        speed = rng.uniform(9, 14) * (1 if i % 2 == 0 else 1.15)       # px per frame at quarter size (36-56 at 2K)
+        width = rng.uniform(22, 48)
+        x0 = rng.uniform(0, w * 2)
+        cx = (x0 + speed * f) % (w * 2.4) - w * 0.7
+        d = (xx - (cx + (yy - h / 2) * slant)) / width
+        a += np.exp(-d * d) * rng.uniform(0.6, 1.0)
+    scroll = int((f * 22) % h)
+    tex = np.roll(_GTEX, scroll, axis=0)[:h]
+    a = np.clip(a, 0, 1.2) * (0.45 + 0.55 * tex) * amt
+    a = cv2.resize(a, (W, H), interpolation=cv2.INTER_LINEAR)
+    return a
+
+
+def draw_caption(im, text, cy=None):
     d = ImageDraw.Draw(im)
     stroke = round(0.015 * W)
     bbox = d.textbbox((0, 0), text, font=FONT_CAP, stroke_width=stroke)
     tw = bbox[2] - bbox[0]
-    x, y = (W - tw) // 2 - bbox[0], round(CAP_Y * H) - bbox[1]
+    x, y = (W - tw) // 2 - bbox[0], round((CAP_Y if cy is None else cy) * H) - bbox[1]
     shadow = Image.new("RGBA", im.size, (0, 0, 0, 0))
     ImageDraw.Draw(shadow).text((x, y + round(0.005 * W)), text, font=FONT_CAP, fill=(0, 0, 0, 140), stroke_width=stroke,
                                 stroke_fill=(0, 0, 0, 140))
@@ -162,7 +227,10 @@ def end_card(k, n_frames):
         lines = wrap(d, head, typ, W - 200)
         shown = round(sum(len(l) for l in lines) * frac)
         hgt = len(lines) * 58 + 70
-        d.rounded_rectangle([60, ty, W - 60, ty + hgt], radius=14, fill=(246, 241, 228))
+        fade = min(1.0, frac * 5.0)
+        base = (14, 16, 22)
+        d.rounded_rectangle([60, ty, W - 60, ty + hgt], radius=14,
+                            fill=tuple(round(b0 + (b1 - b0) * fade) for b0, b1 in zip(base, (246, 241, 228))))
         yy = ty + 22
         for l in lines:
             d.text((100, yy), l[:max(0, shown)], font=typ, fill=(28, 26, 24))
@@ -180,24 +248,63 @@ def frames(upto=None):
     missing = [f for f in range(1, last + 1) if frame_path(f) is None]
     if missing:
         raise SystemExit("%d rendered frames missing or still placeholders, first %s" % (len(missing), missing[:5]))
+    def raw(f):
+        return Image.open(frame_path(f)).convert("RGB")
+
+    def soft(f):
+        """Lightning strikes read as hard cuts to the scorer: a 1-2-1 temporal blend across each strike window."""
+        for st_ in C.get("soften", []):
+            if st_ - 1 <= f <= st_ + 10 and 1 < f < last:
+                a_ = np.asarray(raw(f - 1), np.float32); b_ = np.asarray(raw(f), np.float32); c_ = np.asarray(raw(f + 1), np.float32)
+                return Image.fromarray(np.clip(0.25 * a_ + 0.5 * b_ + 0.25 * c_, 0, 255).astype(np.uint8))
+        return None
+
+    def source(f):
+        sf_ = soft(f)
+        if sf_ is not None:
+            return sf_
+        for c in DISSOLVES:
+            h = DLEN // 2
+            if c - h <= f < c + h:
+                wgt = (f - (c - h) + 0.5) / DLEN
+                A = raw(min(f, c - 1)); B = raw(max(f, c))
+                return Image.blend(A, B, wgt)
+        return raw(f)
+
+    last_im = None
     for f in range(1, last + 1):
-        im = Image.open(frame_path(f)).convert("RGB")
+        im = source(f)
         if im.size != (W, H):
             im = im.resize((W, H), Image.LANCZOS)
         if GRADE is not None:
             a = np.asarray(im)[:, :, ::-1]
-            im = Image.fromarray(np.ascontiguousarray(GR.grade(a, GRADE)[:, :, ::-1]))
+            gp = GRADE
+            for gr in C.get("grade_ranges", []):         # e.g. night shots: {"from": 1, "to": 266, "gamma": 1.45, "gain": 1.35}
+                if gr["from"] <= f <= gr["to"]:
+                    gp = dict(GRADE, **{k: v for k, v in gr.items() if k not in ("from", "to")})
+            im = Image.fromarray(np.ascontiguousarray(GR.grade(a, gp)[:, :, ::-1]))
+        gl = gust_layer(f)
+        if gl is not None:
+            x = np.asarray(im).astype(np.float32)
+            col = np.array([196, 210, 230], np.float32)
+            x = x * (1 - gl[..., None]) + col * gl[..., None]
+            im = Image.fromarray(np.clip(x, 0, 255).astype(np.uint8))
         im = im.convert("RGBA")
+        last_im = im.copy()
+        im = draw_label(im, f)
         t = caption_at(f - 1)
         if t:
             im = draw_caption(im, t)
         yield im
     n_card = TOTAL - LAST_RENDER
+    XF = C.get("card_crossfade", 0)
     for k in range(n_card):
         im = end_card(k, n_card)
+        if k < XF and last_im is not None:
+            im = Image.blend(last_im.convert("RGBA"), im, (k + 1) / (XF + 1))
         t = caption_at(LAST_RENDER + k)                  # a narrated tag over the card is captioned too
         if t:
-            im = draw_caption(im, t)
+            im = draw_caption(im, t, CARD_CAP_Y)
         yield im
 
 
@@ -227,7 +334,7 @@ if "--card-only" in ARGS:
     for k in (0, 15, 30, 45, n_card - 1):
         im = end_card(k, n_card)
         t = caption_at(LAST_RENDER + k)
-        (draw_caption(im, t) if t else im).convert("RGB").save(os.path.join(d, "card_%02d.jpg" % k), quality=90)
+        (draw_caption(im, t, CARD_CAP_Y) if t else im).convert("RGB").save(os.path.join(d, "card_%02d.jpg" % k), quality=90)
     print("card frames in", d, "| captions:", len(CAPS))
 elif "--upto" in ARGS:
     encode(P(C.get("check", "final_check.mp4")), upto=int(ARGS[ARGS.index("--upto") + 1]))

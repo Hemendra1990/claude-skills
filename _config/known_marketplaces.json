@@ -1,0 +1,42 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/hemendra/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-11-15T09:46:00.453Z"
+  },
+  "caveman": {
+    "source": {
+      "source": "github",
+      "repo": "JuliusBrussee/caveman"
+    },
+    "installLocation": "/Users/hemendra/.claude/plugins/marketplaces/caveman",
+    "lastUpdated": "2026-06-12T10:24:33.185Z"
+  },
+  "typesafe-ai": {
+    "source": {
+      "source": "github",
+      "repo": "typesafe-ai/skills"
+    },
+    "installLocation": "/Users/hemendra/.claude/plugins/marketplaces/typesafe-ai",
+    "lastUpdated": "2026-09-17T10:19:50.746Z"
+  },
+  "ui-ux-pro-max-skill": {
+    "source": {
+      "source": "github",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "installLocation": "/Users/hemendra/.claude/plugins/marketplaces/ui-ux-pro-max-skill",
+    "lastUpdated": "2026-10-22T08:25:59.297Z"
+  },
+  "21st": {
+    "source": {
+      "source": "github",
+      "repo": "21st-dev/claude-code-plugin"
+    },
+    "installLocation": "/Users/hemendra/.claude/plugins/marketplaces/21st",
+    "lastUpdated": "2026-10-22T08:25:21.004Z"
+  }
+}

@@ -1,3 +1,4 @@
+Recorded 2026-11-15
 macOS 27.0
 Python 3.13.5
 venv Python 3.13.5
@@ -6,3 +7,5 @@ ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers
 Blender 5.2.2 LTS
 VoiceStudio 0.5.7 (server on localhost:3900)
 remotion ^4.0.527
+google-colab-cli 0.8.0 (uv tool install google-colab-cli)
+gh 2.65.0

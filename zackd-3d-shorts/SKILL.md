@@ -44,6 +44,21 @@ Read `references/workflows/full-short-playbook.md` first. In short, from day one
 - **Before finish:** `tools/blink_scan.py` on the raw frames, `tools/chunk_motion.sh` while rendering; then
   `tools/finish_short.py finish.json` and the house score and motion gates.
 
+## Storm, sea, crowds, famous monuments (Dharmapada short, 2026-11-15)
+
+- **Famous monument:** do not model it procedurally (user: "this doesn't look like Konark sun temple. generate the suntemple
+  from Meshy"). Crop a 4-view reference into square views and run Meshy multi-image-to-3D (meshy-7.1 + meshy-7, 4K, PBR,
+  Ultra geometry: 35 credits); probe ground/top heights with numpy, scale, decimate to ~40 % for render speed, split the
+  crown or any story piece off by height. `examples/dharmapada/konark_set.py` `meshy_temple()`.
+- **Sea:** Ocean modifier (JONSWAP swell, generate mode, foam) + a second Ocean in displace mode for wind chop + a GN
+  "Shore" modifier that damps waves near the shoreline and sinks the surface under the sand (keyable `Shore X` for storm surge).
+  Blender 5.x keys a GN modifier input at `modifiers["Name"].properties.inputs.Socket_N.value`.
+- **Night storm, lightning, rain, dawn, 1,200-person crowds:** `scripts/kits/` (README there).
+- **Finish:** `tools/finish_short.py` now takes `grade_ranges` (per-frame grade overrides, e.g. a gamma lift on night shots),
+  `labels` (timed on-screen tags such as "ODIA LEGEND") and `card_caption_y` (captions below the end-card headlines).
+- **Three Colab L4s in parallel** (`CB_SESSION=kevit-blender2/3`): push the packed blend to each, check `md5sum` on the VM,
+  render disjoint frame ranges; kill stray renders with `pkill -9 -f '[b]lender -b'` (a plain pattern kills the shell itself).
+
 ## Production sequence
 
 1. **Beat sheet.** One line of narration per shot, a length in seconds, converted to frames. Tutorial 2's shots run 3.3 to 6.7 s; a 60 s short is about ten to fourteen shots. Read `references/workflows/scene-creation.md`.

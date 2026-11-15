@@ -1,0 +1,25 @@
+{
+  "rea": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "rea-agents@6.5.0",
+      "mcp"
+    ]
+  },
+  "meshy": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@meshy-ai/meshy-mcp-server"
+    ],
+    "env": {
+      "MESHY_API_KEY": "<REDACTED: your own key>"
+    }
+  },
+  "elevenlabs  (project: /Volumes/Learning/KevitChannel2DAnimation/cartoon)": {
+    "type": "http",
+    "url": "https://api.elevenlabs.io/v1/mcp"
+  }
+}

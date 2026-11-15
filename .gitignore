@@ -1,5 +1,6 @@
 # Our own Claude Code skills (+ the film-studio agents in _agents/). Private repo: Hemendra1990/claude-skills.
-# Installed or managed skills stay out: synced/ (claude.ai), symlinks to ~/.agents, reverse-engineer-anything (REA plugin).
+# Every skill folder is whitelisted below. synced/ is the claude.ai account's copy (it re-syncs by itself on a signed-in machine),
+# reverse-engineer-anything comes with the REA plugin, and the two symlinks to ~/.agents/skills stay out: _agent_skills/ holds real copies.
 *
 !.gitignore
 !README.md
@@ -35,7 +36,14 @@
 !colab-blender/**
 !zackd-3d-shorts/
 !zackd-3d-shorts/**
+!synced/
+!synced/**
+!reverse-engineer-anything/
+!reverse-engineer-anything/**
+!_agent_skills/
+!_agent_skills/**
 __pycache__/
 *.pyc
 .DS_Store
 *.bak-*
+*.bak_*

@@ -1,0 +1,69 @@
+{
+  "_what": "Dharmapada short finish: python3 ~/.claude/skills/zackd-3d-shorts/scripts/tools/finish_short.py finish.json",
+  "root": ".",
+  "width": 1440,
+  "height": 2560,
+  "fps": 30,
+  "frames": [
+    "colab_s9/frames/%04d.jpg",
+    "colab_push/frames/%04d.jpg"
+  ],
+  "last_render": 1563,
+  "total": 1628,
+  "words": "voice_vs/words_cap.json",
+  "mix": "audio/mix.wav",
+  "fix": {
+    "but": "But",
+    "sun": "Sun",
+    "god": "God"
+  },
+  "grade": "lingaraj",
+  "endcard": {
+    "photo": "endcard/konark_night.jpg",
+    "credit": "Photo: Nihar Panigrahi, CC BY-SA 4.0, Wikimedia Commons",
+    "headlines": [
+      [
+        "Bansidhar Pratihari to get Dharmapada Award for 2022",
+        "OdishaTV, 5 Feb 2023"
+      ],
+      [
+        "CBSE faces flak for wrong info on Konark legend in text book",
+        "Sambad English, 27 Apr 2014"
+      ]
+    ],
+    "title": "THE REAL KONARK",
+    "dy": 260
+  },
+  "out": "Why_1200_Builders_Feared_a_12_Year_Olds_Perfect_Work_2K.mp4",
+  "share": "Why_1200_Builders_Feared_a_12_Year_Olds_Perfect_Work_share.mp4",
+  "check": "final_check.mp4",
+  "card_caption_y": 0.9,
+  "labels": [
+    {
+      "text": "ODIA LEGEND",
+      "from": 432,
+      "to": 522,
+      "y": 0.07
+    }
+  ],
+  "grade_ranges": [
+    {
+      "gamma": 1.45,
+      "gain": 1.35,
+      "contrast": 0.3,
+      "sat": 1.32,
+      "split": 0.06,
+      "from": 1,
+      "to": 266
+    },
+    {
+      "gamma": 1.45,
+      "gain": 1.35,
+      "contrast": 0.3,
+      "sat": 1.32,
+      "split": 0.06,
+      "from": 728,
+      "to": 1317
+    }
+  ]
+}
