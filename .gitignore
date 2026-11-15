@@ -49,3 +49,10 @@ __pycache__/
 .DS_Store
 *.bak-*
 *.bak_*
+
+# Rendered videos are not kept in git (user, 2026-11-15). Videos already tracked stay tracked.
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
