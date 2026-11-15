@@ -1,0 +1,23 @@
+{
+  "_what": "The Lingaraj short's finish (2026-11-15). Copy beside the project, edit, run: python3 finish_short.py finish.json",
+  "root": "/Users/hemendra/lingaraj-short",
+  "width": 1440, "height": 2560, "fps": 30,
+  "frames": ["render/frames/%04d.png", "colab_push/frames/%04d.jpg"],
+  "last_render": 1252,
+  "total": 1311,
+  "words": "voice_vs/words.json",
+  "mix": "audio/mix.wav",
+  "fix": {"Mundup.": "Mandap.", "Mundup": "Mandap", "viceroy": "Viceroy", "empire": "Empire"},
+  "grade": "lingaraj",
+  "endcard": {
+    "photo": "endcard/curzon_mandap.jpg",
+    "credit": "Photo: Krushna C Mahapatra, CC BY-SA 4.0, Wikimedia Commons",
+    "headlines": [["Lord Curzon Platform outside Lingaraj Temple in Bhubaneswar to get makeover", "OdishaTV, 17 Dec 2022"],
+                  ["Devotion, Antiquity, and Colonial Custody of the Hindu Temple in British India", "Modern Asian Studies, 2013"]],
+    "title": "TRUE STORY",
+    "dy": 260
+  },
+  "out": "lingaraj_2k.mp4",
+  "share": "lingaraj_720p_share.mp4",
+  "check": "final_check.mp4"
+}

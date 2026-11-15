@@ -110,6 +110,12 @@ Notes that matter for these scripts:
   pull (2K PNG frames were 5.1 MB each, JPEG q95 0.9 MB, and the pull runs at about 2 MB/s); pull in batches by file prefix with retries, since single calls
   fail with 503s. Split the range into several jobs with `use_overwrite = False` and placeholders: duplicate jobs from a retried `cb.py bg`
   are then harmless. Never put `&` inside `cb.py sh`: it hung the kernel (`colab restart-kernel -s kevit-blender` fixes it).
+- Kit for this route (2026-11-15): `world_kit.pack_for_colab(dst)`; `scripts/tools/colab_render.py` (JPEG q95,
+  resumable; tested on the Mac, the same settings rendered the Lingaraj frames on the L4):
+  `cb.py bg NAME "cd DIR && blender -b short_packed.blend --python colab_render.py -s 1 -e 420 -a -- DIR/frames"`,
+  one job per ~400 frames; then `scripts/tools/colab_pull_frames.sh DIR frames LAST` (the batched pull loop that
+  ran inline on Lingaraj; the wrapper itself not yet run) and `cb.py down`. The finish reads Mac PNGs first and
+  Colab JPEGs second (`finish_short.py` "frames" list), so a few frames re-rendered on the Mac slot straight in.
 - The library scripts themselves (`selftest.py`, `render_setup.py`) have still **not been run on Colab**.
 
 ## Caches

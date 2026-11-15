@@ -16,8 +16,9 @@ Built 2026-11-14 from two tutorials, studied frame by frame (20 segment breakdow
 | Structure | one file, one camera, frames 1 to 289 | one .blend per shot, 100 to 200 frames each as built on screen |
 | Post | Glare + Lens Distortion in the compositor | none in Blender |
 
-First real short made with it: `~/lingaraj-short` (2026-11-14), a 44 s Lingaraj temple story; its `blender/short.py` is a
-complete one-file, one-camera shot with MPFB characters, and the lessons are in `references/troubleshooting/common-problems.md`.
+First real short made with it: the Lingaraj temple short (2026-11-14/15, 43.7 s, 22/24, motion PASS after three versions).
+Its build is kept in `examples/lingaraj/`, its reusable parts are `scripts/world_kit.py` and `scripts/tools/`, and the
+order that avoids its three rebuilds is `references/workflows/full-short-playbook.md`.
 
 Both teach **assemble and hand-key**: buy-in assets, a stock rigged human, poses keyed every 6 to 12 frames, timing fixed by sliding keys in the Timeline. Neither opens the Graph Editor, builds a rig, or models a character.
 
@@ -29,12 +30,26 @@ Both teach **assemble and hand-key**: buy-in assets, a stock rigged human, poses
 2. The channel's own rules still apply and outrank the tutorials: script and hook from `retention-story-short`, cast shown for approval before building, the house narrator and sound library. The tutorials' text-to-speech and CapCut steps are recorded for completeness in `references/workflows/editing.md`; do not adopt them over the house pipeline.
 3. Pick one pipeline and one frame rate for the whole short. Tutorial 1 renders at 24 and edits at 30, which repeats frames.
 
+## Fast path: a full narrated short (start here)
+
+Read `references/workflows/full-short-playbook.md` first. In short, from day one:
+- **Look:** `world_kit.ground` (4 km box + far rectangles, never one giant plane), `photo` materials projected in world
+  space, `hdri_world` with a dense-cloud sky, `haze` coloured like the sky's horizon, `render_2k` (32 samples, motion
+  blur off, resumable), `tools/grade.py` LINGARAJ in the finish. Version 1 without these scored 13/24.
+- **Camera:** one continuous `camera_path`; run `camera_report`, `clear_camera_path` and `aerial_clip` before any
+  render; arcs round speakers, extras walking behind them.
+- **Life:** `wave_flag` and `bunting` for wind, `recolour` for extra sets of people (at least six extras per wide shot).
+- **Speed:** `hide_offscreen` last; a Colab L4 renders 2.3-3.9x faster per frame than the Mac (`pack_for_colab`,
+  `tools/colab_render.py`, `tools/colab_pull_frames.sh`).
+- **Before finish:** `tools/blink_scan.py` on the raw frames, `tools/chunk_motion.sh` while rendering; then
+  `tools/finish_short.py finish.json` and the house score and motion gates.
+
 ## Production sequence
 
 1. **Beat sheet.** One line of narration per shot, a length in seconds, converted to frames. Tutorial 2's shots run 3.3 to 6.7 s; a 60 s short is about ten to fourteen shots. Read `references/workflows/scene-creation.md`.
 2. **Shot file.** New file per shot, or Save As of an earlier one when the set repeats. 1080 x 1920, frame rate, frame range, engine: `scene_setup.setup_shot()`.
 3. **Set.** Planes with extruded walls, or a cyclorama, plus library assets. Dress only what the camera sees. `references/workflows/modeling.md`.
-4. **Cast.** A rigged human and props. The tutorials use Human Generator and Mixamo characters; neither is on this Mac. MPFB is installed and another project here already builds realistic humans with it (`~/piplantri-short/blender/vkit.py`); this skill has not tested that route itself. Delete imported keys on any bone you will pose. `references/workflows/animation.md`.
+4. **Cast.** A rigged human and props. The tutorials use Human Generator and Mixamo characters; neither is on this Mac. MPFB is installed; the Lingaraj cast (9 realistic MPFB people in fitted period costume, `examples/lingaraj/blender/vkit.py` + `chars.py`, sheets from `sheet1-3.py`) is the proven route here: the user's verdict was "cast look fantastic" after five named fixes. Delete imported keys on any bone you will pose. `references/workflows/animation.md`.
 5. **Block the action.** Key the start pose, then poses every 6 to 12 frames; copy keys to make holds; move whole characters with a parent empty; attach props with Child Of.
 6. **Effects.** Travelling surface effect, cut, cloth, smoke, water, fog. `references/workflows/materials-and-shaders.md`, `references/workflows/simulation.md`.
 7. **Graphics.** Arrows and X marks as extruded meshes on location and visibility keys: `graphics.py`.
@@ -69,6 +84,9 @@ import compositing as comp, render_setup as rs
 | `render_setup.py` | `preflight`, `render_still`, `render_animation`, `sequence_to_mp4` (also a command line) |
 | `demo_scene.py` | a complete worked shot; read it as the template |
 | `selftest.py` | 54 checks of the library, about 8 s; run it first on any new Blender version |
+| `world_kit.py` | the Lingaraj world kit: `photo`, `hdri_world`, `ground`, `haze`, `render_2k`, `stripe_material`, `bunting`, `wave_flag`, `recolour`, `camera_path`, `camera_report`, `clear_camera_path`, `aerial_clip`, `hide_offscreen`, `pack_for_colab` |
+| `kit_selftest.py` | 12 checks of `world_kit` with its own tiny texture and sky, about 3 s |
+| `tools/` (system Python) | `ph_fetch.py` (CC0 textures + sky), `grade.py`, `blink_scan.py`, `chunk_motion.sh`, `finish_short.py` + `finish.example.json`, `colab_render.py` (in Blender), `colab_pull_frames.sh` |
 
 ```bash
 BL=/Applications/Blender.app/Contents/MacOS/Blender
@@ -99,6 +117,8 @@ Each is my own stand-in, labelled as such in the scripts. Do not describe them a
 - Stills at story frames have been looked at, not only rendered. A wipe that does not show, an X standing edge-on, an arrow parked inside the frame: each of these passed every numeric check in testing and was only caught by looking.
 - Anything that spreads, drops or switches does so on the frame the beat sheet says.
 - The mp4 has the planned frame count and frame rate (`ffprobe`).
+- `world_kit.camera_report` shows no sky runs or whips you did not intend (it reads the camera curves in about a second).
+- `tools/blink_scan.py FRAMES` finds no alternating brightness runs (the user saw a ground flicker the gates missed).
 - House gates: the motion and score checks in the channel's short skills still apply to the finished video.
 
 ## Most likely problems
@@ -111,6 +131,9 @@ Each is my own stand-in, labelled as such in the scripts. Do not describe them a
 | An object pops on for one faint frame after it is hidden | motion blur samples straddle the hide frame | hide one frame later, or accept the one-frame fade |
 | Script fails with `'Action' object has no attribute 'fcurves'` | Blender 5 layered actions | use `zc.fcurves(obj)` |
 | Hand poses snap back | imported clip still has keys on those bones | `ah.delete_keys(armature, "bone name")` |
+| The picture blinks on a phone (ground light and dark on alternate frames) | one huge ground plane or n-gon | `world_kit.ground`; check with `tools/blink_scan.py` |
+| Thin ground layers pop in during a high aerial | near clip 0.05 m from 150 m up | `world_kit.aerial_clip(scene, last_high_frame)` |
+| Half a second of empty sky in a camera swing | look-at curve passes the zenith | `world_kit.camera_report`; turn along the horizon, at most about 90 degrees between keys |
 
 More, with the tutorials' own mistakes and timestamps: `references/troubleshooting/common-problems.md`.
 
@@ -121,4 +144,6 @@ More, with the tutorials' own mistakes and timestamps: `references/troubleshooti
 - `references/workflows/`: scene-creation, modeling, materials-and-shaders, lighting, camera-setup, animation, simulation, rendering, compositing, editing.
 - `references/python-automation/`: blender-python-api (4.3 to 5.2 differences, all run), scene-automation, rendering-automation.
 - `references/troubleshooting/common-problems.md`.
+- `references/workflows/full-short-playbook.md`: the order for a full short and where the Lingaraj time went.
+- `examples/lingaraj/`: the delivered build (set, cast, camera, audio, finish), with the commands in order.
 - `demo/`: the worked shot (`zd_demo.blend`, stills, contact sheet, preview mp4).

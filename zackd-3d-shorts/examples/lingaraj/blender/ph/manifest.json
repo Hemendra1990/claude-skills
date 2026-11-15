@@ -1,0 +1,57 @@
+{
+ "textures": {
+  "red_laterite_soil_stones": {
+   "diff": "tex/red_laterite_soil_stones_diff.jpg",
+   "nor": "tex/red_laterite_soil_stones_nor.jpg",
+   "rough": "tex/red_laterite_soil_stones_rough.jpg"
+  },
+  "large_sandstone_blocks_01": {
+   "diff": "tex/large_sandstone_blocks_01_diff.jpg",
+   "nor": "tex/large_sandstone_blocks_01_nor.jpg",
+   "rough": "tex/large_sandstone_blocks_01_rough.jpg"
+  },
+  "red_sandstone_wall": {
+   "diff": "tex/red_sandstone_wall_diff.jpg",
+   "nor": "tex/red_sandstone_wall_nor.jpg",
+   "rough": "tex/red_sandstone_wall_rough.jpg"
+  },
+  "large_sandstone_blocks": {
+   "diff": "tex/large_sandstone_blocks_diff.jpg",
+   "nor": "tex/large_sandstone_blocks_nor.jpg",
+   "rough": "tex/large_sandstone_blocks_rough.jpg"
+  },
+  "sandstone_blocks_08": {
+   "diff": "tex/sandstone_blocks_08_diff.jpg",
+   "nor": "tex/sandstone_blocks_08_nor.jpg",
+   "rough": "tex/sandstone_blocks_08_rough.jpg"
+  },
+  "white_plaster_rough_02": {
+   "diff": "tex/white_plaster_rough_02_diff.jpg",
+   "nor": "tex/white_plaster_rough_02_nor.jpg",
+   "rough": "tex/white_plaster_rough_02_rough.jpg"
+  },
+  "yellow_plaster": {
+   "diff": "tex/yellow_plaster_diff.jpg",
+   "nor": "tex/yellow_plaster_nor.jpg",
+   "rough": "tex/yellow_plaster_rough.jpg"
+  },
+  "blue_plaster_weathered": {
+   "diff": "tex/blue_plaster_weathered_diff.jpg",
+   "nor": "tex/blue_plaster_weathered_nor.jpg",
+   "rough": "tex/blue_plaster_weathered_rough.jpg"
+  },
+  "red_plaster_weathered": {
+   "diff": "tex/red_plaster_weathered_diff.jpg",
+   "nor": "tex/red_plaster_weathered_nor.jpg",
+   "rough": "tex/red_plaster_weathered_rough.jpg"
+  },
+  "dry_ground_01": {
+   "diff": "tex/dry_ground_01_diff.jpg",
+   "nor": "tex/dry_ground_01_nor.jpg",
+   "rough": "tex/dry_ground_01_rough.jpg"
+  }
+ },
+ "license": "CC0 (Poly Haven)",
+ "hdri": "hdri/kloofendal_48d_partly_cloudy_puresky_8k.hdr",
+ "hdri_v2b": "hdri/sunflowers_puresky_8k.hdr"
+}
