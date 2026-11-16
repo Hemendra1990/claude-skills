@@ -16,6 +16,7 @@ The style reference is a channel studied privately (`references/`: STYLE_BIBLE.m
 - Never say the channel's name in a voice-over or description.
 
 User rules that apply:
+- **Visual gate before delivery (user rule 2026-11-16):** run retention-story-short `references/visual_gate.md` on every 2K: floor check on drawn pixels, intersection and card-plane checks, the `beat_frames.py` frame pack and an independent reviewer answering checklist A-M. Vehicles, trees and buildings must be modelled assets, never stand-ins. Metrics do not catch these faults.
 - **Version 2 (2026-11-11):** total length 51-58 s; the last 2.6 s are a real-reference end card (real photo with credit + real headlines as text);
   the look is the crisp look in retention-story-short `references/crisp_look.md` (detailed textures, standing grass, sharpened neutral grade,
   ornamented costumes in different colours, objects at least a quarter of the frame when named); start from retention-story-short
