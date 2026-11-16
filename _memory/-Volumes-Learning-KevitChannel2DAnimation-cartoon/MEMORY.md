@@ -88,3 +88,4 @@
 - [Reuse 3D animals](shorts-reuse-3d-animals.md) — 2026-11-15 cobra rejected: use existing rigged Meshy animals (public/sanchi/cobra.glb etc.) as hero animals, not 2D puppets
 - [Real SFX under vehicles](shorts-real-sfx.md) — 2026-11-15 user supplied Pixabay train horn + running SFX: real recorded bed under every moving vehicle, credit Pixabay authors in YOUTUBE.md
 - [Irula python short](irula-short.md) — "Why Florida Flew In Two Snake Catchers From India" (replaced the rejected cobra; not a bank question); Meshy python + 3D Labradors; DONE 2K 22/24 + motion PASS 56.9 s 2026-11-16
+- [U-2 UFO short](u2-ufo-short.md) — overnight 2026-11-16 USA "Why 1950s Pilots Kept Seeing Fire in the Sky"; no cast, 4 sets by parallel agents; delivered 16/24 + motion FAIL (below floor); Colab VM loss lessons

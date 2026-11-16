@@ -26,6 +26,20 @@ On 2026-11-15 the user reviewed the yawn short ([[yawn-short]]), which had score
 - A man standing in a coach doorway in mid-air "is hanging, clearly specifies AI slop".
 Check every frame for clipping, cut-off geometry and floating feet before delivery.
 
+**Irula review (2026-11-16):**
+- "the aeroplane seems to be broken": a procedural plane with detached engines and grey box "birds" reading as debris.
+- "Landed from TamilNadu, show the TamilNadu state in India and use aeroplane to take them there": a travel line needs a map of the region and the journey, not a blurred sky.
+- A flat top-down missile base: the launcher read as a stick and the python as a rope line.
+- "snake inside table": a 3D animal intersecting a prop.
+Use modelled vehicles (BlenderKit, Blender or Meshy). Run an intersection check for every 3D actor against props. Show the place named in each line.
+
+**Irula review round 2 (2026-11-16):**
+- "the trees and buildings doesn't look good": floating moss cards and blob trees. Use BlenderKit, Poly Haven or Quaternius trees.
+- "motorboat in the water doesn't look like one": the user supplied a Meshy boat GLB.
+- "for showing 16feet, please use camera above head": show a length with an overhead framing.
+- "legs are inside the ground": crouch poses sank because the floor check tested a foot point, not the drawn pixels.
+- The user then asked to "update the skill to check gate these visuals". That became retention-story-short `references/visual_gate.md` plus `scripts/beat_frames.py`: a mandatory gate (checklist A-L and an independent reviewer) before delivery.
+
 **Why:** a short can pass every number and still read as flat. The user judges by eye, frame by frame.
 
 **How to apply:** before the 2K of any short, review the frames for these points: no sticker explainers, no face longer than about 1.5 s on one line, the light matches the words, and the venue is shown in depth. Related: [[shorts-show-every-line]], [[shorts-no-static-feel]], [[shorts-crowded-background]].

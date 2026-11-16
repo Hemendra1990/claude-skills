@@ -264,9 +264,12 @@ def frames(upto=None):
         if sf_ is not None:
             return sf_
         for c in DISSOLVES:
-            h = DLEN // 2
+            dl = DLEN
+            if isinstance(c, (list, tuple)):            # [cut frame, own length]
+                c, dl = c
+            h = dl // 2
             if c - h <= f < c + h:
-                wgt = (f - (c - h) + 0.5) / DLEN
+                wgt = (f - (c - h) + 0.5) / dl
                 A = raw(min(f, c - 1)); B = raw(max(f, c))
                 return Image.blend(A, B, wgt)
         return raw(f)

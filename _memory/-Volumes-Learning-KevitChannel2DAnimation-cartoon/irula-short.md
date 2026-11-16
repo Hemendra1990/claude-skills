@@ -1,11 +1,11 @@
 ---
 name: irula-short
-description: "\"Why Florida Flew In Two Snake Catchers From India\" (2017 Irula trackers Masi Sadaiyan + Vadivel Gopal, Everglades pythons, Key Largo missile base): Meshy 3D python + 3D Labradors rigged in Blender, three.js Everglades; DONE 2K 22/24 + motion PASS 2026-11-16"
+description: "\"Why Florida Flew In Two Snake Catchers From India\" (2017 Irula trackers Masi Sadaiyan + Vadivel Gopal, Everglades pythons, Key Largo missile base): Meshy 3D python + 3D Labradors rigged in Blender, three.js Everglades; DONE 2K 22/24 + motion PASS 2026-11-16; rework same day: Blender airliner, globe + India map, Chennai airport, real Nike site; round 2: modelled free trees, real houses, user boat, overhead 16-ft shot, card-pixel floor check"
 metadata:
   node_type: memory
   type: project
   originSessionId: be36eede-2e0c-401a-8709-73a5d8d88a87
-  modified: 2026-11-16T01:00:00.000Z
+  modified: 2026-11-16T09:00:00.000Z
 ---
 
 Replacement for the rejected snake-charmer short, chosen by the user 2026-11-15; cast gate passed ("yes, casts look good proceed"); the user then
@@ -35,6 +35,26 @@ subtitles_en.srt; YOUTUBE.md. Gates: score 22/24 (misses only voice over bed 9.5
 blink 0/0 whole + lower half, floor check 0 events, every beat frame checked at full size (no face cut at an edge). Whole 2K render
 ~5 min on this Mac (6 chunks of 300 frames, concurrency 1); Colab never needed (Blender rig jobs took seconds locally).
 
+Rework 2026-11-16 (user: "fix these please"): broken procedural jet + grey "debris" (the egret flock) replaced by a Blender airliner
+(~/irula-short/blender/plane/airliner.py, generic teal livery painted in three.js travel.ts); line 1 "it flew in" = airliner flying the
+great-circle arc Chennai -> Florida over a Natural Earth globe; line 4 = Chennai apron boarding ("Then two men"), Florida touchdown
+("landed"), 3D map of India with Tamil Nadu rising ("from Tamil Nadu"); missile base rebuilt as an abandoned Nike site (white Nike
+Hercules on a tipped rail, rusted fence, pits with door leaves, weeds), low/3-4 shots, live 3D python instead of the trail decal; co-op
+cobra on the ground in front of the table. scripts/irula-hits.mts = per-frame animal-vs-prop check (0). Final gates: 22/24 (bed, pitch),
+motion 21 % low / mean 5.27, blink 0/0, floor 0. BlenderKit airliners tried first: both glTF bakes broken, one with the Blender logo.
+
+Round 2 (same day): trees replaced by free modelled ones (BlenderKit mangrove set, Poly Haven island trees as live oaks, coconut/sabal/
+cabbage palms, broadleaf as neem; ~/irula-short/blender/trees/prep_trees.py, src trees.ts), moss cards dropped; Tamil houses with
+tile/thatch roofs, check-in station, terminal detail; the user's Meshy motorboat (boat.ts, painted by height/normal, wake); top-down
+"sixteen-foot" shot with flat cards; "legs in the ground" = squat legs clipped by the card canvas -> PBOX extended + lift by the lowest
+drawn pixel; scripts/irula-floorcard.mjs checks drawn pixels in the browser (proves itself with --nolift). ~/irula-short/VISUAL_CHECKS.md.
+
+Round 3 (visual gate, same day): no airliner over the missile; hitched plank trailer with 14 burlap sacks (trailer.ts); held pythons follow
+the cards' DRAWN hands (IrulaShort holdPythons, also run after assets load); village "catching snakes" with the 3D cobra; viper (tinted
+small python) at the co-op; per-shot exposure (story.ts exposureAt) so every frame-pack frame has HSV V >= 0.58; porch = textured bungalow,
+python slips out of a pet crate; tree floor check (scripts/irula-treecheck.mjs) fixed a palm floating where its pot was removed.
+Final: 22/24 (bed, pitch), motion 21 % / 5.14, blink 0/0, card/anchor/tree/intersection checks 0.
+
 Lessons:
 - Long snake from Meshy: ask for it lying straight (side view, 16:9); rig one spine chain from the snout; in three.js aim each bone at the next
   joint on any track with parallel-transported twist: slither on a fixed wavy trail (no sliding), coils, hauled along hands, over a tank rim.
@@ -50,3 +70,8 @@ Lessons:
   (fast in the time-lapse), bigger cobra sway, and drifting leaves over the end card.
 - Squatting rig cards (SQ_R) draw their body and pointing arm to the right of the anchor: a row of three squatters needs ~0.9 m spacing,
   fov 48 and a camera ~7 m away, or the end ones get cut at the frame edges in portrait.
+- India maps: Natural Earth ne_10m_admin_0_countries_ind (India's official borders) for the country and neighbours; never the default view.
+- Keep an airliner off the missile's line in one frame (reads as an attack); fast globe flights flicker over white land: camera far out
+  over the middle of the route, the globe turning slowly, the plane crossing it (make only Greenland/Antarctica white).
+- A sunk-looking 2D card can be a CLIPPED card: check the drawn pixels against the canvas edge, never just the anchor.
+- three.js: group.add(mesh).position.set(...) moves the GROUP (add returns the parent): it threw a whole porch and a terminal away.

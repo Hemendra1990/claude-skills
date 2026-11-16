@@ -59,6 +59,29 @@ Read `references/workflows/full-short-playbook.md` first. In short, from day one
 - **Three Colab L4s in parallel** (`CB_SESSION=kevit-blender2/3`): push the packed blend to each, check `md5sum` on the VM,
   render disjoint frame ranges; kill stray renders with `pkill -9 -f '[b]lender -b'` (a plain pattern kills the shell itself).
 
+## No-cast, multi-set short (U-2 / UFO short, 2026-11-16) - `examples/u2_ufo/`
+
+- **Shared timeline, one file per set:** `timing.py` derives every shot's frame range from the narration (`lines.json` +
+  `words.json`, cuts 2 frames before the cue word, exact word match). Each set file (`sky`, `desert`, `office`, `drivein`)
+  keys only its own shots and stores `scene["render_ranges"]`; all render into ONE `frames/####.jpg` folder, which
+  `finish_short.py` reads as one film. Sets can then be built in parallel by agents (planes, office, drive-in took
+  60-80 min each and were good on first delivery) while you build the rest.
+- **No characters:** the user asked that no character stay on screen over 1 s. Tell it with environments, vehicles and
+  in-world props (a drawer, letters dropping, a stamp slamming in from out of frame, a radio dial), never a floating prop.
+- **Physical sunset sky:** `ShaderNodeTexSky` `MULTIPLE_SCATTERING` with `altitude` keyed per shot (6 km vs 18 km reads
+  as two altitudes) and `sun_elevation` keyed for a sun setting on one plane. `sun_rotation` 270 deg = sun toward -X.
+  Add an emissive cirrus sheet (gold toward the sun, pink overhead) for a rich sky; grey "sunset" HDRIs read overcast.
+- **Low sun + mountains:** a 5-7 deg sun behind a 1 km range 8 km away puts the whole set in shadow (flat, dull look).
+  Lower the range toward the sun or raise the sun.
+- **Render-cost audit before packing:** count shadow-casting lamps (BlenderKit buildings brought 208) and object copies.
+  `desert_fast.py` turns thousands of scattered copies into one GN instancer per prototype and turns off small-lamp
+  shadows: desert frame 30 s -> 2.5 s on an L4.
+- **Colab:** launch jobs with one `cb.py sh "(setsid nohup blender ... -s A -e B -a ... &)"` (cb.py bg's retries restarted
+  the kernel and a VM vanished with ~870 unpulled frames); pull continuously (`pull_loop.py`, 100-frame groups); keep the
+  Mac awake with `caffeinate` (it slept for hours overnight); if a push's unpack hangs, the parts are already in
+  /content/_xfer: `cat push_N.* | tar -xzf - -C DIR` and check md5. Never `pkill -f` a plain pattern that appears in the
+  launching command (use `'[d]esert_packed'`).
+
 ## Production sequence
 
 1. **Beat sheet.** One line of narration per shot, a length in seconds, converted to frames. Tutorial 2's shots run 3.3 to 6.7 s; a 60 s short is about ten to fourteen shots. Read `references/workflows/scene-creation.md`.
