@@ -49,3 +49,6 @@ The one 78 s video was the lowest-viewed story of all (0.5M), though it was also
 ## Titles
 Curiosity without the answer. "Why ..." and "The X That Y" formats dominate. "How X Actually Works" and "The Science Behind X" were the two
 lowest results. The title may ask why; the hook may not.
+
+Search check for YOUTUBE.md (from yt-seo, MIT): write the three search queries this short should win, and make sure the title and the
+first two lines of the description contain their words. If they do not, fix the title, not the description.

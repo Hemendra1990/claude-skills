@@ -48,7 +48,7 @@ Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
 
 **Blender host: ask first (user rule 2026-11-13).** In the first reply to a new short request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
 
-1. **Topic** (`cartoon-3d-short` step 0 trend research, then step 1 facts). Format (user rule 2026-11-13): "Why [surprising true story]", an India topic whenever one fits. Search YouTube for the candidate itself before choosing: famous twists are heavily cloned and some are legends (the Everest "added two feet" story: the published 29,002 ft was a mean of values spread over 36 ft, so "exactly 29,000" is folklore). Choose a story with a person doing something for a hidden reason. If the topic only offers an explanation, invent an everyman who gets hurt or wins because of it, and keep the mechanism true. See `references/script_craft.md`.
+1. **Topic** (`cartoon-3d-short` step 0 trend research, then step 1 facts). Format (user rule 2026-11-13): "Why [surprising true story]", an India topic whenever one fits. Search YouTube for the candidate itself before choosing: famous twists are heavily cloned and some are legends (the Everest "added two feet" story: the published 29,002 ft was a mean of values spread over 36 ft, so "exactly 29,000" is folklore). Choose a story with a person doing something for a hidden reason. If the topic only offers an explanation, invent an everyman who gets hurt or wins because of it, and keep the mechanism true. See `references/script_craft.md`. To see which stories over-performed in the niche, rank channels' Shorts tabs by multiple of each channel's own median, not raw views: `uvx yt-dlp --js-runtimes node --flat-playlist -J --playlist-end 60 URL/shorts > ch.json`, then `python3 scripts/outlier_swipe.py ch1.json ch2.json --min 2`.
 2. **Write the hook first.** Draft five. Pick the one that makes a stranger ask "wait, why?" and that fills the first frame with one literal image. If none does, change the topic; a weak hook cannot be fixed downstream.
 3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
 4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
@@ -81,6 +81,15 @@ Check: look at frames 0, 0.5, 1.0, 1.5 and 2.0 s at full size next to `~/shorts-
 It catches a frantic tour, but not a missing face: the cooker draft measured 27.5 while opening on a pot with no face.
 Limit: Sydney was also an Australian topic for a channel whose hit was Indian, and two shorts cannot separate topic from opening.
 That is one reason for the format rule in Workflow step 1.
+
+## After publishing: read the retention curve
+When the user exports a short's audience-retention CSV from YouTube Studio, run
+`python3 scripts/retention_curve.py retention.csv --video final_2K.mp4 --words stories/<slug>/voice_vs/words.json`
+(several CSVs in one run print a comparison table). It reports points lost in the first 3 s, the steepest drops with the narrator's
+words at each one, and the bleed per second after the opening. Check the "position axis" line it prints: a short's seconds axis also
+ends under 100. It does not see "viewed vs swiped away"; ask for that number from Studio too. Turn a repeated drop into a rule here.
+Third-party scoring not to use for our shorts (measured 2026-11-17): `yt-script`'s hookscore ranked our 29 published spoken hooks
+at Spearman -0.21 against views and can never rate a third-person hook strong; `yt-package`'s title linter scored about 0.
 
 ## Crowded backgrounds (user rule 2026-11-08)
 The background of every shot is crowded: people going about their business, plus dense set dressing, the way the reference fills its frames. The foreground action stays readable because the crowd sits in depth, smaller and partly soft. The checkable bar:
