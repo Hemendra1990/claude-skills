@@ -14,13 +14,18 @@ Last full backup: 2026-11-15 (before the laptop was replaced). Earlier one: 2026
 | Folder | What it is | Where it goes on a machine |
 |---|---|---|
 | `cartoon-3d-short/` | Render pipeline for vertical shorts (three.js + Remotion, VoiceStudio narration, synth audio) | `~/.claude/skills/` |
+| `cartoon-3d-short-v2/` | Vertical cartoon short with a 5-style character picker and a hard 540p motion gate; Style 1 = Pixar / vinyl-chibi 3D stickman in three.js. `references/proven-recipe-moscow.md` = copy-paste prompt + lessons from the Moscow church-pool short (2026-12-01, katoon 24/24, motion PASS) | `~/.claude/skills/` |
 | `retention-story-short/` | High-retention shorts: script linter, voice check, scorer, cast gate, lit world kit, crisp look, blind panel, Blender kit | `~/.claude/skills/` |
+| `ceaser-shorts-video/` | Caesar's 2.5D stickman article (2026-11-27): 11-step pipeline, 8-rule pre-render gate, measured targets, conflict table vs our user rules; layered on `retention-story-short`; the article's free kit was not downloaded | `~/.claude/skills/` |
+| `zelva-shorts-3d/` | True-hero-story shorts in the inked flat-colour format (2026-11-27): frame-by-frame study of five reference shorts (which are AI-generated film), script formula, camera grammar, look bible, Blender toon + ink look kit, three checkers (script, beat plan, finished video); built on `zackd-3d-shorts`; cast style unsolved, no full short made yet | `~/.claude/skills/` |
+| `stylised-3d-film/` | Stylised (Pixar-like) 3D animated short entirely in Blender (2026-12-01, Gangasagar): storyboard + grey-box animatic gates, stylised MPFB cast (big heads/eyes, soft skin, shell hair, Indian costume kit), world kit (water, mud, sand, painted sky, metaball clouds), parallel prop + shot builders on a shared shot library with CMU mocap, 540p draft, Colab G4 final (~0.6 s/frame); `scripts/new_film.sh SLUG` bootstraps a project | `~/.claude/skills/` |
 | `cartoon-3d-long/` | 5-10 minute narrator-led 16:9 videos in the shorts' look | `~/.claude/skills/` |
 | `cartoon-3d-film/` | Supplied screenplay to a long dialogue film (character voices, lip-sync, chunked render) | `~/.claude/skills/` |
 | `film-studio/` | Long films through 11 stages with maker and reviewer agents; `scripts/audio_library.py` indexes our own sounds | `~/.claude/skills/` |
 | `retention-long-video/` | Retention study, plan checker and scorer for 5-15 minute videos | `~/.claude/skills/` |
 | `village-world-3d/` | Blender Python village: trees, vehicles, the cast as jointed 3D figures | `~/.claude/skills/` |
 | `zackd-3d-shorts/` | Blender workflow for Zack D style realistic 3D shorts: script library, world kit, crowd and storm kits, finish tools, Lingaraj and Dharmapada worked examples | `~/.claude/skills/` |
+| `_katoon_original/` | Katoon Original layer (2026-11-24): identity values, Mor peacock mascot brief, Baloo 2 font (OFL), rangoli wipe, mute test, our own scorer bands; `cartoon-3d-short` and `zackd-3d-shorts` ask Original vs Old at step 0 | `~/.claude/skills/` |
 | `colab-blender/` | Runs our Blender work on a Google Colab GPU VM through the `colab` CLI (`scripts/cb.py`) | `~/.claude/skills/` |
 | `mem-audit/`, `graphify/` | RAM audit; knowledge-graph skill used by the global rules | `~/.claude/skills/` |
 | `reverse-engineer-anything/` | Comes with the REA plugin; kept here as a copy | `~/.claude/skills/` (or reinstall the plugin) |

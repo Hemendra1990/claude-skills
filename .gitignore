@@ -56,3 +56,13 @@ __pycache__/
 *.webm
 *.mkv
 *.avi
+!stickman-long/
+!stickman-long/**
+!zelva-shorts-3d/
+!zelva-shorts-3d/**
+!_katoon_original/
+!_katoon_original/**
+!stylised-3d-film/
+!stylised-3d-film/**
+!cartoon-3d-short-v2/
+!cartoon-3d-short-v2/**
