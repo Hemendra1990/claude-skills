@@ -1,7 +1,7 @@
 # Proven recipe: "Why Moscow Went Swimming Inside a Church" (2026-12-01)
 
 Result: 64.5 s 2K, `score_short.py --bands katoon` 24/24 on the share copy (23/24 on the final), motion PASS (12 % low, mean 6.2), independent visual gate met all 7 owner beats.
-Project: `~/rus-church-short/` (SCRIPT.md, graph/scene_graph_poster.png, REPORT.md, YOUTUBE.md, thumb/). Code: `elephants-bees/src/videos/russchurch/` (template for the next Style-1 three.js short).
+Sources: `~/rus-church-short/` (SCRIPT.md, voice, audio, scripts, graph). Renders + deliverables: `/Volumes/Learning/KevitChannel2DAnimation/Videos/Shorts/2026-12-01/moscow-church-pool/` (final/, thumb/, docs/). Code: `elephants-bees/src/videos/russchurch/` (template for the next Style-1 three.js short).
 
 ## Reusable prompt (copy, fill the two placeholders, paste as the first message)
 
@@ -48,7 +48,7 @@ QUALITY GATES (run in this order and loop until passed):
 12. Independent visual reviewer (fresh agent, no build context) on the beat-frame pack against visual_gate.md, checking my requested beats one by one. Fix the blockers, re-check those frames, maximum 3 rounds.
 
 DELIVER:
-13. 2K master (crf 20) plus a phone copy under 30 MB. Send me both.
+13. Renders ONLY under /Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/ with final/ (2K crf 20 + phone copy < 30 MB), thumb/, docs/, drafts/, frames/. Send me both videos. After delivery copy SCRIPT/REPORT/YOUTUBE/CREDITS/cues/graph into docs/ and ask before deleting drafts/, frames/ and any render in the project folder.
 14. Thumbnails rendered from the 3D world, not a video frame: vertical 1080x1920 plus wide 1280x720, a curiosity-question headline in Baloo 2 ExtraBold with a thick outline, and a small place/fact badge.
 15. YouTube tags, REPORT.md with the real scores, and memory notes.
 ```
