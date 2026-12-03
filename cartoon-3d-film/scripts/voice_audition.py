@@ -35,7 +35,7 @@ def curl(*args):
     return subprocess.run(["curl", "-s", "-m", "900", *args], capture_output=True, text=True).stdout
 
 def gen(text, out, lang, seed=512, speed=1.0, profile=None, instruct=None):
-    a = ["-X", "POST", f"{API}/generate", "-F", f"text={text}", "-F", f"language={lang}", "-F", f"seed={seed}", "-F", "num_step=32", "-F", f"speed={speed}", "-o", out, "-w", "%{http_code}"]
+    a = ["-X", "POST", f"{API}/generate", "-F", "engine=omnivoice", "-F", f"text={text}", "-F", f"language={lang}", "-F", f"seed={seed}", "-F", "num_step=32", "-F", f"speed={speed}", "-o", out, "-w", "%{http_code}"]
     a += ["-F", f"profile_id={profile}"] if profile else ["-F", f"instruct={instruct}"]
     code = curl(*a)
     if code != "200": sys.exit(f"/generate failed HTTP {code}: is VoiceStudio running? curl {API}/health")
@@ -43,7 +43,8 @@ def gen(text, out, lang, seed=512, speed=1.0, profile=None, instruct=None):
 def asr(paths, lang):
     code = ("import json,sys\nfrom faster_whisper import WhisperModel\n"
             f"m=WhisperModel('{LANG[lang][1]}',device='cpu',compute_type='int8',download_root='/Users/hemendra/.cache/huggingface/hub')\n"
-            f"print(json.dumps({{f:' '.join(s.text for s in m.transcribe(f,language='{lang}',beam_size=5)[0]) for f in sys.argv[1:]}}))")
+            "import numpy,subprocess\nld=lambda f: numpy.frombuffer(subprocess.run(['ffmpeg','-nostdin','-v','quiet','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,dtype='float32')\n"
+            f"print(json.dumps({{f:' '.join(s.text for s in m.transcribe(ld(f),language='{lang}',beam_size=5)[0]) for f in sys.argv[1:]}}))")
     out = subprocess.run([ASR_PY, "-c", code, *paths], capture_output=True, text=True).stdout.strip().splitlines()
     return json.loads(out[-1]) if out else {}
 

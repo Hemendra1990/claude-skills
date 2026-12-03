@@ -43,3 +43,18 @@ Related: [[zackd-3d-shorts-skill]], [[dharmapada-short]], [[colab-blender-worksp
   (cuts 6 -> 5). Volume "wisps" looked like white blobs (rejected). Second Colab VM also vanished mid re-render.
   Next time: plan busy frames + subject motion from the shot list (near clouds, things crossing, crowds) for any
   sky/aerial-heavy short; check one graded still per set with art_metrics before the 2K render.
+
+- User review 2026-11-16 ~08:30 (after the 16/24 cut): opening plane "static" (move clouds/sunlight), first 8 s boring
+  (move cameras, blinking growing fire "UFO style"), desert line too slow/plain, "show pilot inside the plane and sees the
+  bright light", Area 51 "show some aliens like things" + aerial. Rework: airliner 420 m (was 1,400) over a fine 10 m
+  cloud strip, banking moving camera from frame 1, glint flicker keyed per frame (blinks to ~30 %, grows, orange->red);
+  cockpit set + 2 MPFB pilots by agent (FO points, captain face lit by flicker key, <=1.8 s face); modern Area 51
+  perimeter by agent (real WARNING sign text, grey alien statue, black mailbox "UFO"); low fast drone over a dense
+  Joshua/scrub band + dirt road + jeep. Result 20/24 (misses: line density 0.053, richness 3.96 + bed/pitch), motion
+  2.87 (fail, was 1.63). Heavy unsharp (2.4) passes both but draws halos - rejected; voice-gap check jitters 3<->4.
+- Review 3 (2026-11-16 ~11:00): "trees are not connected" (desert.py joshua_tree started child branches one segment past
+  the parent end -> fixed: start inside the parent end, matching radius) and "aeroplane running from runway to the sky
+  feels very disconnected" (D4 runway -> K8 high sky cut) -> K8 moved into the desert set as ONE take: roll, lift-off,
+  pogo wheels drop, 16 deg climbing left turn into the sunset, runway pan blending into a drone chase. Low D1 drone flew
+  through a JT crown (frame 399, counted as a hard cut) -> sink JT instances within 9 m of the camera path.
+  v3 delivered 2026-11-16 ~12:40 at 20/24 (line density 0.055, richness 4.014 vs 4.026), motion 2.99.

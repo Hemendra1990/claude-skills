@@ -1,6 +1,7 @@
 ---
 name: film-storyboard-reviewer
 description: Stage 4 reviewer. Judges clarity and variety of the boards.
+tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

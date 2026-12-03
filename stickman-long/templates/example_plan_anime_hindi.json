@@ -1,0 +1,541 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "target_min": 0.8,
+ "voice_dir": "voice_hi",
+ "backgrounds": {
+  "wide": {
+   "layers_from": "wide"
+  },
+  "close": {
+   "layers_from": "close_plate"
+  },
+  "two": {
+   "layers_from": "two_plate"
+  },
+  "puddle": {
+   "layers_from": "puddle"
+  },
+  "train": {
+   "layers_from": "train"
+  }
+ },
+ "cast": {},
+ "music": [
+  {
+   "file": "audio/horror_bed.wav",
+   "start": 0,
+   "end": 51.4
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.95,
+   "bg": "wide",
+   "cam": {
+    "move": "push",
+    "amt": 0.5
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "line": "हर रात ठीक ग्यारह बजे"
+  },
+  {
+   "id": "s02",
+   "start": 2.95,
+   "end": 5.3,
+   "bg": "close",
+   "cam": {
+    "move": "push",
+    "amt": 0.35
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/close/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 5.3,
+   "end": 7.75,
+   "bg": "wide",
+   "cam": {
+    "move": "arcR",
+    "amt": 0.6
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav"
+  },
+  {
+   "id": "s04",
+   "start": 7.75,
+   "end": 11.3,
+   "bg": "train",
+   "cam": {
+    "move": "right",
+    "amt": 0.5
+   },
+   "fx": [
+    "rain"
+   ],
+   "trans": "fade",
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "sfx": [
+    {
+     "t": 0.0,
+     "file": "audio/train_run.wav",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 11.3,
+   "end": 14.75,
+   "bg": "two",
+   "cam": {
+    "move": "push",
+    "amt": 0.5
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/two/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "arjun",
+     "cast": "cast/two/arjun",
+     "keys": [
+      {
+       "t": 0,
+       "dx": 0.14,
+       "alpha": 0.0
+      },
+      {
+       "t": 0.6,
+       "dx": 0.12,
+       "alpha": 1.0
+      },
+      {
+       "t": 3.2,
+       "dx": 0.0
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_adult.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 14.75,
+   "end": 16.45,
+   "bg": "two",
+   "cam": {
+    "move": "arcL",
+    "amt": 0.5
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/two/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "arjun",
+     "cast": "cast/two/arjun",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 16.45,
+   "end": 18.8,
+   "bg": "close",
+   "cam": {
+    "move": "push",
+    "amt": 0.5
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/close/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 18.8,
+   "end": 22.05,
+   "bg": "two",
+   "cam": {
+    "move": "pull",
+    "amt": 0.5
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/two/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "arjun",
+     "cast": "cast/two/arjun",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 22.05,
+   "end": 24.5,
+   "bg": "close",
+   "cam": {
+    "move": "push",
+    "amt": 1.1,
+    "shake": 2.0
+   },
+   "fx": [
+    "rain"
+   ],
+   "trans": "flash",
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/close/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0,
+       "face": "angry",
+       "breathe": 3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/thunder.wav",
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 24.5,
+   "end": 27.95,
+   "bg": "two",
+   "cam": {
+    "move": "sink",
+    "amt": 1.2
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/two/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "arjun",
+     "cast": "cast/two/arjun",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 27.95,
+   "end": 30.0,
+   "bg": "close",
+   "cam": {
+    "move": "push",
+    "amt": 0.7
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "grade": "brightness(0.85) saturate(0.85)",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/close/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 30.0,
+   "end": 33.6,
+   "bg": "puddle",
+   "cam": {
+    "move": "push",
+    "amt": 0.9
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "sfx": [
+    {
+     "t": 0.3,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_monkey_doctor/audio/sfx/heartbeat_close.wav",
+     "gain": -2
+    }
+   ],
+   "caps": "top"
+  },
+  {
+   "id": "s13",
+   "start": 33.6,
+   "end": 37.2,
+   "bg": "close",
+   "cam": {
+    "move": "push",
+    "amt": 0.4
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "grade": "saturate(0.8)",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/close/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": 37.2,
+   "end": 40.85,
+   "bg": "two",
+   "cam": {
+    "move": "pull",
+    "amt": 0.6
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "grade": "saturate(0.8)",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/two/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "arjun",
+     "cast": "cast/two/arjun",
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 1
+      },
+      {
+       "t": 2.0,
+       "alpha": 0.75
+      },
+      {
+       "t": 2.3,
+       "alpha": 1
+      },
+      {
+       "t": 3.2,
+       "alpha": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": 40.85,
+   "end": 42.5,
+   "bg": "train",
+   "cam": {
+    "move": "push",
+    "amt": 0.8,
+    "shake": 1.2
+   },
+   "fx": [
+    "rain"
+   ],
+   "trans": "flash",
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "sfx": [
+    {
+     "t": 0.0,
+     "file": "audio/train_horn.wav",
+     "gain": -1
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": 42.5,
+   "end": 47.4,
+   "bg": "two",
+   "cam": {
+    "move": "push",
+    "amt": 0.6
+   },
+   "fx": [
+    "rain"
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "grade": "saturate(0.75)",
+   "actors": [
+    {
+     "id": "meera",
+     "cast": "cast/two/meera",
+     "voice": "MEERA",
+     "keys": [
+      {
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "arjun",
+     "cast": "cast/two/arjun",
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 0.9
+      },
+      {
+       "t": 1.2,
+       "alpha": 0.8
+      },
+      {
+       "t": 4.6,
+       "alpha": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": 47.4,
+   "end": 51.4,
+   "bg": "wide",
+   "cam": {
+    "move": "pull",
+    "amt": 0.8
+   },
+   "fx": [
+    "rain"
+   ],
+   "trans": "fade",
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_pond/audio/sfx/rain.wav",
+   "grade": "saturate(0.8)"
+  }
+ ]
+}

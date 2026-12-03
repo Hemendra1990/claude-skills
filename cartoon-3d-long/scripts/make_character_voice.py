@@ -24,7 +24,7 @@ def match(a, b):
     return difflib.SequenceMatcher(None, words_nonum(a), words_nonum(b)).ratio()
 
 def gen(text, instruct, seed, speed, out):
-    code = subprocess.run(["curl", "-s", "-m", "900", "-X", "POST", f"{API}/generate", "-F", f"text={text}", "-F", "language=en", "-F", f"instruct={instruct}",
+    code = subprocess.run(["curl", "-s", "-m", "900", "-X", "POST", f"{API}/generate", "-F", "engine=omnivoice", "-F", f"text={text}", "-F", "language=en", "-F", f"instruct={instruct}",
                            "-F", f"seed={seed}", "-F", "num_step=32", "-F", f"speed={speed}", "-o", out, "-w", "%{http_code}"], capture_output=True, text=True).stdout
     if code != "200": sys.exit(f"/generate failed HTTP {code}: is VoiceStudio running? curl {API}/health")
 
@@ -34,7 +34,7 @@ def pitch(path):
     q = p[~np.isnan(p)]; return len(y) / 16000, float(np.median(q)) if len(q) else 0.0, float(v.mean())
 
 def asr(paths):
-    code = "import json,sys\nfrom faster_whisper import WhisperModel\nm=WhisperModel('small',device='cpu',compute_type='int8')\nprint(json.dumps({f:' '.join(s.text for s in m.transcribe(f,language='en',beam_size=5)[0]) for f in sys.argv[1:]}))"
+    code = "import json,sys\nfrom faster_whisper import WhisperModel\nm=WhisperModel('small',device='cpu',compute_type='int8')\nimport numpy,subprocess\nld=lambda f: numpy.frombuffer(subprocess.run(['ffmpeg','-nostdin','-v','quiet','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,dtype='float32')\nprint(json.dumps({f:' '.join(s.text for s in m.transcribe(ld(f),language='en',beam_size=5)[0]) for f in sys.argv[1:]}))"
     out = subprocess.run([ASR_PY, "-c", code, *paths], capture_output=True, text=True).stdout.strip().splitlines()
     return json.loads(out[-1]) if out else {}
 

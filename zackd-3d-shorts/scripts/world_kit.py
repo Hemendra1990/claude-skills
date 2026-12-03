@@ -12,6 +12,7 @@ Look:    wk.set_assets(DIR); wk.photo(...); wk.hdri_world(...); wk.ground(...); 
 Dress:   wk.stripe_material(...); wk.bunting(...); wk.wave_flag(...); wk.recolour(...)
 Camera:  wk.camera_path(KEYS); wk.camera_report(...); wk.clear_camera_path(...); wk.aerial_clip(...)
 Speed:   wk.hide_offscreen(...); wk.pack_for_colab(...)
+Foliage: wk.leaf_lod(...); wk.leaf_tint(...); wk.crisp_foliage(...)   (Puri, 2026-11-17)
 """
 import math
 import os
@@ -242,7 +243,7 @@ def ground(material, collection=None, half=2000.0, far=100000.0, drop=0.3, thick
     return out
 
 
-def haze(scene, horizon_rgb, start=30.0, depth=2000.0, strength=1.35):
+def haze(scene, horizon_rgb, start=30.0, depth=2000.0, strength=1.35, mist_erode=0):
     """Distance haze from the mist pass, mixed toward `horizon_rgb` (sample it from the sky's own horizon row in a
     render: a mismatched colour drew a band at the horizon). The sky itself (mist exactly 1) is left untouched.
     Blender 5.x compositor: a node group on scene.compositing_node_group with shader-style Mix and Math nodes.
@@ -259,10 +260,17 @@ def haze(scene, horizon_rgb, start=30.0, depth=2000.0, strength=1.35):
     # Known issue (kit test 2026-11-15): anti-aliased edge pixels against the sky have mist just under 1 and take
     # near-full haze, a light 1 px rim along roof lines. A 1 px Dilate/Erode of the mist did not remove it. Keep
     # `horizon_rgb` equal to the sky's own horizon colour (as Lingaraj did) so the rim matches the sky behind it.
+    # With trees or palms against the sky use mist_erode=5 (below): at 1 px it was too small, at 5 px it worked.
     is_geo = ng.nodes.new("ShaderNodeMath"); is_geo.operation = "LESS_THAN"; is_geo.inputs[1].default_value = 0.9995
     amt = ng.nodes.new("ShaderNodeMath"); amt.operation = "MULTIPLY"; amt.inputs[1].default_value = strength; amt.use_clamp = True
     fac = ng.nodes.new("ShaderNodeMath"); fac.operation = "MULTIPLY"
     ng.links.new(rl.outputs["Mist"], is_geo.inputs[0]); ng.links.new(rl.outputs["Mist"], amt.inputs[0])
+    if mist_erode:
+        # Puri 2026-11-17 ("trees are looking white"): alpha-hashed foliage averages leaf depth with the far sky, so
+        # every frond took near-full haze and drew a white outline. Haze amount from the NEAREST mist within
+        # `mist_erode` px (Dilate/Erode, negative size = min) fixed it at 5 px; sky detection keeps the raw mist.
+        er = ng.nodes.new("CompositorNodeDilateErode"); er.inputs["Size"].default_value = -abs(int(mist_erode))
+        ng.links.new(rl.outputs["Mist"], er.inputs[0]); ng.links.new(er.outputs[0], amt.inputs[0])
     ng.links.new(amt.outputs[0], fac.inputs[0]); ng.links.new(is_geo.outputs[0], fac.inputs[1])
     mix = ng.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
     mi = [k for k in mix.inputs if k.enabled]
@@ -642,3 +650,95 @@ def pack_for_colab(dst):
     left = [im.filepath for im in bpy.data.images if im.source == "FILE" and not im.packed_file and im.filepath]
     bpy.ops.wm.save_as_mainfile(filepath=dst, compress=False, copy=True)
     return packed, left
+
+
+# ---- foliage (Puri short, 2026-11-17: user "trees are looking white") ------------------------------------------
+
+def leaf_lod(obj, bark_ratio=0.10, keep=0.34, grow=1.7, seed=0, match="leaf"):
+    """Lighter tree mesh that keeps leaves as WHOLE cards; returns a new mesh (obj is unchanged).
+
+    Bark faces (material name without `match`) are decimated to `bark_ratio`. Leaf faces are split into loose
+    clusters; each cluster is kept with probability `keep` and scaled by `grow` about its own centre, so the canopy
+    stays full with fewer cards. A plain Decimate on the whole tree shreds the alpha leaf cards and leaves pale bare
+    twigs that read as white trees from the air. Puri values: broadleaf near (0.10, 0.34, 1.7), far (0.04, 0.16, 2.3);
+    multi-stem near (0.08, 0.07, 2.4), far (0.03, 0.035, 3.2)."""
+    leaf_ix = [i for i, m in enumerate(obj.data.materials) if m and match in m.name.lower()]
+    rnd = random.Random(seed)
+    tb = obj.copy(); tb.data = obj.data.copy(); bpy.context.scene.collection.objects.link(tb)
+    bm = bmesh.new(); bm.from_mesh(tb.data)
+    bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.material_index in leaf_ix], context="FACES")
+    bm.to_mesh(tb.data); bm.free()
+    mod = tb.modifiers.new("leaf_lod_dec", "DECIMATE"); mod.ratio = bark_ratio
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(tb.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    tmp = tb.data
+    bpy.data.objects.remove(tb, do_unlink=True); bpy.data.meshes.remove(tmp)
+    bm = bmesh.new(); bm.from_mesh(obj.data)
+    bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.material_index not in leaf_ix], context="FACES")
+    bm.faces.ensure_lookup_table()
+    seen, drop = set(), []
+    for f in bm.faces:
+        if f.index in seen:
+            continue
+        comp, stack = [], [f]; seen.add(f.index)
+        while stack:
+            g = stack.pop(); comp.append(g)
+            for e in g.edges:
+                for h in e.link_faces:
+                    if h.index not in seen:
+                        seen.add(h.index); stack.append(h)
+        if rnd.random() > keep:
+            drop.extend(comp)
+            continue
+        vs = {v for g in comp for v in g.verts}
+        c = sum((v.co for v in vs), Vector()) / len(vs)
+        for v in vs:
+            v.co = c + (v.co - c) * grow
+    bmesh.ops.delete(bm, geom=drop, context="FACES")
+    bm.from_mesh(me)                                   # appends the decimated bark
+    bm.to_mesh(me); bm.free()
+    return me
+
+
+def leaf_tint(mat, sat=1.2, value=0.72, hue=0.53, green=(0.34, 0.58, 0.24), amount=0.75):
+    """Deeper, greener leaves: HueSat + multiply toward `green` on the Base Color input (once per material).
+    Kit leaf textures read pale yellow-grey from 100 m up; Puri used the defaults."""
+    nt = mat.node_tree
+    p = next((n for n in nt.nodes if n.type == "BSDF_PRINCIPLED"), None)
+    if p is None or not p.inputs["Base Color"].links or mat.get("leaf_tinted"):
+        return False
+    src = p.inputs["Base Color"].links[0].from_socket
+    hs = nt.nodes.new("ShaderNodeHueSaturation")
+    hs.inputs["Saturation"].default_value = sat; hs.inputs["Value"].default_value = value; hs.inputs["Hue"].default_value = hue
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"; mx.inputs[0].default_value = amount
+    mx.inputs[7].default_value = (*green, 1)
+    nt.links.new(src, hs.inputs["Color"]); nt.links.new(hs.outputs[0], mx.inputs[6]); nt.links.new(mx.outputs[2], p.inputs["Base Color"])
+    mat["leaf_tinted"] = 1
+    return True
+
+
+def _nonzero(sock):
+    dv = getattr(sock, "default_value", 0)
+    return any(dv[:3]) if hasattr(dv, "__len__") else dv != 0
+
+
+def crisp_foliage(mat, threshold=0.5, no_translucency=True):
+    """Hard-edged alpha (Alpha -> greater than `threshold`) and no translucency on every node of `mat`, groups included
+    (BlenderKit palm canopies hide both inside a group). Soft alpha fringes and back-lit translucency made Puri's palm
+    fronds glow white against the sky. Returns the number of inputs changed."""
+    n_changed = 0
+    for n in list(mat.node_tree.nodes):
+        for i in n.inputs:
+            if i.name == "Alpha" and i.is_linked and not n.get("alpha_clipped"):
+                g = mat.node_tree.nodes.new("ShaderNodeMath"); g.operation = "GREATER_THAN"; g.inputs[1].default_value = threshold
+                mat.node_tree.links.new(i.links[0].from_socket, g.inputs[0]); mat.node_tree.links.new(g.outputs[0], i)
+                n["alpha_clipped"] = 1; n_changed += 1
+            elif no_translucency and i.name.startswith("Translucency") and (i.is_linked or _nonzero(i)):
+                if i.is_linked:
+                    mat.node_tree.links.remove(i.links[0])
+                try:
+                    i.default_value = (0, 0, 0, 1)
+                except (TypeError, ValueError):
+                    i.default_value = 0.0
+                n_changed += 1
+    return n_changed

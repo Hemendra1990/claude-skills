@@ -1,0 +1,11 @@
+You are judging two contact sheets of frames from vertical YouTube Shorts. There is no sound and no channel name.
+Each sheet holds 9 frames from ONE source. You do not know where either sheet came from.
+
+Look at both sheets at full size, then answer:
+1. Same-channel score, 1 to 5: 1 = clearly two different channels, 3 = could be the same channel, 5 = certainly the same channel.
+2. List every visual trait the two sheets SHARE that a viewer would recognise as one channel's style (outline colour and weight,
+   colour palette, lighting, character design, caption-free composition, camera habits, set dressing, textures). Be specific.
+3. List the traits that make them look DIFFERENT.
+4. If a viewer saw sheet 1 with its name hidden, which existing channel style would they say it imitates, if any? Same for sheet 2.
+
+Answer in at most 180 words. Do not guess which sheet is newer or better; only judge sameness.

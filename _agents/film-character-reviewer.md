@@ -1,6 +1,7 @@
 ---
 name: film-character-reviewer
 description: Stage 3 reviewer. Independently inspects cast sheets at full size.
+tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

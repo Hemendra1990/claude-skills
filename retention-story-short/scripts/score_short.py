@@ -4,7 +4,8 @@
   score_short.py final.mp4                      score one video
   score_short.py --extract OUT.json A.mp4 B.mp4 extract metrics for many (study use)
 Options: --stems DIR  reuse/keep demucs stems (DIR/<name>/{vocals,drums,bass,other}.wav)
-         --bands FILE band file (default ../references/data/bands.json)
+         --bands FILE band file (default ../references/data/bands.json = the reference channel);
+                      --bands katoon = our own top-8 bands (Katoon Original pipeline)
 Masking: the burned-in caption band (60-78 % of height) is excluded from all picture metrics,
 so videos with and without captions compare fairly.
 """
@@ -215,7 +216,10 @@ if __name__ == '__main__':
             print(m['id'], m['frame_change'], m['cuts'], flush=True)
             json.dump(rows, open(a.extract, 'w'), indent=0)
         sys.exit()
+    if a.bands == 'katoon':   # Katoon Original: bands from our own 8 most-viewed shorts (see _katoon_original/ORIGINAL.md)
+        a.bands = os.path.expanduser('~/.claude/skills/_katoon_original/data/katoon_bands.json')
     B = json.load(open(a.bands))
+    B.pop('_meta', None)
     for v in a.videos:
         m = metrics(v, sdir)
         R = judge(m, B)

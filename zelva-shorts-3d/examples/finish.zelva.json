@@ -1,0 +1,10 @@
+{
+  "_what": "Caption keys for the reference caption look, to merge into a finish_short.py config (zackd-3d-shorts/scripts/tools/finish.example.json has the rest). With Katoon Original chosen, drop these and use \"identity\": \"katoon\" instead.",
+  "fps": 24,
+  "font_caption": "/System/Library/Fonts/Supplemental/Futura.ttc",
+  "font_caption_index": 2,
+  "caption_y": 0.80,
+  "caption_size": 0.062,
+  "caption_fill": "#F2C417",
+  "caption_stroke": "black"
+}

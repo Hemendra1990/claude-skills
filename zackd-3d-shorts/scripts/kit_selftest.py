@@ -102,7 +102,10 @@ def main():
         assert sc.world is w and any(n.bl_idname == "ShaderNodeMapRange" for n in w.node_tree.nodes)
         ng = wk.haze(sc, (0.47, 0.51, 0.48))
         assert sc.compositing_node_group is ng
-        return "sky + haze group"
+        ng2 = wk.haze(sc, (0.47, 0.51, 0.48), mist_erode=5)
+        er = [n for n in ng2.nodes if n.bl_idname == "CompositorNodeDilateErode"]
+        assert er and er[0].inputs["Size"].default_value == -5, "mist_erode node missing"
+        return "sky + haze group (+ mist_erode 5 px min filter)"
     check("hdri world + haze", t_world)
 
     def t_bunting():
@@ -237,6 +240,46 @@ def main():
         assert os.path.isfile(dst) and packed >= 2 and not left, (packed, left)
         return "%d images packed, %.1f MB" % (packed, os.path.getsize(dst) / 1e6)
     check("pack for Colab", t_pack)
+
+    def t_foliage():
+        # tree = bark cylinder (mat "Bark") + 60 loose leaf quads (mat "Leaf", image alpha + a group with Translucency)
+        bm = bmesh.new()
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=48, radius1=0.3, radius2=0.2, depth=4.0)
+        nb = len(bm.faces)
+        for j in range(60):
+            a = j * 2.4; r = 1.0 + (j % 7) * 0.2
+            c = Vector((r * math.cos(a), r * math.sin(a), 2.0 + (j % 5) * 0.3))
+            vs = [bm.verts.new(c + Vector(d) * 0.1) for d in ((-1, -1, 0), (1, -1, 0), (1, 1, 0), (-1, 1, 0))]
+            f = bm.faces.new(vs); f.material_index = 1
+        me = bpy.data.meshes.new("selftest_tree"); bm.to_mesh(me); bm.free()
+        tree = bpy.data.objects.new("selftest_tree", me); bpy.context.scene.collection.objects.link(tree)
+        bark = wk.flat_material("Bark test", "#6B4E37")
+        leaf = bpy.data.materials.new("Leaf test"); leaf.use_nodes = True
+        nt = leaf.node_tree; p = nt.nodes["Principled BSDF"]
+        img = nt.nodes.new("ShaderNodeTexImage"); img.image = bpy.data.images.new("selftest_leaf", 8, 8, alpha=True)
+        nt.links.new(img.outputs["Color"], p.inputs["Base Color"]); nt.links.new(img.outputs["Alpha"], p.inputs["Alpha"])
+        grp = bpy.data.node_groups.new("selftest_canopy", "ShaderNodeTree")
+        grp.interface.new_socket("Translucency", in_out="INPUT", socket_type="NodeSocketColor")
+        gn = nt.nodes.new("ShaderNodeGroup"); gn.node_tree = grp
+        nt.links.new(img.outputs["Color"], gn.inputs["Translucency"])
+        me.materials.append(bark); me.materials.append(leaf)
+        lod = wk.leaf_lod(tree, bark_ratio=0.2, keep=0.34, grow=1.7, seed=3)
+        leaf_f = [f for f in lod.polygons if f.material_index == 1]
+        bark_f = [f for f in lod.polygons if f.material_index == 0]
+        assert 8 <= len(leaf_f) <= 35, "kept %d of 60 leaf cards" % len(leaf_f)
+        areas = sorted(round(f.area, 4) for f in leaf_f)
+        assert abs(areas[0] - 0.04 * 1.7 ** 2) < 1e-3 and areas[0] == areas[-1], "leaf cards not whole/grown: %s" % areas[:3]
+        assert 0 < len(bark_f) < nb, "bark %d -> %d faces" % (nb, len(bark_f))
+        assert len(me.polygons) == nb + 60, "source mesh changed"
+        assert wk.leaf_tint(leaf) is True and wk.leaf_tint(leaf) is False, "leaf_tint not once-only"
+        n = wk.crisp_foliage(leaf)
+        assert n == 2, "crisp_foliage changed %d inputs (want alpha + translucency)" % n
+        assert p.inputs["Alpha"].links[0].from_node.operation == "GREATER_THAN"
+        assert not gn.inputs["Translucency"].is_linked
+        assert wk.crisp_foliage(leaf) == 0, "crisp_foliage not idempotent"
+        bpy.data.objects.remove(tree, do_unlink=True)
+        return "leaves %d/60 whole x1.7, bark %d->%d faces" % (len(leaf_f), nb, len(bark_f))
+    check("foliage LOD + tint + crisp alpha", t_foliage)
 
 
 try:

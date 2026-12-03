@@ -1,0 +1,531 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "target_min": 0.3,
+ "backgrounds": {
+  "street": {
+   "horizon": 0.6,
+   "actorTint": [
+    1.0,
+    0.94,
+    0.84
+   ]
+  },
+  "living": {
+   "horizon": 0.5,
+   "actorTint": [
+    1.0,
+    0.92,
+    0.8
+   ]
+  },
+  "jungle": {
+   "horizon": 0.5,
+   "actorTint": [
+    0.62,
+    0.74,
+    0.92
+   ]
+  }
+ },
+ "cast": {
+  "ravi": {
+   "shirt": "#3D7DF2",
+   "hat": "cap",
+   "hatColor": "#E8413C",
+   "scale": 1.1
+  },
+  "meena": {
+   "shirt": "#F2A33D",
+   "hair": "bun",
+   "dress": "#D9468F",
+   "scale": 1.0
+  },
+  "chaiwala": {
+   "shirt": "#EFE6CF",
+   "hat": "turban",
+   "hatColor": "#F07A1A",
+   "mustache": true,
+   "scale": 1.1
+  }
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.92,
+   "bg": "street",
+   "line": "This is Ravi. Every evening,",
+   "cam": {
+    "move": "right",
+    "amt": 0.8
+   },
+   "fx": [
+    "dust"
+   ],
+   "actors": [
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.16,
+       "y": 0.9,
+       "pose": "walk",
+       "expr": "happy"
+      },
+      {
+       "t": 1.92,
+       "x": 0.46,
+       "y": 0.88,
+       "pose": "walk",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/birds_morning.wav",
+   "sfx": [
+    {
+     "t": 0.087,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_screen_demons/audio/sfx/footsteps_outdoor.wav",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 1.92,
+   "end": 4.015,
+   "bg": "street",
+   "line": "he walks the same street home, past the same little tea stall",
+   "cam": {
+    "move": "push",
+    "amt": 0.6
+   },
+   "fx": [
+    "dust"
+   ],
+   "actors": [
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.44,
+       "y": 0.87,
+       "pose": "walk",
+       "expr": "happy"
+      },
+      {
+       "t": 2.095,
+       "x": 0.58,
+       "y": 0.74,
+       "pose": "walk",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/birds_morning.wav"
+  },
+  {
+   "id": "s03",
+   "start": 4.015,
+   "end": 6.085,
+   "bg": "street",
+   "line": "He waves at the same shopkeeper",
+   "cam": {
+    "move": "arcL",
+    "amt": 0.8
+   },
+   "trans": "whip",
+   "actors": [
+    {
+     "id": "chaiwala",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.27,
+       "y": 0.79,
+       "pose": "stand",
+       "expr": "neutral",
+       "dir": 1
+      },
+      {
+       "t": 0.9,
+       "x": 0.27,
+       "y": 0.79,
+       "pose": "wave",
+       "expr": "happy",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.56,
+       "y": 0.85,
+       "pose": "stand",
+       "expr": "happy",
+       "dir": -1
+      },
+      {
+       "t": 0.27,
+       "x": 0.56,
+       "y": 0.85,
+       "pose": "wave",
+       "expr": "happy",
+       "dir": -1
+      }
+     ]
+    }
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/birds_morning.wav",
+   "sfx": [
+    {
+     "t": 0.0,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/whoosh.wav",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 6.085,
+   "end": 8.065,
+   "bg": "street",
+   "line": "at exactly the same time, every single day.",
+   "cam": {
+    "move": "rise",
+    "amt": 0.7
+   },
+   "fx": [
+    "dust"
+   ],
+   "actors": [
+    {
+     "id": "chaiwala",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.27,
+       "y": 0.79,
+       "pose": "handsHips",
+       "expr": "smug",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.56,
+       "y": 0.85,
+       "pose": "wave",
+       "expr": "happy",
+       "dir": -1
+      },
+      {
+       "t": 0.81,
+       "x": 0.56,
+       "y": 0.85,
+       "pose": "pointUp",
+       "expr": "smug",
+       "dir": -1
+      }
+     ]
+    }
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/kevit_football_e01/audio/sfx/birds_morning.wav",
+   "sfx": [
+    {
+     "t": 0.9,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/tick.wav",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 8.065,
+   "end": 11.048,
+   "bg": "living",
+   "line": "Then one night, his friend Meena walked in with a terrible idea.",
+   "cam": {
+    "move": "left",
+    "amt": 0.6
+   },
+   "trans": "fade",
+   "actors": [
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.42,
+       "y": 0.84,
+       "pose": "read",
+       "expr": "neutral",
+       "dir": 1
+      },
+      {
+       "t": 1.717,
+       "x": 0.42,
+       "y": 0.84,
+       "pose": "stand",
+       "expr": "surprised",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "id": "meena",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.12,
+       "y": 0.87,
+       "pose": "walk",
+       "expr": "happy"
+      },
+      {
+       "t": 1.537,
+       "x": 0.68,
+       "y": 0.85,
+       "pose": "talk2",
+       "expr": "happy",
+       "dir": -1
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.181,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/sfx/footsteps_adult.wav",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 11.048,
+   "end": 13.811,
+   "bg": "living",
+   "line": "A walk in the jungle. In the dark. Just to feel something new.",
+   "cam": {
+    "move": "push",
+    "amt": 0.7
+   },
+   "actors": [
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.42,
+       "y": 0.84,
+       "pose": "stand",
+       "expr": "surprised",
+       "dir": 1
+      },
+      {
+       "t": 1.013,
+       "x": 0.42,
+       "y": 0.84,
+       "pose": "shrug",
+       "expr": "think",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "id": "meena",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.66,
+       "y": 0.85,
+       "pose": "pointUp",
+       "expr": "happy",
+       "dir": -1
+      },
+      {
+       "t": 1.105,
+       "x": 0.66,
+       "y": 0.85,
+       "pose": "talk",
+       "expr": "smug",
+       "dir": -1,
+       "talk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 13.811,
+   "end": 14.809,
+   "bg": "jungle",
+   "line": "Ravi said yes.",
+   "cam": {
+    "move": "right",
+    "amt": 0.6
+   },
+   "trans": "whip",
+   "fx": [
+    "sparkle"
+   ],
+   "actors": [
+    {
+     "id": "meena",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.06,
+       "y": 0.83,
+       "pose": "sneak",
+       "expr": "happy"
+      },
+      {
+       "t": 0.998,
+       "x": 0.22,
+       "y": 0.81,
+       "pose": "sneak",
+       "expr": "happy"
+      }
+     ]
+    },
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.2,
+       "y": 0.8,
+       "pose": "sneak",
+       "expr": "neutral"
+      },
+      {
+       "t": 0.998,
+       "x": 0.36,
+       "y": 0.78,
+       "pose": "sneak",
+       "expr": "neutral"
+      }
+     ]
+    }
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crickets.wav",
+   "sfx": [
+    {
+     "t": 0.0,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/captain_bubbles/audio/sfx/whoosh.wav",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 14.809,
+   "end": 17.667,
+   "bg": "jungle",
+   "line": "The tiger, waiting quietly in the bushes, said nothing at all.",
+   "fx": [
+    "sparkle"
+   ],
+   "cam": {
+    "move": "custom",
+    "from": {
+     "x": 0,
+     "z": 0.1
+    },
+    "to": {
+     "x": 0.22,
+     "y": -0.02,
+     "z": 1.1
+    },
+    "ease": "inout",
+    "shake": 0.6
+   },
+   "actors": [
+    {
+     "id": "meena",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.22,
+       "y": 0.81,
+       "pose": "stand",
+       "expr": "happy",
+       "dir": 1
+      },
+      {
+       "t": 1.219,
+       "x": 0.22,
+       "y": 0.81,
+       "pose": "scared",
+       "expr": "scared",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "id": "ravi",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.36,
+       "y": 0.78,
+       "pose": "stand",
+       "expr": "neutral",
+       "dir": 1
+      },
+      {
+       "t": 0.958,
+       "x": 0.36,
+       "y": 0.78,
+       "pose": "shock",
+       "expr": "scared",
+       "dir": 1
+      }
+     ]
+    }
+   ],
+   "amb": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crickets.wav",
+   "sfx": [
+    {
+     "t": 0.958,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crowd_gasp.wav",
+     "gain": -6
+    },
+    {
+     "t": 0.87,
+     "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/birds_stop.wav",
+     "gain": -8
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/more_than_a_smile/audio/music/SC01.wav",
+   "start": 0.0,
+   "end": 13.811
+  },
+  {
+   "file": "/Volumes/Learning/KevitChannel2DAnimation/cartoon/projects/ramu_jungle/audio/sfx/crickets_swell.wav",
+   "start": 13.811,
+   "end": 17.666666666666668,
+   "gain": -2
+  }
+ ]
+}

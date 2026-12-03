@@ -1,0 +1,70 @@
+{
+  "version": "1.0 (2026-11-24, provisional: tune on the first Original short)",
+  "channel": "Katoon (@Katoon-n2e)",
+  "mascot": {
+    "name": "Mor (approved)",
+    "species": "Indian peafowl, adult male (Pavo cristatus)",
+    "asset_glb": "~/.claude/skills/_katoon_original/mascot/mor.glb",
+    "asset_status": "APPROVED by the user 2026-11-24 (\"yes\"). mascot/mor.glb (three.js + Blender), mascot/mor.blend (textures packed), sheets in mascot/sheets/",
+    "body_credit": "\"Indian Peacock - Fanned Tail Bird\" by s8819296 (Sketchfab), CC BY 4.0, modified: credit in every video description"
+  },
+  "ink": {
+    "hex": "#0E3B43",
+    "name": "deep peacock teal",
+    "lab_ab": [
+      -12,
+      -9
+    ],
+    "three_js_inkpass": {
+      "color": "#0E3B43",
+      "widthNear": 2.8,
+      "widthFar": 1.4
+    },
+    "note": "measured 2026-11-24: the reference channel ink is warm plum-red (Lab a 11, b 1, hue 5 deg), so maroon (#4A1426, hue 4 deg) was REJECTED as too close; the old pipeline navy #20183A / #16224A came off the reference study. Original mode uses this teal only."
+  },
+  "palette": {
+    "saffron": "#F28C28",
+    "turmeric": "#F2C230",
+    "peacock_teal": "#0F8B8D",
+    "peacock_blue": "#1C5ED6",
+    "rani_pink": "#E0218A",
+    "leaf_green": "#2C8C50",
+    "indigo": "#2E2A6B",
+    "ink_teal": "#0E3B43"
+  },
+  "palette_hues_deg": [
+    30,
+    181,
+    327
+  ],
+  "palette_rule": "colour comes from content (costumes, bunting, painted signs, flowers, rangoli, props), not from a heavy grade; every wide shot carries saffron + peacock teal + rani pink somewhere",
+  "captions": {
+    "font_file": "~/.claude/skills/_katoon_original/fonts/Baloo2-ExtraBold.ttf",
+    "font_css_family": "KatoonBaloo",
+    "licence": "SIL Open Font License 1.1 (fonts/OFL.txt); covers Latin, Devanagari and the rupee sign",
+    "fill": "#FFFFFF",
+    "stroke": "#10313A",
+    "key_word_fill": "#FFC83A",
+    "size_of_width": 0.086,
+    "stroke_of_width": 0.015,
+    "y_of_height": 0.665,
+    "rule": "one or two words per card as spoken; the hero noun or number of each line in key_word_fill"
+  },
+  "end_card": {
+    "title": "TRUE STORY",
+    "title_fill": "#F28C28",
+    "title_stroke": "#10313A",
+    "pill_bg": "#0F8B8D",
+    "pill_text": "#FFFFFF",
+    "mascot": "Mor fans his train behind the real photo on the payoff word (the channel button); no extra seconds"
+  },
+  "pattern_accents": "one Indian pattern per short on a real surface (Pattachitra border on a sign, Madhubani fish on a wall, block-print on a canopy, rangoli at a doorway); never as a screen overlay",
+  "transitions": "rangoli wipe (scripts/rangoli_wipe.py) at most twice per short, only at a place or time change; whips and follow moves stay the default",
+  "explain_marks": "no glowing arrows and no X marks (Zack D signature); explain in-world or let Mor point with his crest or a wing",
+  "mute_test": {
+    "pass_ratio": 1.6,
+    "warn_ratio": 1.25,
+    "calibration": "see ORIGINAL.md, Mute test",
+    "ink_ab_near": 8
+  }
+}

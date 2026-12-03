@@ -5,6 +5,8 @@ description: Make a ~55-70 s vertical cartoon story short in the "2D characters 
 
 # Cartoon 3D story short (three.js + Remotion)
 
+> **Render output location (user rule 2026-12-01, date-wise):** every rendered file of a video made with this skill goes to `/Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/` (`Shorts`; the date is the day the video is started, e.g. `Videos/Shorts/2026-12-01/moscow-church-pool/`). Inside it: `final/` (2K/1080p masters + phone/share copies), `thumb/` (thumbnails), `docs/` (YOUTUBE.md, SCRIPT.md, REPORT.md, CREDITS.md, cue sheet, scene graph), `drafts/` (540p drafts, previews, test encodes), `frames/` (PNG/frame sequences, stills, gate packs). This overrides any `out/`, `~/<slug>-short/out`, `renders/`, `stills/` or `frames/` path written elsewhere in this skill or its scripts (pass the Videos path as the output argument; Colab pulls land there too). The project folder keeps only sources (scripts, voice takes, audio stems, code, .blend, GLBs) and never renders. Never put renders on the system disk or the home folder. After delivery: copy the docs into `docs/`, then ask before deleting `drafts/`, `frames/` and any render left in the project folder; keep `final/`, `thumb/` and `docs/`.
+
 Proven example: **The Bridge That Fell for a Song**. It is an original 67 s short about the 1831 Broughton bridge and 74 soldiers marching in step.
 - Code: `src/videos/bridge/` of your Remotion project (composition `BridgeShort`, 1080x1920, 30 fps).
 - Script, voice and sound: `~/bridge-short/`.
@@ -14,6 +16,16 @@ The style reference is a channel studied privately (`references/`: STYLE_BIBLE.m
 - Those videos are private study material. Never upload, publish or send them.
 - Never copy their scripts, characters or shots. Story, characters and voice are always OUR OWN.
 - Never say the channel's name in a voice-over or description.
+
+## Step 0: Old pipeline or Katoon Original? Ask EVERY video (user rule 2026-11-24)
+Before any research or building, the first reply to a new short asks with AskUserQuestion and waits:
+**"Pipeline for this video?" -> Katoon Original (Recommended) / Old pipeline.** Bundle it with the house questions (voice engine,
+Blender host, voice pace) in the same call. Never assume the answer or reuse the last video's.
+- **Katoon Original:** read `~/.claude/skills/_katoon_original/ORIGINAL.md` first and follow it on top of this skill: Mor the 3D
+  peacock mascot, own palette and teal ink (#0E3B43, never the navy reference ink), Baloo captions, format and narrator choice (second question call), mute test and
+  `score_short.py --bands katoon`. Where ORIGINAL.md and this file disagree, ORIGINAL.md wins for that video.
+- **Old pipeline:** this file exactly as before; ignore ORIGINAL.md.
+Why: YouTube's "inauthentic content" rule (July 2025) and our look being measured off other channels (ORIGINAL.md, Why).
 
 User rules that apply:
 - **Visual gate before delivery (user rule 2026-11-16):** run retention-story-short `references/visual_gate.md` on every 2K: floor check on drawn pixels, intersection and card-plane checks, the `beat_frames.py` frame pack and an independent reviewer answering checklist A-M. Vehicles, trees and buildings must be modelled assets, never stand-ins. Metrics do not catch these faults.
@@ -28,7 +40,7 @@ User rules that apply:
 - Characters: **proper 2D cartoon characters** in the channel's ToonStudio look (see step 6). Bean heads, stick limbs
   and ellipse/capsule "primitive" animals are rejected by the user - never use them.
 - Jokes are researched real facts.
-- Standard mix for new shorts: reference level, bed about 19 LU under the voice (user decision 2026-11-05, see retention-story-short). Older rule was music +3 dB, SFX -6 dB.
+- Standard mix for new shorts: the Thanjavur levels (user rule 2026-11-20): -14 LUFS, music ~12 LU under the voice, per-word duck; see retention-story-short "Default mix levels". (The 2026-11-05 19 LU bed was too quiet on a phone; older rule was music +3 dB, SFX -6 dB.)
 - Final export 2K vertical: 1440x2560, `--scale 1.3333333333333333` (a shorter value gives a non-integer height and Remotion aborts). Render it straight away: no 480p preview gate and no approval step (user rules 2026-11-05).
 - Opus max verifies every check.
 - Save after every step.
@@ -39,6 +51,8 @@ User rules that apply:
 - Trees, plants, vehicles and furniture are modelled assets (BlenderKit to GLB, retention-story-short `templates/blender_kit/` and `templates/crisp_world/bk.ts`), never sphere-and-cylinder stand-ins (blind reviews 2026-11-12).
 
 ## Pipeline
+**Voice engine: ask first (user rule 2026-11-20).** In the same first reply to a new video, ask which voice engine to use: **ElevenLabs** (user's Starter plan, ~36k credits a month: check `python3 ~/.claude/skills/cartoon-3d-film/scripts/eleven_tts.py credits` first; library storytellers incl. Hindi; model `eleven_v4` with audio tags `[whispers]` `[laughs]` `[angry]`; key in the cartoon project's `.env`, never in code or chat; pick voices by ear with `cartoon-3d-film/scripts/eleven_audition.py`; record with `film_voice.py` using cast entries `{"engine": "elevenlabs", "voice_id": ...}`; a full 8-minute Hindi script is roughly 8-10k credits a pass) or **VoiceStudio** (local and free, locked clone profiles; every call must send `engine=omnivoice`). Tone guide for both: `stickman-long/references/voice_tones.md`.
+
 **Blender host: ask first (user rule 2026-11-13).** In the first reply to a new short request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
 
 0. **Trend research (every short, never skip).** The topic must answer what is working on YouTube THIS WEEK.
@@ -67,7 +81,7 @@ User rules that apply:
    - **Deadpan double line** and **one quotable line** a viewer would repeat in the comments.
    - **Payoff in the last 3 s:** the last line calls back to the hook and lands a laugh, and the last frame still has a visual button after the voice ends (the loop point). Prefer an ending that makes viewers rewatch or comment. Never end on a moral or a "subscribe".
    - **Length:** 55-68 s; cut anything that only explains. Write `TITLE`, `DESCRIPTION` and a thumbnail idea into YOUTUBE.md as a curiosity gap that does not lie.
-3. **Voice (VoiceStudio).** Ask the voice pace first, default or 1999 style (retention-story-short Narrator, user rule 2026-11-13); skip the question when the request names it.
+3. **Voice (VoiceStudio).** Ask the voice pace every short (user rule, confirmed 2026-11-20): 1999 style (`--speed 0.76 --gap 0.04`) is the default option, faster 0.875 the other (retention-story-short Narrator); skip the question only when the request names it.
    The VoiceStudio app (`/Applications/VoiceStudio.app`, local OmniVoice backend on
    `http://localhost:3900`, check `curl localhost:3900/health`; ask the user to open the app if it is down) generates the
    narration with the saved profile **"Shorts Narrator (EN)"** (id `3fd58826`: design voice "male, middle-aged, low pitch,

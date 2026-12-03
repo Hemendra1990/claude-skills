@@ -1,6 +1,7 @@
 ---
 name: film-background-artist
 description: Stage 6. Builds the film's locations in the channel's cutout style.
+tools: Read, Write, Edit, Bash, Grep, Glob
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

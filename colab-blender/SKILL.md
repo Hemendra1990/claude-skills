@@ -5,6 +5,8 @@ description: Run our Blender work (SDF creature kit, BlenderKit/GLB exports, Eev
 
 # Blender on Colab
 
+> **Render output location (user rule 2026-12-01, date-wise):** every rendered file of a video made with this skill goes to `/Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/` (`Shorts` for vertical shorts, `Long` for long videos and films; the date is the day the video is started, e.g. `Videos/Shorts/2026-12-01/moscow-church-pool/`). Inside it: `final/` (2K/1080p masters + phone/share copies), `thumb/` (thumbnails), `docs/` (YOUTUBE.md, SCRIPT.md, REPORT.md, CREDITS.md, cue sheet, scene graph), `drafts/` (540p drafts, previews, test encodes), `frames/` (PNG/frame sequences, stills, gate packs). This overrides any `out/`, `~/<slug>-short/out`, `renders/`, `stills/` or `frames/` path written elsewhere in this skill or its scripts (pass the Videos path as the output argument; Colab pulls land there too). The project folder keeps only sources (scripts, voice takes, audio stems, code, .blend, GLBs) and never renders. Never put renders on the system disk or the home folder. After delivery: copy the docs into `docs/`, then ask before deleting `drafts/`, `frames/` and any render left in the project folder; keep `final/`, `thumb/` and `docs/`.
+
 Built 2026-11-13 at the user's request: "setup our workspace in google colab for faster generation of the blender
 assets and minimise the pressure in my local machine". Account: hemendra7011@gmail.com, Colab **Pro+**
 (987 compute units on 2026-11-13). The `colab` CLI (google-colab-cli 0.8.0, `uv tool install google-colab-cli`) is

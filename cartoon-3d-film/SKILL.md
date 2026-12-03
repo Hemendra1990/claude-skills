@@ -5,6 +5,8 @@ description: Turn a supplied screenplay (scenes, characters, dialogue, any langu
 
 # Cartoon 3D film (from a supplied screenplay)
 
+> **Render output location (user rule 2026-12-01, date-wise):** every rendered file of a video made with this skill goes to `/Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/` (`Long`; the date is the day the video is started, e.g. `Videos/Shorts/2026-12-01/moscow-church-pool/`). Inside it: `final/` (2K/1080p masters + phone/share copies), `thumb/` (thumbnails), `docs/` (YOUTUBE.md, SCRIPT.md, REPORT.md, CREDITS.md, cue sheet, scene graph), `drafts/` (540p drafts, previews, test encodes), `frames/` (PNG/frame sequences, stills, gate packs). This overrides any `out/`, `~/<slug>-short/out`, `renders/`, `stills/` or `frames/` path written elsewhere in this skill or its scripts (pass the Videos path as the output argument; Colab pulls land there too). The project folder keeps only sources (scripts, voice takes, audio stems, code, .blend, GLBs) and never renders. Never put renders on the system disk or the home folder. After delivery: copy the docs into `docs/`, then ask before deleting `drafts/`, `frames/` and any render left in the project folder; keep `final/`, `thumb/` and `docs/`.
+
 Proven on **"Gaon ki bus ka anokha safar"** (2026-11-10/11): the user's Hindi screenplay, 12 scenes, 12 voiced roles, 100 takes,
 6:40 at 1080p. Film folder `~/gaon-ki-bus-film/`, code `templates/busfilm/` (a copy of `src/videos/busfilm/` in the Remotion project).
 
@@ -22,6 +24,8 @@ Code in `<remotion project>/src/videos/<name>/` with its own entry file (`src/<n
 mid-build in the same project and break the shared bundle.
 
 ## Pipeline
+
+**Voice engine: ask first (user rule 2026-11-20).** In the same first reply to a new video, ask which voice engine to use: **ElevenLabs** (user's Starter plan, ~36k credits a month: check `python3 ~/.claude/skills/cartoon-3d-film/scripts/eleven_tts.py credits` first; library storytellers incl. Hindi; model `eleven_v4` with audio tags `[whispers]` `[laughs]` `[angry]`; key in the cartoon project's `.env`, never in code or chat; pick voices by ear with `cartoon-3d-film/scripts/eleven_audition.py`; record with `film_voice.py` using cast entries `{"engine": "elevenlabs", "voice_id": ...}`; a full 8-minute Hindi script is roughly 8-10k credits a pass) or **VoiceStudio** (local and free, locked clone profiles; every call must send `engine=omnivoice`). Tone guide for both: `stickman-long/references/voice_tones.md`.
 
 **Blender host: ask first (user rule 2026-11-13).** In the first reply to a new film request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
 
@@ -48,7 +52,11 @@ mid-build in the same project and break the shared bundle.
    dialogue interleaved with `@ seconds id: action` lines (ids are what cameras and sounds key on).
    `$PY $S/film_voice.py script.txt voices/cast.json voice --lang hi` records every take, checks it by speech recognition
    (retries with new seeds), flags lines more than 3 semitones off their speaker, and writes `voice.wav`, stems,
-   `timeline.json` and `captions.json`. Re-roll flags with `--only 47,86 --bump 2`. Then
+   `timeline.json` and `captions.json`. Re-roll flags with `--only 47,86 --bump 2`. Emotions per line (2026-11-20):
+   `ROLE (angry|whisper|slow): text` with `"moods"` in cast.json (angry = an emotion-paired clone + `position_temperature`,
+   whisper = same voice whisperized, slow = speed down and pauses kept) and inline `[laughter]`, `[pause 700ms]`,
+   `[surprise-ah]`, `[sigh]` (never captioned); measured guide in `stickman-long/references/voice_tones.md`. Every call
+   forces `engine=omnivoice` (the app's active engine can be Kokoro, which ignores clones). Then
    `$PY $S/lipsync.py voice <src>/mouth.json` and copy `timeline.json` + `captions.json` into the code folder.
    Recording 100 Hindi takes took about 25 minutes, most of it speech recognition: stage on a provisional timeline meanwhile.
 6. **Direct.** Copy `templates/busfilm/` and `templates/project/` into the Remotion project. Keep `film.ts`, `Stage.tsx`, `rig.ts`,

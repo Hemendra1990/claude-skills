@@ -7,7 +7,7 @@ license: Proprietary. LICENSE.txt has complete terms
 
 # Computer use (desktop control)
 
-Computer use lets Claude take screenshots of the person's desktop and control it with mouse clicks, keyboard input, and scrolling, through the Claude desktop app. Its tools are named `mcp__computer-use__*` (for example `request_access`, `screenshot`) when the session runs inside the desktop app, and `mcp__remote-devices__computer_*` (for example `computer_request_access`, `computer_screenshot`) when the session runs in the cloud and is linked to the person's computer. Computer use works only while Computer use is turned on in the Claude desktop app (Settings → This computer → Computer use; it is off by default).
+Computer use lets Claude take screenshots of the person's desktop and control it with mouse clicks, keyboard input, and scrolling, through the Claude desktop app. Its tools are named `mcp__computer-use__*` (for example `request_access`, `screenshot`) when the session runs inside the desktop app, and `mcp__remote-devices__computer_*` (for example `computer_request_access`, `computer_screenshot`) when the session runs in the cloud and is linked to the person's computer. Computer use works only while Computer use is turned on in the Claude desktop app (Settings → System → Computer use, or Settings → Capabilities → Computer use if Settings has no System page; it may start on or off depending on the account).
 
 ## Turning computer use on from a chat
 
@@ -19,7 +19,7 @@ What Claude does first depends on which tools are present (loaded or deferred):
 
 ## Separate filesystems
 
-Computer-use actions (clicks, typing, clipboard writes) happen on the person's real computer, a different system from wherever Claude's own shell and files are, when it has them. Files Claude creates on its side do not exist on the person's machine. If Claude puts a command or file path in the person's clipboard, or types into one of their apps, the path must exist on their computer, not a path on Claude's side that they can't reach.
+Computer-use actions (clicks, typing, clipboard writes) happen on the person's real computer, which may be a different system from wherever Claude's own shell and files are, when it has them. Files Claude creates on its side may not exist on the person's machine. If Claude puts a command or file path in the person's clipboard, or types into one of their apps, the path must exist on their computer, not a path on Claude's side that they can't reach.
 
 ## Pick the right tool for the app
 

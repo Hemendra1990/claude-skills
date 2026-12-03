@@ -121,7 +121,8 @@ def main():
 import json, sys
 from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8")
-print(json.dumps([[{"word": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)} for s in m.transcribe(f, word_timestamps=True, language="en", vad_filter=False)[0] for w in s.words] for f in sys.argv[1:]]))
+_ld = lambda f: __import__("numpy").frombuffer(__import__("subprocess").run(["ffmpeg", "-nostdin", "-v", "quiet", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, dtype="float32")  # PyAV 19 in the venv rejects metadata_errors: decode with ffmpeg
+print(json.dumps([[{"word": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)} for s in m.transcribe(_ld(f), word_timestamps=True, language="en", vad_filter=False)[0] for w in s.words] for f in sys.argv[1:]]))
 """
     res = json.loads(subprocess.run([mv.ASR_PY, "-c", code, *[raw(it).replace(".wav", "_sq.wav") for it in items]], capture_output=True, text=True).stdout.strip().splitlines()[-1])
     words = []

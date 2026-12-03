@@ -6,13 +6,20 @@ LINGARAJ below is what the delivered short used (P is the gentler base). With it
 richness 4.28, flat 0.062, value range 0.82, saturation 0.45; `gain` 1.2 was added after the first finish read
 mean brightness 0.454 (target about 0.5-0.64).
 
-    python3 grade.py IN.png OUT.jpg [lingaraj|base]      grade one still to judge it by eye
+    python3 grade.py IN.png OUT.jpg [lingaraj|natural|base]      grade one still to judge it by eye
+NATURAL is the default for realistic monuments and daylight (see its note); LINGARAJ is the punchier early look.
 """
 import numpy as np, cv2
 
 P = dict(clarity=0.30, clarity_sigma=0.010, sharp=0.70, sharp_sigma=0.0011, contrast=0.22, pivot=0.48,
          sat=1.10, split=0.035, lift=0.0, gain=1.0, gamma=1.0)
 LINGARAJ = dict(P, contrast=0.32, sharp=1.0, clarity=0.4, sat=1.28, split=0.05, gain=1.2, pivot=0.42)
+# NATURAL: realistic daylight (Puri short, 2026-11-17). The user rejected a LINGARAJ-style look stacked on a golden sun,
+# AgX Punchy and an extra post saturation ("it looks very warm"). Use with a near-neutral sun and AgX Medium High
+# Contrast; no post_sat, no split tone. It will usually MISS the house scorer's saturation metric (cartoon references):
+# accept and report that rather than push colour.
+NATURAL = dict(P, clarity=0.18, sharp=0.40, contrast=0.26, pivot=0.47, sat=1.25, split=0.0, gain=1.0)
+PRESETS = {"lingaraj": LINGARAJ, "natural": NATURAL, "base": P}
 
 
 def grade(bgr, p=P):
@@ -53,6 +60,6 @@ if __name__ == "__main__":
     im = cv2.imread(sys.argv[1], cv2.IMREAD_COLOR)
     if im is None:
         raise SystemExit("cannot read " + sys.argv[1])
-    p = LINGARAJ if (sys.argv[3] if len(sys.argv) > 3 else "lingaraj") == "lingaraj" else P
+    p = PRESETS[sys.argv[3] if len(sys.argv) > 3 else "lingaraj"]
     cv2.imwrite(sys.argv[2], grade(im, p), [cv2.IMWRITE_JPEG_QUALITY, 95])
     print("graded", sys.argv[1], "->", sys.argv[2])

@@ -5,6 +5,8 @@ description: Keep viewers watching long videos (5-15 minutes) for any audience, 
 
 # Retention for long videos
 
+> **Render output location (user rule 2026-12-01, date-wise):** every rendered file of a video made with this skill goes to `/Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/` (`Long`; the date is the day the video is started, e.g. `Videos/Shorts/2026-12-01/moscow-church-pool/`). Inside it: `final/` (2K/1080p masters + phone/share copies), `thumb/` (thumbnails), `docs/` (YOUTUBE.md, SCRIPT.md, REPORT.md, CREDITS.md, cue sheet, scene graph), `drafts/` (540p drafts, previews, test encodes), `frames/` (PNG/frame sequences, stills, gate packs). This overrides any `out/`, `~/<slug>-short/out`, `renders/`, `stills/` or `frames/` path written elsewhere in this skill or its scripts (pass the Videos path as the output argument; Colab pulls land there too). The project folder keeps only sources (scripts, voice takes, audio stems, code, .blend, GLBs) and never renders. Never put renders on the system disk or the home folder. After delivery: copy the docs into `docs/`, then ask before deleting `drafts/`, `frames/` and any render left in the project folder; keep `final/`, `thumb/` and `docs/`.
+
 This skill says what keeps people watching across 5-15 minutes and checks that a film does it. `film-studio` runs the production. **Start with `references/first_minute.md`:** our films lose viewers inside a minute, so nothing below matters until that is fixed. Pick a profile in `references/audience_profiles.md`.
 
 The reference is private study material: take structure and numbers. Never reuse its jokes, characters, voices or scripts, and never name it in a video or description.

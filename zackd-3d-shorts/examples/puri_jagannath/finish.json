@@ -1,0 +1,108 @@
+{
+  "_what": "Puri short finish: python3 ~/.claude/skills/zackd-3d-shorts/scripts/tools/finish_short.py finish.json",
+  "root": ".",
+  "width": 1440,
+  "height": 2560,
+  "fps": 30,
+  "frames": [
+    "frames_post/%04d.jpg",
+    "frames/%04d.jpg"
+  ],
+  "last_render": 1563,
+  "total": 1683,
+  "words": "voice_vs/words.json",
+  "mix": "audio/mix_1683.wav",
+  "fix": {
+    "Sauria,": "Surya,",
+    "Sauria": "Surya",
+    "meters.": "metres.",
+    "meter": "metre",
+    "it's": "its",
+    "pagoda": "Pagoda",
+    "pagoda.": "Pagoda.",
+    "even": "Even"
+  },
+  "grade": {
+    "clarity": 0.18,
+    "clarity_sigma": 0.01,
+    "sharp": 0.4,
+    "sharp_sigma": 0.0011,
+    "contrast": 0.26,
+    "pivot": 0.47,
+    "sat": 1.25,
+    "split": 0.0,
+    "lift": 0.0,
+    "gain": 1.0,
+    "gamma": 1.0
+  },
+  "endcard": {
+    "style": "proof",
+    "title": "TRUE STORY",
+    "photo": "endcard/puri_2013_vertical.jpg",
+    "photo_caption": "The real tower, Puri, 2013",
+    "credit": "Photo: Bernard Gagnon / Wikimedia Commons / CC BY-SA 3.0",
+    "headlines": [
+      [
+        "“…the Jagannath temple, which was sometimes called the White Pagoda.”",
+        "L.S.S. O'Malley, Puri District Gazetteer, 1908"
+      ],
+      [
+        "“The deplastering and chemical treatment of the main temple undertaken from 1975 were completed in 1996.”",
+        "Odisha Review, June 2012"
+      ],
+      [
+        "“…the plaster had become spongy and porous…”",
+        "ASI experts, in Odisha Review, June 2012"
+      ]
+    ],
+    "card_at": [
+      50,
+      60,
+      70
+    ],
+    "dy": 260,
+    "photo_h": 0.5,
+    "photo_cy": 0.27,
+    "cards_y": 0.475,
+    "push": 0.06
+  },
+  "labels": [
+    {
+      "text": "PURI, ODISHA",
+      "from": 200,
+      "to": 262,
+      "y": 0.07
+    },
+    {
+      "text": "1676: \"THE WHITE PAGODA\"",
+      "from": 560,
+      "to": 616,
+      "y": 0.07
+    },
+    {
+      "text": "1975",
+      "from": 727,
+      "to": 800,
+      "y": 0.07
+    }
+  ],
+  "card_caption_y": 0.9,
+  "out": "Why_Archaeologists_Scraped_the_White_Off_Puris_Temple_2K.mp4",
+  "share": "Why_Archaeologists_Scraped_the_White_Off_Puris_Temple_share.mp4",
+  "check": "final_check.mp4",
+  "grade_ranges": [
+    {
+      "from": 810,
+      "to": 1129,
+      "gain": 0.97,
+      "gamma": 0.94
+    }
+  ],
+  "card_zoom": 0.1,
+  "dissolves": [
+    713,
+    1130,
+    1467
+  ],
+  "dissolve_len": 8
+}

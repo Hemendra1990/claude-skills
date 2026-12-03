@@ -1,0 +1,19 @@
+# Format for zelva_lint.py. Invented placeholder story, NOT a fact-checked script and not for publishing.
+N: He climbs toward the fire while every other miner runs for the lift.
+N: Below him, 31 men are sealed behind a wall of smoke.
+N: It is 1962, and the shift bell has just stopped ringing.
+N: The foreman has one lamp and no mask.
+N: He reaches the vent door and pulls.
+N: It will not open.
+FOREMAN: Break it down!
+N: Two boys swing a hammer until the bolt snaps.
+N: Air rushes in, and the fire turns toward them.
+BOY: We have to go back!
+FOREMAN: Not without them.
+N: He ties a rope to his belt and walks into the dark.
+N: One by one, he leads them out along the rope.
+N: The last man out is his own brother.
+N: Then the roof comes down behind him.
+N: Thirty-one men walk home that night.
+N: Years later, the town names the school after him.
+N: Most children there never learn why.

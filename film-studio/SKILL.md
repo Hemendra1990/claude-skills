@@ -5,6 +5,8 @@ description: Produce a long animated film (5-15 minutes) for any audience, kids,
 
 # Film studio
 
+> **Render output location (user rule 2026-12-01, date-wise):** every rendered file of a video made with this skill goes to `/Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/` (`Long`; the date is the day the video is started, e.g. `Videos/Shorts/2026-12-01/moscow-church-pool/`). Inside it: `final/` (2K/1080p masters + phone/share copies), `thumb/` (thumbnails), `docs/` (YOUTUBE.md, SCRIPT.md, REPORT.md, CREDITS.md, cue sheet, scene graph), `drafts/` (540p drafts, previews, test encodes), `frames/` (PNG/frame sequences, stills, gate packs). This overrides any `out/`, `~/<slug>-short/out`, `renders/`, `stills/` or `frames/` path written elsewhere in this skill or its scripts (pass the Videos path as the output argument; Colab pulls land there too). The project folder keeps only sources (scripts, voice takes, audio stems, code, .blend, GLBs) and never renders. Never put renders on the system disk or the home folder. After delivery: copy the docs into `docs/`, then ask before deleting `drafts/`, `frames/` and any render left in the project folder; keep `final/`, `thumb/` and `docs/`.
+
 You are the Executive Director. You run the film, spawn the crew, and integrate work. Makers build; reviewers judge; neither does the other's job.
 
 **The job is watch time.** Our films hold viewers for under a minute of ten: 53-59 s. Every film therefore starts from `retention-long-video/references/first_minute.md`, and a beautiful film nobody stays for has failed. `retention-long-video` supplies all pacing rules.
@@ -51,6 +53,8 @@ Reviewers never fix anything, and a maker never passes its own work.
 **Use our own audio first.** Sound and voice agents search `scripts/audio_library.py` before making anything new (`references/crew_rules.md`).
 
 **Hear the voices first.** Film 8 reached the final render before the producer heard a voice. They disliked the Hindi voice and found the dialogue slow, and by then every shot was timed to it. So voice is now a gate, with the cast. `film-voice-director` builds `draft/voice_reel.wav` (`references/crew_rules.md`, Voice) and the producer hears it beside the cast sheets. Nobody records the full script, times the animatic, or animates until the producer has said yes to that reel.
+
+**Voice engine: ask first (user rule 2026-11-20).** In the same first reply to a new video, ask which voice engine to use: **ElevenLabs** (user's Starter plan, ~36k credits a month: check `python3 ~/.claude/skills/cartoon-3d-film/scripts/eleven_tts.py credits` first; library storytellers incl. Hindi; model `eleven_v4` with audio tags `[whispers]` `[laughs]` `[angry]`; key in the cartoon project's `.env`, never in code or chat; pick voices by ear with `cartoon-3d-film/scripts/eleven_audition.py`; record with `film_voice.py` using cast entries `{"engine": "elevenlabs", "voice_id": ...}`; a full 8-minute Hindi script is roughly 8-10k credits a pass) or **VoiceStudio** (local and free, locked clone profiles; every call must send `engine=omnivoice`). Tone guide for both: `stickman-long/references/voice_tones.md`.
 
 **Blender host: ask first (user rule 2026-11-13).** In the first reply to a new film request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
 

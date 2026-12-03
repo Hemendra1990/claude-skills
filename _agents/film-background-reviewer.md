@@ -1,6 +1,7 @@
 ---
 name: film-background-reviewer
 description: Stage 6 reviewer. Inspects locations with the cast placed in them.
+tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

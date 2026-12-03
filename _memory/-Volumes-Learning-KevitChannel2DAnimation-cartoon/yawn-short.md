@@ -51,3 +51,4 @@ Lessons:
 
 Related: [[character-approval-gate]], [[shorts-format-why-india]], [[shorts-visual-feedback]], [[meshy-monuments]].
 - A back view must never be a smooth hair-coloured egg ("faceless blank head" = slop): draw ears, a nape hairline, hair strands from a crown whorl, and the hat's tail.
+- Final (moved from the index 2026-11-24): v3.1 FINAL after 3 user review rounds, user "looks good now"; marked Published 15-Nov-2026 in the question-bank workbook. The "Not published" status above is older.

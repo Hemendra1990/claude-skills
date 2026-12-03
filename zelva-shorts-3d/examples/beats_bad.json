@@ -1,0 +1,137 @@
+{
+ "seconds": 60.0,
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 5.0,
+   "arrive": "open",
+   "size": "WS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 5.0,
+   "t1": 10.0,
+   "arrive": "cut",
+   "size": "MS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 10.0,
+   "t1": 14.0,
+   "arrive": "cut",
+   "size": "WS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 14.0,
+   "t1": 21.0,
+   "arrive": "cut",
+   "size": "MS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 21.0,
+   "t1": 28.0,
+   "arrive": "cut",
+   "size": "WS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 28.0,
+   "t1": 35.0,
+   "arrive": "cut",
+   "size": "MS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 35.0,
+   "t1": 42.0,
+   "arrive": "cut",
+   "size": "WS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 42.0,
+   "t1": 45.0,
+   "arrive": "cut",
+   "size": "MS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 45.0,
+   "t1": 50.0,
+   "arrive": "cut",
+   "size": "WS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 50.0,
+   "t1": 57.0,
+   "arrive": "cut",
+   "size": "MS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  },
+  {
+   "t0": 57.0,
+   "t1": 60,
+   "arrive": "cut",
+   "size": "WS",
+   "move": "static",
+   "who": "lead",
+   "speaker": "N",
+   "light": "day",
+   "action": "stands",
+   "words": "..."
+  }
+ ]
+}

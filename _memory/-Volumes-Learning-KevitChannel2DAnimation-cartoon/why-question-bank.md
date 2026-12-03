@@ -27,7 +27,7 @@ Day 1 of the plan: Golconda clap / X on last train coach / why cats purr / why w
 - Keep a source link per video and vary story and visuals to protect monetisation (repetitive-content rule).
 - **The file itself warns: every question came from general knowledge, not checked one by one; some rest on legend.** Confirm the premise and the answer from a reliable source before scripting.
 
-**Git copy:** the user asked on 2026-11-15 to commit and push the sheet. The workbook folder is not a git repo, so a COPY lives in elephants-bees at `stories/_topic-bank/Katoon_4000_Why_Questions.xlsx` (branch calf-short, commit 4e9fa70). The file in the parent folder stays the master. After every row update, copy it again and commit when the user asks.
+**Git copy:** the user asked on 2026-11-15 to commit and push the sheet. The workbook folder is not a git repo, so a COPY lives in elephants-bees at `stories/_topic-bank/Katoon_4000_Why_Questions.xlsx` (branch calf-short, commits 4e9fa70, a56c492, a59de06 Day 2). The file in the parent folder stays the master. After every row update, copy it again and commit when the user asks.
 
 **How to apply:** when the user asks for a new short without a topic, offer the next unused Top Pick from the Daily Plan, India categories first. Fact-check it before any script. Check it against shorts already made (e.g. Top Pick "Why does Howrah Bridge have no nuts and bolts?" sits close to [[howrah-bridge-short]]; "Taj Mahal changes colour" sits close to [[taj-short]]). Status, Publish date and Views are the user's columns; edit the workbook only when asked.
 

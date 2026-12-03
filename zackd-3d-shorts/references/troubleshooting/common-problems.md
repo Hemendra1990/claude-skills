@@ -134,6 +134,20 @@ Three sources, marked on each row:
 | `camera_report` flags "sky" on purpose shots | the check reads pitch only: on Lingaraj it flagged two look-ups at the 45 m tower (frames 148-216, 742-763), which were intended | read every flagged run at full size; whips over about 20 degrees a frame (25.6, 113.7, 45.5 there) were the ones that showed as brightness flips |
 | Motion gate fails on dialogue beats | a static two-shot moves almost nothing: subject motion needs about a tenth of the frame moving 3 px a frame at 180 x 320 | slow arcs round the speakers (about 0.5 to 1 degree a frame), extras walking behind them, low travel past near objects between beats |
 
+## Puri short (2026-11-17)
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| Roofs "blink" in aerials (user: "light is blinking on the buildings"), `blink_scan` reads 0 | 4,700 houses whose cornice slab top sat exactly in the roof plane: z-fighting that flips per frame in small patches, too small to move the frame mean | no coplanar faces (ring cornice, add-ons sunk 0.1-0.3 m); `tools/flicker_map.py FRAMES a b map.jpg` shows where |
+| Trees white and bare from the air (user: "trees are looking white") | Decimate at 5-12 % on BlenderKit trees shredded the alpha leaf cards; the bark twigs and torn card edges read pale | `world_kit.leaf_lod`: decimate bark only, keep whole leaf clusters (Puri broadleaf near keep 0.34 grow 1.7, far 0.16 / 2.3) + `leaf_tint`; 148 M tree faces became 88 M with full canopies |
+| White rim round every frond and branch against the sky | `haze` reads the mist pass; alpha-hashed leaves average their depth with the far sky, so their edge pixels take near-full haze | `world_kit.haze(..., mist_erode=5)` (Dilate/Erode -5 on the mist before the amount; sky detection keeps the raw mist) |
+| Palm fronds glow pale | soft alpha fringe and Translucency inside the BlenderKit canopy group, lit from behind | `world_kit.crisp_foliage(mat)` (alpha > 0.5, translucency 0) |
+| Whole film orange and crunchy (user: "it looks very warm") | golden sun (1.0/0.80/0.60) at 13-17 deg, AgX Punchy, grade sat 1.28 x post_sat 1.45, warm split tone, sharp 1.0, gain 1.3 - pushed for the scorer's saturation metric | neutral sun, AgX Medium High Contrast, `grade.NATURAL`, stone/ground textures at sat 0.5-0.75; accept the scorer's saturation MISS and say so |
+| User: "not inside the video" after source tags under each line | sources belong on the end card on this channel | `finish_short.py` `"endcard": {"style": "proof"}` with exact-quote cards; full line-by-line sources in YOUTUBE.md |
+| End-card whooshes and slaps cannot be heard | the mix ducks all SFX under every narrated word, and the cards came in during the tag | cards after the tag (card frames 50/60/70 on a 120-frame card), slaps about -3 LU |
+| Three parallel Mac renders slower than one | heavy tree scene x3 = 20 GB swap, CPU 65 % idle | one process over all ranges (9.5 s a 2K frame at 14 samples) |
+| A finished sequence has a few tiny broken frames | killing a resumable render (`use_overwrite` off, placeholders on) leaves <20 KB placeholder files that the resume skips | `find frames -size -20k` and move them aside before resuming |
+
 ## When a problem is not here
 
 1. Run `scripts/selftest.py`. A failure names the area.
@@ -141,3 +155,10 @@ Three sources, marked on each row:
 3. Search the segment file for that part of the tutorial (`video-analysis/segments/`): each has its own pitfall
    list with times.
 4. Add the answer to this file.
+
+## A character that must NOT appear in reflections (ghost twist, "आख़िरी ट्रेन" 2026-11-20)
+Tested in Blender 5.2: Cycles: `ob.visible_glossy = False` on the character (and its clothes/hair) - wet floor shows everyone
+else. EEVEE: screen-trace reflections alone reflect EVERYTHING on screen (no per-object exclusion); a Plane light probe alone
+gave no reflection in a background render; screen-trace (`sc.eevee.ray_tracing_method = "SCREEN"`) PLUS a Plane light probe
+over the floor PLUS `ob.hide_probe_plane = True` on the character = the floor reflects the others and not him.
+Test file: ~/aakhri-train-film/blender/tests/refl_test3.py. Set both flags on every mesh of the character.

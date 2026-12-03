@@ -13,3 +13,5 @@ Before building or rendering any short, design a story-built cast, show the shee
 First sheet feedback (2026-11-05): "their neck is not connected". Zoom into every head and neck at 1:1 before showing a sheet; neck and collar are now drawn inside head() in royals.ts.
 
 Approved 2026-11-05: the bold vector royal cast ("yes looks good") is the house style for shorts. Assets: cartoon-3d-short/templates/characters/royal_cast.ts + sheets; retention-story-short/references/approved_cast/. The earlier ToonStudio maharaja_jaipur was rejected and deleted.
+
+Update 2026-11-17: the Ramu Kaka ToonStudio look is now the approved default for shorts casts; see [[shorts-ramu-look-colourful]].

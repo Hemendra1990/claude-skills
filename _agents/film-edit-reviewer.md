@@ -1,6 +1,7 @@
 ---
 name: film-edit-reviewer
 description: Stage 10 reviewer. Watches the whole draft as a first-time viewer.
+tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

@@ -1,0 +1,8 @@
+{
+ "NARRATOR": {"profile": "6c838cac", "seed": 512, "speed": 0.85,
+              "moods": {"slow": {"speed": 0.8, "squeeze": 0}}},
+ "MEERA": {"profile": "dd521a36", "seed": 512, "speed": 1.0,
+           "moods": {"angry": {"profile": "0a0b5bd5", "position_temperature": 8},
+                     "whisper": {"whisper": true},
+                     "slow": {"speed": 0.88, "squeeze": 0}}}
+}

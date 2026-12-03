@@ -1,6 +1,7 @@
 ---
 name: film-final-reviewer
 description: Stage 11 reviewer. Last independent check before delivery.
+tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 

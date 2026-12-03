@@ -22,6 +22,12 @@ MV = os.path.expanduser("~/.claude/skills/retention-story-short/scripts/make_voi
 spec = importlib.util.spec_from_file_location("make_voice", MV); mv = importlib.util.module_from_spec(spec); spec.loader.exec_module(mv)
 SR = mv.SR
 GAP_SAME, GAP_TURN, GAP_AFTER_ACTION = 0.12, 0.2, 0.08
+_spec_el = importlib.util.spec_from_file_location("eleven_tts", os.path.join(os.path.dirname(os.path.abspath(__file__)), "eleven_tts.py"))
+eleven = importlib.util.module_from_spec(_spec_el); _spec_el.loader.exec_module(eleven)
+# Voice engines (user rule 2026-11-20: every new video asks ElevenLabs or VoiceStudio):
+#   VoiceStudio  cast entry {"profile": "<id>", "speed", "seed", "moods": {...}}             (default)
+#   ElevenLabs   cast entry {"engine": "elevenlabs", "voice_id": "<id>", "seed", "tempo": 1.0, "stability": 0.5,
+#                            "moods": {"angry": {"stability": 0.3}}}  - moods become v4 audio tags ([angry], [whispers] ...)
 LANG = {"hi": "large-v3-turbo", "en": "small"}
 
 def norm(t, lang):
@@ -47,9 +53,12 @@ def parse(path):
         k += 1; items.append({"id": f"s{scene}_{k}", "type": "line", "scene": scene, "role": m.group(1), "mood": m.group(2) or "", "text": text.strip(), "say": (say or text).strip()})
     return items, scenes
 
-def gen(text, profile, speed, seed, out, lang):
-    code = subprocess.run(["curl", "-s", "-m", "1200", "-X", "POST", "localhost:3900/generate", "-F", f"text={text}", "-F", f"language={lang}", "-F", f"profile_id={profile}", "-F", f"seed={seed}",
-                           "-F", "num_step=32", "-F", f"speed={speed}", "-o", out, "-w", "%{http_code}"], capture_output=True, text=True).stdout
+def gen(text, profile, speed, seed, out, lang, extra=None):
+    # engine=omnivoice on every call: the app's ACTIVE engine can be MLX-Audio/Kokoro (found 2026-11-20), which silently ignores
+    # clone profiles and returns a generic voice with HTTP 200
+    ex = [x for k, v in (extra or {}).items() for x in ("-F", f"{k}={v}")]
+    code = subprocess.run(["curl", "-s", "-m", "1200", "-X", "POST", "localhost:3900/generate", "-F", "engine=omnivoice", "-F", f"text={text}", "-F", f"language={lang}", "-F", f"profile_id={profile}", "-F", f"seed={seed}",
+                           "-F", "num_step=32", "-F", f"speed={speed}", *ex, "-o", out, "-w", "%{http_code}"], capture_output=True, text=True).stdout
     if code != "200": sys.exit(f"VoiceStudio /generate failed: HTTP {code} (curl localhost:3900/health)")
 
 def asr(files, lang):
@@ -68,8 +77,35 @@ def f0_of(x):
     y = librosa.resample(x.astype(np.float32), orig_sr=SR, target_sr=16000); p, v, _ = librosa.pyin(y, fmin=65, fmax=520, sr=16000, frame_length=1024)
     q = p[~np.isnan(p)]; return float(np.median(q)) if len(q) else 0.0
 
+def whisperize(x, sr=SR, seed=7):
+    """same voice, whispered: keep each frame's spectral envelope (cepstral smoothing keeps the formants, so Hindi ASR still
+    reads the words) and replace the voiced excitation with noise. Measured 2026-11-20: voicing 0.68 -> 0.00, ASR exact."""
+    n, hop = 2048, 512; win = np.hanning(n); rng = np.random.default_rng(seed); lift = int(34 * sr / 24000)
+    pad = np.concatenate([np.zeros(n), x, np.zeros(n)]); out = np.zeros(len(pad) + n); nm = np.zeros_like(out)
+    for i in range(0, len(pad) - n, hop):
+        F = np.fft.rfft(pad[i:i + n] * win); mag = np.abs(F) + 1e-9
+        c = np.fft.irfft(np.log(mag)); c[lift:-lift] = 0; env = np.exp(np.fft.rfft(c).real)
+        nz = np.fft.rfft(rng.standard_normal(n) * win); Y = env * nz / (np.abs(nz) + 1e-9) * np.sqrt(np.mean(mag ** 2) / np.mean(env ** 2))
+        out[i:i + n] += np.fft.irfft(Y) * win; nm[i:i + n] += win ** 2
+    y = (out / np.maximum(nm, 1e-6))[n:n + len(x)]
+    Yf = np.fft.rfft(y); f = np.fft.rfftfreq(len(y), 1 / sr); Yf *= np.clip((f - 150) / 250, 0, 1) * (1 + 0.6 * np.exp(-((f - 4000) / 2000) ** 2))
+    y = np.fft.irfft(Yf, len(y)); return y * (np.sqrt(np.mean(x ** 2)) / (np.sqrt(np.mean(y ** 2)) + 1e-9)) * 0.8
+
+def voice_for(c, mood):
+    """cast entry + "(mood)" from the script -> (profile, speed, extra form fields, whisper?, squeeze or None).
+    cast.json may give a role "moods": {"angry": {"profile": "<angry clone>", "position_temperature": 8}, "whisper": {"whisper": true},
+    "slow": {"speed": 0.85, "squeeze": 0}} ; several moods can be combined: "ROLE (angry, slow): ..." """
+    prof, speed, extra, wh, squeeze = c.get("profile"), c.get("speed", 1.0), {}, False, c.get("squeeze", 0.12)
+    for m in [x.strip().lower() for x in (mood or "").split(",") if x.strip()]:
+        d = c.get("moods", {}).get(m, {"whisper": True} if m == "whisper" else {})
+        prof = d.get("profile", prof); speed = d.get("speed", speed); wh = wh or bool(d.get("whisper")); squeeze = d.get("squeeze", squeeze)
+        extra.update({k: v for k, v in d.items() if k not in ("profile", "speed", "whisper", "squeeze")})
+    return prof, speed, extra, wh, squeeze
+
+TAG = re.compile(r"\[[^\]]*\]")   # [laughter] [sigh] [pause 700ms] ... are voice directions, never captions
+
 def phrases(text, n=6):
-    w = text.split(); out, cur = [], []
+    w = TAG.sub("", text).split(); out, cur = [], []
     for x in w:
         cur.append(x)
         if len(cur) >= n or (len(cur) >= 3 and re.search(r"[!?।,…]$|\.\.\.$", x)): out.append(" ".join(cur)); cur = []
@@ -93,8 +129,22 @@ def main():
     for attempt in range(a.tries):
         if not todo: break
         for it in todo:
-            c = cast[it["role"]]; gen(it["say"], c["profile"], c.get("speed", 1.0), seeds[it["i"]], raw(it), a.lang)
-            mv.save(sq(it), mv.squeeze_gaps(mv.load(raw(it)), c.get("squeeze", 0.12)))
+            c = cast[it["role"]]; prof, spd, extra, wh, squeeze = voice_for(c, it["mood"])
+            if c.get("engine") == "elevenlabs":
+                same = [x for x in lines if x["role"] == it["role"]]; k = same.index(it)
+                st = extra.get("stability", c.get("stability"))
+                eleven.gen(it["say"], extra.get("voice_id", c["voice_id"]), raw(it), lang=a.lang, mood=it["mood"], seed=seeds[it["i"]],
+                           prev_text=same[k - 1]["say"] if k > 0 else None, next_text=same[k + 1]["say"] if k + 1 < len(same) else None, stability=st)
+                tp = extra.get("tempo", c.get("tempo", 1.0))
+                if abs(tp - 1.0) > 1e-3:
+                    tmp = raw(it).replace(".wav", "_t.wav"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw(it), "-af", f"atempo={tp}", tmp], check=True); os.replace(tmp, raw(it))
+                wh = bool(extra.get("whisper") and extra.get("dsp_whisper"))       # ElevenLabs whispers natively via [whispers]
+            else:
+                gen(it["say"], prof, spd, seeds[it["i"]], raw(it), a.lang, extra)
+            y0 = mv.load(raw(it))
+            if wh: y0 = whisperize(y0); mv.save(raw(it), y0)
+            # a scripted [pause] or a mood with squeeze 0 keeps its silences; otherwise long gaps are squeezed
+            mv.save(sq(it), y0 if ("[pause" in it["say"] or not squeeze) else mv.squeeze_gaps(y0, squeeze))
         heard = asr([sq(it) for it in todo], a.lang); bad = []
         for it in todo:
             sc = match(it["text"], heard.get(sq(it), ""), a.lang); need = 0.6 if len(it["text"].split()) <= 3 else 0.8; score[it["i"]] = sc
@@ -105,16 +155,18 @@ def main():
     if todo: report.append("CHECK BY EAR (below the word match after retries): " + ", ".join(f"{it['i']} {it['id']}" for it in todo))
     ys = {}
     for it in lines:
-        if not os.path.exists(sq(it)): mv.save(sq(it), mv.squeeze_gaps(mv.load(raw(it)), cast[it["role"]].get("squeeze", 0.12)))
+        if not os.path.exists(sq(it)):
+            _, _, _, _, sqz = voice_for(cast[it["role"]], it["mood"]); y0 = mv.load(raw(it))
+            mv.save(sq(it), y0 if ("[pause" in it["say"] or not sqz) else mv.squeeze_gaps(y0, sqz))
         y = mv.load(sq(it))
         if a.tempo != 1.0:
             tp = sq(it).replace("_sq.wav", "_tp.wav"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", sq(it), "-af", f"atempo={a.tempo}", tp], check=True); y = mv.load(tp)
         L = mv.lufs(y); rms = 20 * np.log10(np.sqrt(np.mean(y ** 2)) + 1e-9)
         g = (-20.0 - L) if np.isfinite(L) and L > -50 else (-23.0 - rms); ys[it["i"]] = y * 10 ** (g / 20) * 10 ** (cast[it["role"]].get("gain", 0) / 20); it["hz"] = round(f0_of(y))
     for role in sorted({it["role"] for it in lines}):
-        hz = [it["hz"] for it in lines if it["role"] == role and it["hz"] > 0]; med = float(np.median(hz)) if hz else 1
+        hz = [it["hz"] for it in lines if it["role"] == role and it["hz"] > 0 and not it["mood"]]; med = float(np.median(hz)) if hz else 1
         for it in lines:
-            if it["role"] == role and it["hz"] > 0 and abs(12 * np.log2(it["hz"] / med)) > 3: report.append(f"PITCH {it['i']:03d} {it['id']} {role}: {it['hz']} Hz against {med:.0f} -> re-roll with --only {it['i']}")
+            if it["role"] == role and it["hz"] > 0 and not it["mood"] and abs(12 * np.log2(it["hz"] / med)) > 3: report.append(f"PITCH {it['i']:03d} {it['id']} {role}: {it['hz']} Hz against {med:.0f} -> re-roll with --only {it['i']}")
     # the timeline
     t, prev, parts = 0.0, None, []
     for it in items:

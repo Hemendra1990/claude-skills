@@ -1,0 +1,63 @@
+{
+ "root": ".",
+ "width": 540,
+ "height": 960,
+ "fps": 30,
+ "frames": [
+  "frames/draft/%04d.jpg"
+ ],
+ "frame_offset": 0,
+ "last_render": 1641,
+ "total": 1686,
+ "words": "voice/words_finish.json",
+ "mix": "audio/mix.wav",
+ "fix": {
+  "1.3": "1.3",
+  "kilometers": "kilometres"
+ },
+ "grade": "natural",
+ "card_live_bg": true,
+ "card_dim": 0.8,
+ "dissolves": [],
+ "labels": [
+  {
+   "text": "2024",
+   "from": 760,
+   "to": 795,
+   "y": 0.075
+  },
+  {
+   "text": "JANUARY 2026",
+   "from": 1030,
+   "to": 1107,
+   "y": 0.075
+  },
+  {
+   "text": "THIS WEEK",
+   "from": 1186,
+   "to": 1272,
+   "y": 0.075
+  }
+ ],
+ "endcard": {
+  "style": "proof",
+  "photo": "endcard/island_anim.png",
+  "photo_caption": "Sagar Island (3D illustration)",
+  "credit": "Illustration: Whyalaya 3D. Sources in description.",
+  "headlines": [
+   [
+    "About 1.3 crore pilgrims reached Sagar Island for Gangasagar Mela 2026.",
+    "Govt of West Bengal estimate, Jan 2026"
+   ],
+   [
+    "Railways approves survey for 34 km Kakdwip-Gangasagar line with a 4.5 km bridge.",
+    "Indian Railways, 29 Nov 2026"
+   ]
+  ],
+  "title": "TRUE STORY",
+  "dy": 260
+ },
+ "out": "anim_draft_540.mp4",
+ "share": "anim_draft_540_share.mp4",
+ "check": "anim_draft_check.mp4"
+}

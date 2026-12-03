@@ -33,7 +33,10 @@ sampling, dominated on the Mac, so a quarter-size draft was no faster there.
 4. **Set** with the look in from the start: `world_kit.ground`, `photo` materials on every big surface (world
    projection, so scaled copies do not streak), `hdri_world` + a sun lamp, `haze` with the colour sampled from
    the sky's horizon row, bunting and `wave_flag` on anything that should move in the wind. Check `--preview`
-   stills from the air and from eye level before any animation.
+   stills from the air and from eye level before any animation. Daylight stays near-neutral (sun about
+   1.0/0.94/0.86 at 28-48 deg, AgX Medium High Contrast); trees through `leaf_lod`/`leaf_tint`, palms through
+   `crisp_foliage`, and `haze(..., mist_erode=5)` wherever foliage meets the sky. Check foliage at full size from
+   the highest aerial (Puri: white twigs and white frond rims were missed at preview size).
 5. **One continuous camera**: `world_kit.camera_path(KEYS)`. Then, before any render:
    `camera_report` (sky runs and whips), `clear_camera_path` (fly-throughs), `aerial_clip` for high frames.
    On Lingaraj, `camera_report` found all three whips that remained as brightness flips (25.6, 113.7 and
@@ -50,6 +53,8 @@ sampling, dominated on the Mac, so a quarter-size draft was no faster there.
 10. **Blink scan on the raw frames** (`tools/blink_scan.py FRAMES`, about 8 s): any alternating run is a fault
     to fix before the finish. The score and motion gates cannot see it.
 11. **Finish**: `tools/finish_short.py finish.json` (grade, captions, real-photo end card, mix, 720p share copy).
+    Realistic shorts: `"grade": "natural"` and no `post_sat`. Sources only on the end card, `"style": "proof"`, with
+    the quote cards (and their SFX in the mix) after the narrated tag; never citation tags inside the film.
     `--upto 300` for a quick check and `--card-only` to look at the card.
 12. **Gates and full-size check**: `score_short.py` (target ≥ 22/24), `motion_check.py`, one frame per beat at full
     size plus 0-2 s, then deliver.
@@ -59,3 +64,5 @@ sampling, dominated on the Mac, so a quarter-size draft was no faster there.
 `examples/lingaraj/` is the build as delivered, kept as a worked example. Paths in it are hard-coded to
 `~/lingaraj-short`, so copy and adapt; the generic parts are already in `scripts/world_kit.py` and
 `scripts/tools/`. See `examples/lingaraj/README.md` for what each file does and the commands in order.
+`examples/puri_jagannath/` (2026-11-17) adds a Meshy temple with a plaster shell, a surf sea, an instanced town,
+dhoti-kurta crowds and the natural look; its README lists each user complaint with the cause and fix.

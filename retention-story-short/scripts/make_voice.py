@@ -30,7 +30,9 @@ def save(path, x):
 
 
 def generate(text, profile, speed, seed, out):
-    cmd = ["curl", "-s", "-m", "1200", "-X", "POST", "localhost:3900/generate", "-F", f"text={text}", "-F", "language=en",
+    # engine=omnivoice: the app's ACTIVE engine can be MLX-Audio/Kokoro (seen 2026-11-20), which ignores clone profiles and
+    # still answers HTTP 200 with a generic voice
+    cmd = ["curl", "-s", "-m", "1200", "-X", "POST", "localhost:3900/generate", "-F", "engine=omnivoice", "-F", f"text={text}", "-F", "language=en",
            "-F", f"profile_id={profile}", "-F", f"seed={seed}", "-F", "num_step=32", "-F", f"speed={speed}", "-o", out, "-w", "%{http_code}"]
     code = subprocess.run(cmd, capture_output=True, text=True).stdout
     if code != "200":

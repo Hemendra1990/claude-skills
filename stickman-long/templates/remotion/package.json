@@ -1,0 +1,22 @@
+{
+  "name": "stickman-long",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Stickman long-form videos: Flow stills -> depth layers -> 2.5D parallax + SVG stickman rig (Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "tsc": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/renderer": "4.0.540",
+    "remotion": "4.0.540",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.8.3"
+  }
+}

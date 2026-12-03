@@ -5,6 +5,8 @@ description: Make high-retention vertical story shorts engineered from a measure
 
 # Retention story short
 
+> **Render output location (user rule 2026-12-01, date-wise):** every rendered file of a video made with this skill goes to `/Volumes/Learning/KevitChannel2DAnimation/Videos/<Shorts|Long>/<YYYY-MM-DD>/<slug>/` (`Shorts`; the date is the day the video is started, e.g. `Videos/Shorts/2026-12-01/moscow-church-pool/`). Inside it: `final/` (2K/1080p masters + phone/share copies), `thumb/` (thumbnails), `docs/` (YOUTUBE.md, SCRIPT.md, REPORT.md, CREDITS.md, cue sheet, scene graph), `drafts/` (540p drafts, previews, test encodes), `frames/` (PNG/frame sequences, stills, gate packs). This overrides any `out/`, `~/<slug>-short/out`, `renders/`, `stills/` or `frames/` path written elsewhere in this skill or its scripts (pass the Videos path as the output argument; Colab pulls land there too). The project folder keeps only sources (scripts, voice takes, audio stems, code, .blend, GLBs) and never renders. Never put renders on the system disk or the home folder. After delivery: copy the docs into `docs/`, then ask before deleting `drafts/`, `frames/` and any render left in the project folder; keep `final/`, `thumb/` and `docs/`.
+
 This skill decides what to make and checks that it worked. `cartoon-3d-short` still does the building: fact-checking, voice generation, world, characters, render, QA.
 Read that skill too and follow its pipeline, except where this file overrides it.
 
@@ -28,6 +30,11 @@ The user reviewed the langur short against a new reference short and asked for a
 - **Real-reference ending:** the last 2.6 s show "TRUE STORY", a freely licensed real photo with credit, and one or two real headlines as typed text.
 Earlier text below still applies where it does not contradict these five.
 
+## Retention levers checklist (user rule 2026-11-26, read before every script)
+Average % viewed fell from ~70 % to 45-50 %. Every script now passes `references/retention_levers.md` before voice:
+open loop by line 2, stakes by ~10 s, no background lines 3-20 s, a turn every 8-10 s, payoff in the last third, kicker,
+a comment trigger (fair two-sided question + pinned comment), 40-50 s target, pattern interrupt every 2-4 s in the edit.
+
 ## How the audience is held
 
 Twenty videos, 175M views in three weeks from a 142K-subscriber channel. Production metrics barely vary between its hits and misses, so production is the entry ticket, and the story decides the outcome.
@@ -46,13 +53,19 @@ Evidence and limits: `references/STUDY.md`. Read it when a decision depends on h
 Run the tools with the analysis environment. First use only: `scripts/setup.sh`.
 `PY=~/.cache/retention-short-venv/bin/python`
 
+**Pipeline: ask first, every video (user rule 2026-11-24).** "Katoon Original (Recommended) or Old pipeline?" in the same first
+question call; Original = follow `~/.claude/skills/_katoon_original/ORIGINAL.md` on top of this skill (it replaces the
+reference-measured ink, captions and scorer bands with ours and adds the mute test). Details in cartoon-3d-short Step 0.
+
+**Voice engine: ask first (user rule 2026-11-20).** In the same first reply to a new video, ask which voice engine to use: **ElevenLabs** (user's Starter plan, ~36k credits a month: check `python3 ~/.claude/skills/cartoon-3d-film/scripts/eleven_tts.py credits` first; library storytellers incl. Hindi; model `eleven_v4` with audio tags `[whispers]` `[laughs]` `[angry]`; key in the cartoon project's `.env`, never in code or chat; pick voices by ear with `cartoon-3d-film/scripts/eleven_audition.py`; record with `film_voice.py` using cast entries `{"engine": "elevenlabs", "voice_id": ...}`; a full 8-minute Hindi script is roughly 8-10k credits a pass) or **VoiceStudio** (local and free, locked clone profiles; every call must send `engine=omnivoice`). Tone guide for both: `stickman-long/references/voice_tones.md`.
+
 **Blender host: ask first (user rule 2026-11-13).** In the first reply to a new short request, before any Blender work, ask one question: run Blender on Google Colab (L4 GPU, skill `colab-blender`) or on this Mac. Combine it with any other opening question and skip it when the request already says. On Colab, follow `colab-blender` (`cb.py up`, push, run, pull, `down`).
 
 1. **Topic** (`cartoon-3d-short` step 0 trend research, then step 1 facts). Format (user rule 2026-11-13): "Why [surprising true story]", an India topic whenever one fits. Search YouTube for the candidate itself before choosing: famous twists are heavily cloned and some are legends (the Everest "added two feet" story: the published 29,002 ft was a mean of values spread over 36 ft, so "exactly 29,000" is folklore). Choose a story with a person doing something for a hidden reason. If the topic only offers an explanation, invent an everyman who gets hurt or wins because of it, and keep the mechanism true. See `references/script_craft.md`. To see which stories over-performed in the niche, rank channels' Shorts tabs by multiple of each channel's own median, not raw views: `uvx yt-dlp --js-runtimes node --flat-playlist -J --playlist-end 60 URL/shorts > ch.json`, then `python3 scripts/outlier_swipe.py ch1.json ch2.json --min 2`.
 2. **Write the hook first.** Draft five. Pick the one that makes a stranger ask "wait, why?" and that fills the first frame with one literal image. If none does, change the topic; a weak hook cannot be fixed downstream.
 3. **Write the script** using the beat plan below, reading `references/script_craft.md` first.
 4. **Lint:** `$PY scripts/lint_script.py voice.txt`. Fix every HARD failure. Then judge the two things the linter cannot: is the hook surprising, and does the last line pay off the setup?
-5. **Cast: stop and show the user. This is the one approval gate, and it is not optional.** Read `references/character_design.md`. Design a cast for this story, render the three sheets it describes, review them at full size, open them for the user, and wait for a clear yes. In the same message ask the voice pace (default or 1999 style, see Narrator) unless the user already said. Change what they ask and show again. Do not stage shots, build the final world or render the video until they approve. Everything else in this skill runs without approval, this does not.
+5. **Cast: stop and show the user. This is the one approval gate, and it is not optional.** Read `references/character_design.md`. Design a cast for this story, render the three sheets it describes, review them at full size, open them for the user, and wait for a clear yes. In the same message ask the voice pace (1999 style = default, or faster; see Narrator) unless the user already said. Change what they ask and show again. Do not stage shots, build the final world or render the video until they approve. Everything else in this skill runs without approval, this does not.
 6. **Read `references/crisp_look.md` (the current look), `references/lit_world.md` and `references/literal_visuals.md`, then plan the picture** before staging: give every spoken line its own literal, moving picture (see Show every line), one hero object, one continuous camera path, the light plan, the mechanism view, and the crowd for every shot (see Crowded backgrounds). Read `references/visual_sound.md`. Write `shots.md`: a table with time, beat, voice line, picture, how the camera reaches the next beat, light, and sound, plus a list of every join that is not continuous and why.
 7. **Voice:** see Narrator below. Run `scripts/voice_check.py voice_vs/` as well as the word check, and fix every DRIFT line.
 8. **Build** from `templates/crisp_world/` (one connected three.js world with the crisp surface kit, live rigged actors, ornamented cast, word-keyed `dstory.ts`, end card; `templates/lit_world/` is the older base), using `cartoon-3d-short` steps 4-10 for voice, sound and render, the overrides below and the Continuous camera section. Once the cast is approved, render 2K directly with no further approval step.
@@ -134,6 +147,7 @@ These replace base guidance because measurement contradicts it. None conflicts w
 - **Length:** 51-58 s in total, end card included (user rule 2026-11-11); the older default was 50-66 s.
 - **Captions:** on (user decision 2026-11-05). See Captions below.
 - **Music level:** a real tune (melody and bass), about 12 LU under the voice between words (user feedback 2026-11-05, "Add bgm": the earlier reference-level bed at 19 LU under was inaudible on a phone). Per-word ducking keeps every word clear.
+- **Default mix levels (user rule 2026-11-20, "make this sound volume as the default"): the Thanjavur short's mix.** Integrated -14.0 LUFS, true peak -1.2 dBTP, LRA ~2.2 LU; voice over music 12.2 LU integrated (music -10.7 LU re voice between words, -12.5 under words), voice over SFX ~15 LU; every word >= ~6 dB clear in the speech band (> 200 Hz), hook words >= 7.6; 3-4 broadband hook hits in the first 3 s (bell + boom at 0.00 s, drum/bell hits in the voice gaps ~0.9 and ~1.8 s); voice +2.5 dB high shelf at 2.4 kHz; end-card quote-card whoosh+slaps exempt from the duck (+6 to +11 LU over music); no silence below -45 dB. Engine and full numbers: `~/thanjavur-short/audio/thanjavur_audio.py` and `cues.md` (adapted from the Puri engine). Start every new short's mix from that script.
 
 ## Where the reference and standing user rules conflict
 
@@ -156,12 +170,12 @@ An invented everyman suits a story with no real victims. Real events are stricte
 
 Use VoiceStudio profile **"Shorts Narrator Bright Locked (EN)"**, id `ca2b8a4d`. It is our own synthetic voice, made from one of our own generated clips. Never clone the reference narrator. The older "Shorts Narrator (EN)" (`3fd58826`) stays for older films.
 
-**Voice pace: ask the user every short (user rule 2026-11-13).** Unless the request already names it, ask one question with two choices, in the same message as the cast gate (step 5), so it costs no extra round trip:
-- **Default:** `--speed 0.875 --gap 0.035`, about 3.7-4.1 words/s (Howrah, cooker and the overnight shorts).
-- **1999 style** (the Odisha super cyclone short, "make the voice just slower"): `--speed 0.76 --gap 0.04`, about 3.1 words/s. Gap 0.08 at this speed left 0.17 s pauses at line ends, which the scorer counts as gaps. At 3.1 words/s, 190 words already make about 62 s, so write about 175-190 words to stay inside the scorer's 65 s band (the cyclone short ran 80.7 s and missed it).
+**Voice pace: ask the user every short (user rule 2026-11-13, confirmed 2026-11-20 "ask me everytime"); 1999 style is now the DEFAULT option (2026-11-20, "1999 sound speed").** Unless the request already names it, ask one question with the two choices below, 1999 style first and marked default/recommended, in the same message as the cast gate (step 5), so it costs no extra round trip.
+- **1999 style (default)** (the Odisha super cyclone and Thanjavur shorts): `--speed 0.76 --gap 0.04`, about 3.1-3.5 words/s. Gap 0.08 at this speed left 0.17 s pauses at line ends, which the scorer counts as gaps. At ~3.3 words/s, 160 words make about 47 s and 190 words about 62 s, so write about 150-190 words to stay inside the scorer's 65 s band (the cyclone short ran 80.7 s and missed it).
+- **Faster (the other choice):** `--speed 0.875 --gap 0.035`, about 3.7-4.1 words/s (Howrah, cooker and the 2026-11-13 overnight shorts).
 Write the answer at the top of SCRIPT.md and use it in the command below.
 
-Copy `scripts/make_voice.py` and `scripts/voice_check.py` into the short's `voice_vs/` first, then run `$PY make_voice.py voice.txt --profile ca2b8a4d --seed 512 --gap 0.035 --speed 0.875` there (default pace; for 1999 style use `--speed 0.76 --gap 0.04`) (a copy of the base script with tighter gaps). It writes every output beside itself, so running it from the skill folder fills the skill repo with wav files. Aim for 3.7-4.1 words/s; the locked voice reads fast, and above 4.2 w/s it starts dropping words.
+Copy `scripts/make_voice.py` and `scripts/voice_check.py` into the short's `voice_vs/` first, then run `$PY make_voice.py voice.txt --profile ca2b8a4d --seed 512 --gap 0.04 --speed 0.76` there (1999 style, the default answer; the faster pace is `--speed 0.875 --gap 0.035`) (a copy of the base script with tighter gaps). It writes every output beside itself, so running it from the skill folder fills the skill repo with wav files. At the default 0.76 expect ~3.1-3.5 words/s; at 0.875, 3.7-4.1 (above 4.2 w/s the locked voice starts dropping words).
 
 Tested failures, so you do not repeat them:
 - A surprised question line can pitch up a whole speaker (seen: "Wait, a circle?" at 208 Hz against a 131 Hz median). Rewrite it as short statements ("Wait. A circle.") and try four seeds; keep the take within 1 semitone of the median. Spelled-out numbers ("nineteen oh one") score below the ASR threshold because Whisper writes digits: read the transcript before chasing those lines.

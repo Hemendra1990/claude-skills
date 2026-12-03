@@ -29,3 +29,4 @@ Lessons so far:
 - A side location seen in passing (the factories) still needs a full set: a lone building on the endless lawn plane reads as a test scene. Pack a rooftop grid to the frame edge and give the viewer a landmark (here the Taj on the horizon).
 - A camera glide that ends near an actor must not pass through the card (the payoff swoop snapped); approach from the open side.
 Related: [[shorts-first-2-seconds]], [[shorts-format-why-india]], [[howrah-bridge-short]], [[cockatoo-bin-short]].
+- Final length 54.8 s (from the index, 2026-11-24).

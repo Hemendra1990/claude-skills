@@ -1,0 +1,128 @@
+{
+ "cuts": {
+  "low": 2.0,
+  "med": 2.5,
+  "high": 3.3
+ },
+ "frame_change": {
+  "low": 20.361,
+  "med": 23.245,
+  "high": 26.19
+ },
+ "move_pct": {
+  "low": 35.0,
+  "med": 43.35,
+  "high": 47.5
+ },
+ "moves_10s": {
+  "low": 4.04,
+  "med": 5.1,
+  "high": 5.68
+ },
+ "brightness": {
+  "low": 0.517,
+  "med": 0.595,
+  "high": 0.673
+ },
+ "saturation": {
+  "low": 0.416,
+  "med": 0.473,
+  "high": 0.529
+ },
+ "edges": {
+  "low": 0.091,
+  "med": 0.128,
+  "high": 0.152
+ },
+ "dur": {
+  "low": 43.56,
+  "med": 56.5,
+  "high": 69.44
+ },
+ "first_word": {
+  "low": 0.017,
+  "med": 0.02,
+  "high": 0.049
+ },
+ "tail": {
+  "low": 0.007,
+  "med": 0.075,
+  "high": 2.316
+ },
+ "voiced_pct": {
+  "low": 92.1,
+  "med": 94.2,
+  "high": 97.21
+ },
+ "gaps_gt150": {
+  "low": 0.0,
+  "med": 1.0,
+  "high": 2.3
+ },
+ "lufs": {
+  "low": -14.55,
+  "med": -14.0,
+  "high": -13.45
+ },
+ "lra": {
+  "low": 1.495,
+  "med": 1.9,
+  "high": 2.305
+ },
+ "voice_over_bed": {
+  "low": 9.095,
+  "med": 11.35,
+  "high": 13.605
+ },
+ "voice_f0": {
+  "low": 126.72,
+  "med": 138.35,
+  "high": 149.98
+ },
+ "voice_centroid": {
+  "low": 1722.8,
+  "med": 1779.0,
+  "high": 1839.5
+ },
+ "hits_10s": {
+  "low": 3.84,
+  "med": 7.4,
+  "high": 8.84
+ },
+ "hook_hits": {
+  "low": 2.7,
+  "med": 3.0,
+  "high": 4.3
+ },
+ "dip_60": {
+  "low": -0.095,
+  "med": -0.026,
+  "high": 0.012
+ },
+ "detail": {
+  "low": 37.185,
+  "med": 64.778,
+  "high": 73.052
+ },
+ "palette": {
+  "low": 4.114,
+  "med": 4.274,
+  "high": 4.637
+ },
+ "flat_share": {
+  "low": 0.031,
+  "med": 0.052,
+  "high": 0.075
+ },
+ "value_range": {
+  "low": 0.756,
+  "med": 0.821,
+  "high": 0.923
+ },
+ "_meta": {
+  "built": "2026-11-24",
+  "from": "our 8 most-viewed shorts on 2026-11-23: Irula, Howrah, Dharmapada, Lingaraj, Kolkata, Puri, Sanchi, Trincomalee (metrics in katoon_top8_metrics.json)",
+  "band_rule": "band-type checks centred on our median with half-width = max(ours, reference) spread; min/max checks use our 10th/90th percentile",
+  "note": "8 videos only: provisional, rebuild as Original shorts with real retention data arrive"
+ }
+}

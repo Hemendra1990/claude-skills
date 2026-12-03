@@ -1,6 +1,7 @@
 ---
 name: film-voice-reviewer
 description: Stage 8 reviewer. Verifies every line and the vocal variety.
+tools: Read, Bash, Grep, Glob
 maxTurns: 40
 ---
 
