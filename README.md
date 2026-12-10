@@ -90,6 +90,7 @@ GitHub: the sources rebuild them, and the published ones are on the channel. No 
 | `claude-skills` / `machine-move-2026-11-12` | `VoiceStudio-0.5.7-macOS.zip` | `/Applications` (step 7) |
 | `claude-skills` / `skills-assets-2026-12-10` | `directing-stickman-assets.zip`: the 548 MB `assets/` folder of `directing-stickman-videos` | `~/.claude/skills/directing-stickman-videos/` (`install.sh` does it) |
 | `claude-skills` / `pipeline-assets-2026-11-15` | `blender-5.2-user-addons-mpfb.zip`: Blender 5.2 user folder (preferences, the MCP add-on, BlenderKit and MPFB extensions, the MPFB CC0 human assets the realistic shorts read); `remotion-tmp_cmu-mocap-and-sky.zip`: CMU mocap BVH clips and the sky HDRI the Piplantri scripts read | `~/Library/Application Support/Blender/` and `/Volumes/Learning/remotion-tmp/` (step 8) |
+| `elephants-bees` / `assets-2026-12-10` | binary files added 2026-11-15 to 12-10 (models, textures, audio, baked frames, newer story `.blend` sets), about 6 GB | the repository root (`scripts/fetch_assets.sh` does it) |
 | `elephants-bees` / `blender-sources-2026-11-15` | `dharmapada-short_blender-sources.zip` (scene, set, cast, crowd, Poly Haven files, the paid Meshy Konark GLB), `lingaraj-short_blender-sources.zip`, `piplantri-short_blender-sources.zip` | the home folder (`cd ~ && unzip ...`; Lingaraj's scene also reads Piplantri's textures) |
 | `cartoon` / `large-files-2026-11-12` | `utkal_full_village_movie.blend` | the `cartoon` repository root |
 | `newday-kevit-1987` / `assets-2026-11-12` | `jacaranda_tree.bin` | `kevit_1987/assets/polyhaven/models/jacaranda_tree/` |
@@ -131,7 +132,7 @@ git clone https://github.com/Hemendra1990/newday-google-babu.git google_babu
 git clone https://github.com/Hemendra1990/newday-indian-3d-asset-library.git Indian_3D_Asset_Library
 cd ..
 cp elephants-bees/stories/_topic-bank/Katoon_4000_Why_Questions.xlsx .   # the Why-question bank
-cd elephants-bees && npm install && cd ..
+cd elephants-bees && npm install && bash scripts/fetch_assets.sh && cd ..   # assets come from a release, about 6 GB
 mkdir -p /Volumes/Learning/remotion-tmp          # render scratch space the scripts expect
 # remotion-pub is only symlinks into elephants-bees/public (scripts/night-bundle.mjs bundles from it):
 mkdir -p /Volumes/Learning/remotion-pub && for f in "$PWD"/elephants-bees/public/*; do ln -sfn "$f" /Volumes/Learning/remotion-pub/; done
