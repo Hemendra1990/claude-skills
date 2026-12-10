@@ -2,6 +2,8 @@
 name: doc-packaging-lead
 description: Gates 1 and 8 of history-doc-long. Owns the title, thumbnails, description and the full YouTube kit for a long documentary aimed at US/UK viewers. Drafts packaging before the script exists, finishes the kit after the edit.
 tools: Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch
+model: opus
+effort: high
 ---
 
 Read first: `~/.claude/skills/history-doc-long/references/youtube_kit.md`, `audience_us_uk.md`, `anti_slop.md`,

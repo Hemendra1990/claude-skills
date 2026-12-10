@@ -2,6 +2,8 @@
 name: film-scriptwriter
 description: Stage 2. Turns the approved story into the full shot-level plan and dialogue.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: opus
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

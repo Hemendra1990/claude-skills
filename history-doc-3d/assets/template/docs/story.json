@@ -1,0 +1,98 @@
+{
+ "title": "ଡେମୋ: ଟେମ୍ପଲେଟ୍ ପରୀକ୍ଷା",
+ "lang": "or",
+ "tags": {
+  "dramatized": "ନାଟ୍ୟ ରୂପାନ୍ତର",
+  "reconstruction": "ପୁନଃନିର୍ମାଣ"
+ },
+ "cast": {
+  "narrator": {
+   "voice": "narrator"
+  },
+  "aja": {
+   "name": "ଅଜା",
+   "color": "#8A3B22",
+   "look": "aja",
+   "voice": "aja",
+   "present": true
+  },
+  "mili": {
+   "name": "ମିଲି",
+   "color": "#D2453C",
+   "look": "mili",
+   "voice": "mili",
+   "present": true
+  }
+ },
+ "pronounce": {},
+ "watch": [
+  {
+   "say": "ଅଜା",
+   "reject": [
+    "ଆଜା"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S001",
+   "kind": "card",
+   "chapter": "ପରୀକ୍ଷା",
+   "card": "ଭାଗ ୧",
+   "title": "ସୁନା ଝାଡ଼ୁ",
+   "dur": 3.0,
+   "amb": "temple_crowd",
+   "shots": [
+    {
+     "set": "puri_danda",
+     "see": "Grand road at the three raths, the crowd cheering",
+     "action": "crowd raises arms, petals fall"
+    }
+   ],
+   "music": "crisis_theme"
+  },
+  {
+   "id": "S002",
+   "kind": "dialogue",
+   "who": "mili",
+   "text": "ଅଜା, ରାଜା ବି ଝାଡ଼ୁ ମାରନ୍ତି?",
+   "mood": "amazed",
+   "shots": [
+    {
+     "set": "veranda_today",
+     "see": "Mili asks Aja on the veranda",
+     "action": "Mili points and asks; Aja turns to her"
+    }
+   ]
+  },
+  {
+   "id": "S003",
+   "kind": "dialogue",
+   "who": "aja",
+   "text": "ହଁ ମା, ଜଗନ୍ନାଥଙ୍କ ଆଗରେ ରାଜା ବି ସେବକ।",
+   "mood": "warm",
+   "shots": [
+    {
+     "set": "veranda_today",
+     "see": "Aja answers, Mili listens",
+     "action": "Aja opens one hand as he explains; Mili looks up at him"
+    }
+   ]
+  },
+  {
+   "id": "S004",
+   "kind": "narration",
+   "text": "ଗଜପତିଙ୍କ ସେନା କଟକରୁ ଦକ୍ଷିଣ ଦିଗକୁ ବାହାରିଲା।",
+   "sfx": [
+    "war_drum@0.5"
+   ],
+   "shots": [
+    {
+     "set": "map3d",
+     "see": "Relief map, the army marching south from Cuttack",
+     "action": "army column with elephants moves along the red route"
+    }
+   ]
+  }
+ ]
+}

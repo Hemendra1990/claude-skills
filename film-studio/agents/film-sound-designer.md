@@ -2,6 +2,8 @@
 name: film-sound-designer
 description: Stage 9. Music, sound effects, ambience and the mix.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+effort: medium
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

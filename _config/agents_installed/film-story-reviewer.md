@@ -3,6 +3,8 @@ name: film-story-reviewer
 description: Stage 1 reviewer. Independently judges packaging, story and retention map.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: opus
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

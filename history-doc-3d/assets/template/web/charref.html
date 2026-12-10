@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#fff"><script type="module">
+// Character sheets from the film rig, whole figures with legs and feet.
+//   ?v=cast                     every character in the timeline's cast      (&ids=gajapati,mili to pick looks)
+//   ?v=one&id=gajapati          one character: 4 views + 4 expressions     (&prop=broom holds the sweeping broom)
+import { draw, CW, CH } from "/src/cast/draw.js";
+import { LOOKS } from "/src/cast/looks.js";
+import { sweep, F } from "/src/cast/poses.js";
+const q = new URLSearchParams(location.search);
+const T = await fetch("/timeline.json", { cache: "no-store" }).then((r) => r.json());
+const cast = q.get("ids") ? q.get("ids").split(",").map((id) => [id, id]) : Object.values(T.cast || {}).filter((c) => c.look).map((c) => [c.look, c.name || c.look]);
+const c = document.createElement("canvas"); document.body.appendChild(c); const g = c.getContext("2d");
+function figure(id, pose, face) {                       // one character on a transparent layer + its drawn bounds
+  if (!LOOKS[id]) throw new Error("no look " + id);
+  const o = document.createElement("canvas"), W = CW + 400, H = CH + 200; o.width = W; o.height = H;   // spare room for long props and tall crowns
+  const x = o.getContext("2d"); x.translate(200, 200); draw(x, LOOKS[id], pose, face, 0.3);
+  const a = x.getImageData(0, 0, W, H).data; let x0 = W, y0 = H, x1 = 0, y1 = 0;
+  for (let j = 0; j < H; j += 2) for (let i = 0; i < W; i += 2) if (a[(j * W + i) * 4 + 3] > 20) { x0 = Math.min(x0, i); x1 = Math.max(x1, i); y0 = Math.min(y0, j); y1 = Math.max(y1, j); }
+  return { img: o, x0, y0, x1, y1 };
+}
+function label(text, x, y, size = 30) { g.fillStyle = "#3a2a22"; g.font = `600 ${size}px "Noto Sans Oriya", "Noto Sans Devanagari", Helvetica`; g.textAlign = "center"; g.fillText(text, x, y); }
+function row(items, top, cellW, h, scale) {             // full bodies standing on one ground line
+  items.forEach(([f, name], i) => {
+    const mid = i * cellW + cellW / 2, ground = top + h - 70, fx = (f.x0 + f.x1) / 2;
+    g.drawImage(f.img, mid - fx * scale, ground - f.y1 * scale, f.img.width * scale, f.img.height * scale);
+    label(name, mid, top + h - 20);
+  });
+}
+const paper = (w, h) => { c.width = w; c.height = h; g.fillStyle = "#FBF7F0"; g.fillRect(0, 0, w, h); };
+if (q.get("v") === "one") {
+  const id = q.get("id") || cast[0][0];
+  paper(2400, 1640);
+  row([[figure(id, {}, F.calm), "3/4 view"], [figure(id, { view: "f" }, F.happy), "front"], [figure(id, { view: "b" }, {}), "back"],
+    q.get("prop") === "broom" ? [figure(id, sweep(0.2), F.calm), "sweeping"] : [figure(id, { armN: [248, 18, "point", 1] }, F.firm), "pointing"]], 40, 600, 1000, 0.82);
+  [["calm", F.calm], ["surprised", F.surprised], ["laugh", F.laugh], ["angry", F.angry]].forEach(([name, face], i) => {
+    const f = figure(id, {}, face), s = 650, cx = (f.x0 + f.x1) / 2;
+    g.drawImage(f.img, cx - s / 2, Math.max(0, f.y0 - 10), s, s, i * 600 + 40, 1060, 520, 520);
+    label(name, i * 600 + 300, 1618);
+  });
+} else {
+  const cols = Math.min(5, cast.length), rows = Math.ceil(cast.length / cols);
+  paper(cols * 480, rows * 710 + 20);
+  for (let k = 0; k < rows; k++) row(cast.slice(k * cols, (k + 1) * cols).map(([id, n]) => [figure(id, {}, F.calm), n]), 10 + k * 710, 480, 700, 0.55);
+}
+window.__done = true;
+</script>

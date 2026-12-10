@@ -1,54 +1,31 @@
-# Our own Claude Code skills (+ the film-studio agents in _agents/). Private repo: Hemendra1990/claude-skills.
-# Every skill folder is whitelisted below. synced/ is the claude.ai account's copy (it re-syncs by itself on a signed-in machine),
-# reverse-engineer-anything comes with the REA plugin, and the two symlinks to ~/.agents/skills stay out: _agent_skills/ holds real copies.
-*
-!.gitignore
-!README.md
-!_agents/
-!_agents/**
-!cartoon-3d-short/
-!cartoon-3d-short/**
-!retention-story-short/
-!retention-story-short/**
-!film-studio/
-!film-studio/**
-!retention-long-video/
-!retention-long-video/**
-!mem-audit/
-!mem-audit/**
-!graphify/
-!graphify/**
-!cartoon-3d-film/
-!cartoon-3d-film/**
-!cartoon-3d-long/
-!cartoon-3d-long/**
-!village-world-3d/
-!village-world-3d/**
-!_claude_ai_skills/
-!_claude_ai_skills/**
-!_memory/
-!_memory/**
-!_config/
-!_config/**
-!_voices/
-!_voices/**
-!colab-blender/
-!colab-blender/**
-!zackd-3d-shorts/
-!zackd-3d-shorts/**
-!synced/
-!synced/**
-!reverse-engineer-anything/
-!reverse-engineer-anything/**
-!_agent_skills/
-!_agent_skills/**
-!_project_skills/
-!_project_skills/**
+# Private repo: Hemendra1990/claude-skills.
+# Everything under ~/.claude/skills is tracked unless listed here, so a new skill cannot be left behind.
+# (Until 2026-12-10 this file was a whitelist, and most new skills were silently never committed.)
+
+.trash/
+
+# Symlinks into ~/.agents/skills. Real copies are in _agent_skills/; install.sh recreates the links.
+/design-taste-frontend
+/find-skills
+/papercraft
+
+# 548 MB, too big for git: shipped as a release asset that install.sh downloads.
+/directing-stickman-videos/assets/
+
+node_modules/
 __pycache__/
 *.pyc
 .DS_Store
 *.bak-*
 *.bak_*
+
+# Keys and tokens never go in.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.textClipping
 
 # Rendered videos are not kept in git (user, 2026-11-15). Videos already tracked stay tracked.
 *.mp4
@@ -56,13 +33,6 @@ __pycache__/
 *.webm
 *.mkv
 *.avi
-!stickman-long/
-!stickman-long/**
-!zelva-shorts-3d/
-!zelva-shorts-3d/**
-!_katoon_original/
-!_katoon_original/**
-!stylised-3d-film/
-!stylised-3d-film/**
-!cartoon-3d-short-v2/
-!cartoon-3d-short-v2/**
+
+# Stray analysis output (a "--json" argument taken as a file name).
+/retention-story-short/scripts/--json

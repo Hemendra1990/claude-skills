@@ -1,0 +1,83 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Film preview</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0807; color: #f4e7d3; font: 14px/1.4 -apple-system, "Segoe UI", sans-serif; }
+  body { display: flex; flex-direction: column; }
+  #stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  #stage canvas { max-width: 100%; max-height: 100%; }
+  #bar { padding: 8px 14px 12px; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; border-top: 1px solid #2a1f18; }
+  button { background: #2a1d14; color: #f4e7d3; border: 1px solid #5a4030; border-radius: 6px; padding: 5px 11px; cursor: pointer; font: inherit; }
+  button:hover { background: #3a281b; }
+  #seek { flex: 1; min-width: 260px; accent-color: #f5731f; }
+  #info { font-variant-numeric: tabular-nums; color: #c9b394; min-width: 190px; }
+  body.render #bar { display: none; }
+</style>
+<div id="stage">Loading sets, characters and voices…</div>
+<div id="bar">
+  <button id="play">▶ Play</button>
+  <button id="prev" title="[">⏮ shot</button>
+  <button id="next" title="]">shot ⏭</button>
+  <input id="seek" type="range" min="0" step="0.05" value="0">
+  <span id="info"></span>
+  <span id="chapters"></span>
+</div>
+<audio id="audio" preload="auto"></audio>
+<script type="module">
+// Live preview (?w=1280&t=30) and the page render.mjs drives (?render=1&w=1920).
+import { loadFilm } from "/src/film.js";
+const q = new URLSearchParams(location.search);
+const render = q.has("render");
+if (render) document.body.classList.add("render");
+const W = +(q.get("w") || 1280), H = Math.round((W * 9) / 16);
+const film = await loadFilm({ width: W, height: H });
+const stage = document.getElementById("stage");
+stage.textContent = "";
+stage.appendChild(film.canvas);
+
+// the first frame of a shot is drawn twice so hand-held props use that shot's facing
+let last = null;
+window.renderAt = (t) => { const id = film.renderAt(t); if (id !== last) { film.renderAt(t); last = id; } return id; };
+window.FILM = { END: film.dur, fps: film.timeline.fps, shots: film.timeline.shots, over: film.timeline.over, audio: film.timeline.audio, lips: film.lips, files: film.files, missing: film.missing };
+if (q.has("qa")) { const { checkFilm } = await import("/src/qa.js"); window.checkFilm = (o) => checkFilm(film, o); }
+if (q.has("judge")) {
+  const { judgeFilm, judgeEveryFrame } = await import("/src/judge.js");
+  window.judgeFilm = (o) => judgeFilm(film, o);
+  window.judgeEveryFrame = (o) => judgeEveryFrame(film, o);
+}
+
+if (!render) {
+  const $ = (id) => document.getElementById(id);
+  const audio = $("audio"), seek = $("seek"), play = $("play"), info = $("info");
+  const shots = film.timeline.shots;
+  audio.src = "/mix.m4a";
+  seek.max = film.dur;
+  let t = +(q.get("t") || 2), playing = false, shownAt = -1;
+  const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  const go = (v) => { t = Math.max(0, Math.min(film.dur - 0.05, v)); audio.currentTime = t; shownAt = -1; };
+  const toggle = () => { playing = !playing; if (playing) { audio.currentTime = t; audio.play(); } else audio.pause(); play.textContent = playing ? "⏸ Pause" : "▶ Play"; };
+  const index = () => Math.max(0, shots.findIndex((s) => t < s.t1));
+  const step = (d) => go(shots[Math.max(0, Math.min(shots.length - 1, index() + d))].t0 + 0.01);
+  play.onclick = toggle; stage.onclick = toggle;
+  $("prev").onclick = () => step(-1); $("next").onclick = () => step(1);
+  seek.oninput = () => go(+seek.value);
+  audio.onended = () => playing && toggle();
+  film.timeline.chapters.forEach((ch, i) => { const b = document.createElement("button"); b.textContent = i ? `Part ${i}` : "Start"; b.title = ch.title; b.onclick = () => go(ch.t + 0.01); $("chapters").appendChild(b); });
+  addEventListener("keydown", (e) => {
+    if (e.code === "Space") { e.preventDefault(); toggle(); }
+    else if (e.key === "ArrowLeft") go(t - 5); else if (e.key === "ArrowRight") go(t + 5);
+    else if (e.key === "[") step(-1); else if (e.key === "]") step(1);
+  });
+  const loop = () => {
+    if (playing) t = audio.currentTime;
+    if (t !== shownAt) {
+      const id = window.renderAt(Math.min(t, film.dur - 0.05)); shownAt = t;
+      if (document.activeElement !== seek || playing) seek.value = t;
+      info.textContent = `${clock(t)} / ${clock(film.dur)}  ·  ${id}`;
+    }
+    requestAnimationFrame(loop);
+  };
+  go(t); loop();
+}
+window.__done = true;
+</script>

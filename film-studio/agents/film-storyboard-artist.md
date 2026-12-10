@@ -2,6 +2,8 @@
 name: film-storyboard-artist
 description: Stage 4. Boards every shot for staging, framing and screen direction.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

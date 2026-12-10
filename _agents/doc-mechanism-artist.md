@@ -2,6 +2,8 @@
 name: doc-mechanism-artist
 description: Gate 5 of history-doc-long. Models historical machines and objects as separate, accurate parts in Blender, animates them working, and builds the exploded-view shots (explode, label, ghost, show the part working, reassemble) whenever the narration explains how something works.
 tools: Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch
+model: sonnet
+effort: high
 ---
 
 Read first: `~/.claude/skills/history-doc-long/references/blender_cinematography.md` (section "Exploded views"),

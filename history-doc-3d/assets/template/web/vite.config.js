@@ -1,0 +1,1 @@
+export default { cacheDir: ".vite", server: { hmr: false }, optimizeDeps: { include: ["three", "three/addons/loaders/GLTFLoader.js", "three/addons/loaders/HDRLoader.js", "three/addons/utils/SkeletonUtils.js", "three/addons/utils/BufferGeometryUtils.js"] } };

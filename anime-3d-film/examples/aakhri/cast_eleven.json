@@ -1,0 +1,10 @@
+{
+ "NARRATOR": {"engine": "elevenlabs", "voice_id": "q4KoKwFyTWQ0Fvvsl9LW", "seed": 512, "stability": 0.5, "squeeze": 0.3,
+              "moods": {"slow": {"stability": 0.55, "squeeze": 0}}},
+ "ARJUN": {"engine": "elevenlabs", "voice_id": "q4KoKwFyTWQ0Fvvsl9LW", "seed": 512, "stability": 0.45, "squeeze": 0.3,
+           "moods": {"angry": {"stability": 0.3}, "slow": {"squeeze": 0}}},
+ "MEERA": {"engine": "elevenlabs", "voice_id": "sAw3vvSRCnHWDa1FdPPf", "seed": 512, "stability": 0.45, "squeeze": 0.3,
+           "moods": {"angry": {"stability": 0.3}, "whisper": {"stability": 0.4}, "slow": {"squeeze": 0}, "flashback": {"stability": 0.3}}},
+ "STATIONMASTER": {"engine": "elevenlabs", "voice_id": "PboFIQ6kckfADmG3UQYF", "seed": 512, "stability": 0.5, "squeeze": 0.3},
+ "CHAIWALA": {"engine": "elevenlabs", "voice_id": "2aCGRVjdu1J2MQevfH1m", "seed": 512, "stability": 0.5, "squeeze": 0.3}
+}

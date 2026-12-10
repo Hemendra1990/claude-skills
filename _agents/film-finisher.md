@@ -2,6 +2,8 @@
 name: film-finisher
 description: Stage 11. Final 1080p render, deliverables and the YouTube kit.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+effort: medium
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

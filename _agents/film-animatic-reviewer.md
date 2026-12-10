@@ -3,6 +3,8 @@ name: film-animatic-reviewer
 description: Stage 5 reviewer. Watches the animatic as a viewer.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: opus
+effort: medium
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

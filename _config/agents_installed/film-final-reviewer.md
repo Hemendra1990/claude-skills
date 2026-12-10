@@ -3,6 +3,8 @@ name: film-final-reviewer
 description: Stage 11 reviewer. Last independent check before delivery.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: sonnet
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

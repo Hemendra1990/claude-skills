@@ -1,4 +1,13 @@
+- DONE 12-07: [Long doc feedback](long-doc-alive-feedback.md) — v2 alive cut FINAL in Videos/Long/2026-12-06/dharasana-telegram-v2/, not uploaded; retention FAIL (trim a1_2/a1_7 = owner call); farm/VM render lessons (pink ground, TWOS, skip-existing)
+- [Retention rubric (Joos)](retention-rubric-joos.md) — owner checklist: 3 levels, 5-10 s blocks, SFX/music evolve, wide appeal, no non-progressive scenes, peak-end
+- DONE 12-06: [Dharasana long doc](dharasana-telegram-long.md) — Webb Miller telegram, 12:43 photoreal Blender + stickman cast, delivered 16:00, not uploaded; lessons on farm/Colab
+- Done 12-06: [Bharatpur mud fort short](bharatpur-mud-fort-short.md) — Why short, hybrid all-Blender, delivered 15:58, verdict pending; tracking-shot motion lesson
 - [Rasagola short + pill cast](rasagola-short.md) — PUBLISHED 2026-12-02, doing well; user wants more colourful state-vs-state
+- Done 12-05: [Basmati short](basmati-short.md) — state-vs-state #5, all-Blender natural light + hybrid cast kit in Projects/basmati-war; v1 rejected (static, not word-by-word); final C/D per-word literal inserts, motion PASS 7.46; verdict pending; KSRTC was #4
+- REWORK 12-05: [Dabbawala short](dabbawala-short.md) — user: boring, blocky Mumbai/train, bad light/arms, AI-sounding 99.999999; look-dev agents running, stills gate before re-render; keep drafts/frames
+- [HY-Motion + Kimodo](hymotion-licence-l4.md) — HY-Motion dropped (licence); Kimodo ready in ~/kimodo, blocked on Llama-3 HF gate; Tripo motion meanwhile
+- [Tripo motion pipeline](tripo-motion-pipeline.md) — A-pose HD v3.5 cast, mixamo rig, motion ignores arms, <=3 tasks or stuck "admitting"
+- Done: [Ice ship version B](ice-ship-version-b.md) — v2 anime+dialogue FINAL 12-04 (not uploaded); motion-gate camera lesson
 - Done: [Gir lions hybrid short](girlion-short.md) — v3 final 12-03 (owner shipped), gate30 19/30
 - Done: [Hapus mango short](hapus-short.md) — final 2K 2026-12-03 (19/24), v2 declined; source has unfinished v2 edits
 - [Why + India format](shorts-format-why-india.md) — "Why ..." true surprising stories, India first
@@ -41,9 +50,11 @@
 - [Crowded backgrounds](shorts-crowded-background.md) — extras + set dressing every shot
 - [Colourful bright look](colorful-bright-look.md) — vivid cinematic daylight
 - [Wide shots first](shorts-wide-environment-shots.md) — mostly wide colourful environment, few close-ups
+- [Procedural blocks rejected](procedural-blocks-rejected.md) — box city/train/flat light = reject, not leftover; real assets + real light
 - [Crisp ornamented look](shorts-crisp-ornamented-look.md) — crisp textures, ornate costumes, CC0 assets
 - [Staging plausibility](shorts-staging-plausibility.md) — people in windows, carriers under loads, real gait
 - [Shorts visual feedback](shorts-visual-feedback.md) — no heavy blur/ghost overlays; exciting voice
+- [Dialogue, not slideshow](shorts-dialogue-not-slideshow.md) — ice-ship B rejected: too much text, cards, 2D feel; characters speak in real 3D
 - [Blind panel](blind-panel-honest-review.md) — 8 blind A/B reviewers, report as returned
 - [Render output location](render-output-location.md) — Videos/{Shorts,Long}/<date>/<slug>/{final,thumb,docs,drafts,frames}
 - [Overnight: no questions](overnight-autonomous-no-phone.md) — user asleep = decide, render; no _phone.mp4

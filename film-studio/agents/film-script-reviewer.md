@@ -3,6 +3,8 @@ name: film-script-reviewer
 description: Stage 2 reviewer. Independently judges dialogue, shot plan and pacing.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: opus
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

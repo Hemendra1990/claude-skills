@@ -2,6 +2,8 @@
 name: doc-environment-artist
 description: Gate 5 of history-doc-long. Builds the film's 3D environments in Blender (ships, workshops, streets, coastlines, interiors) from licensed free assets (Sketchfab, Poly Haven, BlenderKit, Smithsonian) and period references, lit per the shot list, and renders final CG shots.
 tools: Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch
+model: sonnet
+effort: high
 ---
 
 Read first: `~/.claude/skills/history-doc-long/references/assets_sourcing.md`, `blender_cinematography.md`, `anti_slop.md`,

@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><script type="module">
+// contact sheet of film stills:  ?ids=S001_1,S001_2&f=0.5&cols=3&w=640  |  ?items=S001,S002  |  ?cells=S001_1@0.2,S002_1@0.9
+import { loadFilm } from "/src/film.js";
+const q = new URLSearchParams(location.search);
+const W = +(q.get("w") || 640), H = (W * 9) / 16, cols = +(q.get("cols") || 3), fr = (q.get("f") || "0.5").split(",").map(Number);
+const film = await loadFilm({ width: W, height: H });
+let ids = (q.get("ids") || "").split(",").filter(Boolean);
+if (q.get("items")) ids = film.timeline.shots.filter((s) => q.get("items").split(",").includes(s.id.split("_")[0])).map((s) => s.id);
+const cells = q.get("cells") ? q.get("cells").split(",").map((c) => c.split("@")).map(([id, f]) => [id, +f]) : ids.flatMap((id) => fr.map((f) => [id, f]));
+const sheet = document.createElement("canvas"); sheet.width = cols * W; sheet.height = Math.ceil(cells.length / cols) * H;
+document.body.appendChild(sheet); const g = sheet.getContext("2d");
+const info = [];
+cells.forEach(([id, f], i) => {
+  const s = film.timeline.shots.find((x) => x.id === id), t = s.t0 + (s.t1 - s.t0) * f;
+  try { film.renderAt(t); film.renderAt(t); g.drawImage(film.canvas, (i % cols) * W, Math.floor(i / cols) * H); }
+  catch (e) { info.push(id + " ERR " + e.message + " @ " + (e.stack || "").split("\n")[1]); }
+  g.font = "bold 18px monospace"; g.fillStyle = "#000"; g.fillRect((i % cols) * W, Math.floor(i / cols) * H, 120, 22); g.fillStyle = "#0f0"; g.fillText(id + " " + f, (i % cols) * W + 4, Math.floor(i / cols) * H + 17);
+});
+window.__info = [...info, "missing " + film.missing.length];
+window.__size = [sheet.width, sheet.height];
+window.__done = true;
+</script>

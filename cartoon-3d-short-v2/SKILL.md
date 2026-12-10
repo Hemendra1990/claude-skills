@@ -1,6 +1,6 @@
 ---
 name: cartoon-3d-short-v2
-description: Make a high-energy, high-retention ~55-65 s vertical 3D animated story short (1440x2560 @ 30fps) with an upfront "how do we generate this video?" question (Hybrid colourful state-vs-state genre using every character style, or a single-style short) and a 5-style Character Picker (1. Pixar/Vinyl-Chibi 3D Stickman, 2. Simple/Classic 3D/2D Stickman, 3. Ramu Kaka / ToonStudio Style, 4. Bold Vector 2.5D Card Cast, 5. Hand-Inked Cel or Stylized Period Blender 3D Cast) AND a mandatory anti-still-frame Dynamic Motion Gate (540p draft must PASS motion_check.py before any 2K render). Use whenever the user asks for a new cartoon 3D short and wants to pick the character style, wants the Pixar/vinyl-chibi stickman look, wants to choose among the channel's 5 character styles, wants a state-vs-state "Why are two Indian states fighting over X" short like the rasagola, hapus or Gir lions videos, wants a hybrid of all character types, or invokes /cartoon-3d-short-v2. Does not modify cartoon-3d-short.
+description: Make a high-energy, high-retention vertical story short, first asking which type of video to generate (Hybrid colourful state-vs-state, single-style story, single-style explainer, or Universe 3D world short in the Sonnet Ice video style - original glass creatures, a new maximalist Blender world per sentence, 3D kinetic words, loop ending, 1080x1920). Cartoon types offer a 5-style Character Picker (Pixar/Vinyl-Chibi 3D Stickman, Classic Stickman, Ramu Kaka/ToonStudio, Bold Vector 2.5D Cards, Inked Cel or Period Blender 3D) at 1440x2560. Every type has a motion gate before the final render. Use whenever the user asks for a new cartoon or 3D story short and wants to choose the video type or character style, wants the Pixar/vinyl-chibi stickman look or a hybrid of all character types, a state-vs-state "Why are two Indian states fighting over X" short, a Whyalaya or universe-style short, one "like the ice ship / frozen ponds video", or invokes /cartoon-3d-short-v2. Does not modify cartoon-3d-short.
 ---
 
 # Cartoon 3D Story Short v2 — Multi-Style Cast + Anti-Still-Frame Pipeline (`cartoon-3d-short-v2`)
@@ -15,7 +15,7 @@ This is a standalone upgrade over `cartoon-3d-short` (leaving `cartoon-3d-short`
    - **Hard Pre-2K Motion Gate:** Prove it with a mandatory 540p `motion_check.py` PASS (`<= 45%` low seconds, `mean >= 5.0`) BEFORE rendering 2K.
 3. **Full Katoon Quality & Delivery Standards** — follows `~/.claude/skills/katoon-video-playbook/SKILL.md` (fact-checked primary sources, VoiceStudio/ElevenLabs narration, Thanjavur `-14 LUFS` mix, 8-frame cross-dissolves, real-reference bokeh-blurred `TRUE FACT` EndCard, independent visual gate A–M, `gate30.py >= 25/30`, `YOUTUBE.md`, `REPORT.md`).
 
-> **Rule of precedence:** Read `references/character-styles.md` for the chosen style's exact kit and `references/motion-playbook.md` before staging shots. If the user passes `dont ask question`, default to **Hybrid colourful state-vs-state** when the topic is an Indian state-vs-state / two-sides rivalry (the owner's liked genre, `references/hybrid-colourful-genre.md`), otherwise **Style 1 (Pixar / Vinyl-Chibi 3D Stickman)**, **Old pipeline** (or `Katoon Original` if requested), **VoiceStudio local free (`ca2b8a4d`, speed `0.76`, gap `0.04`)**, and **Mac Three.js/Remotion** unless overridden.
+> **Rule of precedence:** Read `references/character-styles.md` for the chosen style's exact kit and `references/motion-playbook.md` before staging shots. If the user passes `dont ask question`, default to **Hybrid colourful state-vs-state** when the topic is an Indian state-vs-state / two-sides rivalry (the owner's liked genre, `references/hybrid-colourful-genre.md`), otherwise **Style 1 (Pixar / Vinyl-Chibi 3D Stickman)** (the **Universe 3D world** type is never picked silently, only when the request names it), **Old pipeline** (or `Katoon Original` if requested), **VoiceStudio local free (`ca2b8a4d`, speed `0.76`, gap `0.04`)**, and **Mac Three.js/Remotion** unless overridden. (A named Universe request has its own defaults, ElevenLabs Deekshith and This Mac.)
 
 
 > **Proven run + reusable prompt (2026-12-01):** `references/proven-recipe-moscow.md` holds the copy-paste prompt that produced the Moscow church-pool short (24/24 katoon score, motion PASS, all owner beats met) and why each rule exists. When the user asks for "a video at this level", "same quality as the Moscow/church video" or gives no other brief, follow that recipe: peak-moment-first script, scene connection graph, every line shown literally in real 3D (no pictures of the thing), dense national-colour world, swimPose/foam for water, 540p motion gate, `score_short.py --bands katoon` >= 22 (scorer fixes listed there), independent visual gate, 3D-rendered thumbnails (9:16 + 16:9), tags.
@@ -23,15 +23,27 @@ This is a standalone upgrade over `cartoon-3d-short` (leaving `cartoon-3d-short`
 > **Hard-won QA learnings (`rootbridge-short`, 2026-12-01, `gate30 27/30 PASS`, `0` visual blockers):** Read [`references/rootbridge-qa-learnings.md`](references/rootbridge-qa-learnings.md) before writing world/shot code so you pass the independent visual gate on Round 1: full `±1.6 m` tree-footprint `minGroundY` grounding, per-frame dynamic anchoring of moving bridge/cable rods, hiding `worldBgGroup` on elevated dioramas, radial + camera-sightline clearance for map pins vs. trees, single-direction spaced deck walkers, 1:1 crop verification after any character nudge, fast surgical `--frames=f0-f1` shot patching, and text-free hero art + PIL channel typography for 9:16 & 16:9 thumbnails.
 ---
 
-## Step 0: Opening Questions (Ask Once, Bundle Together)
+## Step 0: Opening Questions (Video Type First)
 
-Before researching or building any new short (skip anything the user already answered, or skip all if the user explicitly says `dont ask question`), ask questions 1, 3 and 4 in ONE `AskUserQuestion` call (max 4 questions, max 4 options each; "Other" is added automatically). Only when question 1 picks a single-style option, ask question 2 (plus question 5 if the style is a Blender one) in a short second call:
+Before researching or building any new short (skip anything the user already answered, or skip all if the user explicitly says `dont ask question`), ask in this order with `AskUserQuestion` (max 4 questions, max 4 options each; "Other" is added automatically):
 
-1. **How do we generate this video?** *(REQUIRED, user rule 2026-12-03: "ask us how we want to generate the video". Never silently assume!)*
+- **Call 1: question 1 alone.** Its answer decides everything else.
+- **Call 2: only the follow-ups of the chosen type:**
+
+| Answer to question 1 | Follow-up questions |
+|---|---|
+| Hybrid colourful state-vs-state | 3 pipeline, 4 voice |
+| Single-style story or explainer | 2 character style, 3 pipeline, 4 voice, 5 render host (say it counts only for a Blender style) |
+| Universe 3D world short (Sonnet Ice video style) | U1 voice, U2 render host |
+
+1. **Which type of video should we generate?** *(REQUIRED, user rules 2026-12-03 "ask us how we want to generate the video" and 2026-12-04 "ask which type of video I should be generating during generation". Never silently assume!)* Offer exactly these four options, keeping the bracket text in the labels:
    - **Hybrid colourful state-vs-state (Recommended for India rivalry topics)**: the genre the owner liked (rasagola, hapus, Gir lions). Every channel character style in one ink-outlined three.js world, each style with one story role (pill-card leads + crowds, vinyl-chibi experts, mocap stickman reporters/lawyers, ToonStudio villagers, inked-cel flashback, vector animals). Festive, crowded and feature-rich, with one colour palette per side and a two-language question ending. Recipe, kits, team and gate lessons: [`references/hybrid-colourful-genre.md`](references/hybrid-colourful-genre.md).
-   - **Single-style story short (Moscow recipe)**: one character style for the whole film, peak-moment-first script, scene graph ([`references/proven-recipe-moscow.md`](references/proven-recipe-moscow.md)). Ask question 2 for the style.
-   - **Single-style explainer/mechanism short**: one style plus cutaways, growth/build animation and maps for a "how/why it works" topic. Ask question 2 for the style.
-2. **Character style** *(second call, only for a single-style answer to question 1; Hybrid uses every style, one story role each, so skip it)*:
+   - **Universe 3D world short (Sonnet Ice video style)**: the ice ship Short ("Why America Sold Frozen Ponds to India"). Original glass creatures, a new maximalist Blender world for nearly every sentence, solid 3D words the camera flies through, loop ending, 35-55 s at 1080x1920. The heaviest option: approval of a full pre-production first, several builder agents, about 1.5 h for the final render on this Mac. Recipe: [`references/universe-3d-genre.md`](references/universe-3d-genre.md).
+   - **Single-style story short (Moscow recipe)**: one character style for the whole film, peak-moment-first script, scene graph ([`references/proven-recipe-moscow.md`](references/proven-recipe-moscow.md)).
+   - **Single-style explainer/mechanism short**: one style plus cutaways, growth/build animation and maps for a "how/why it works" topic.
+
+   Skip question 1 only when the request already names the type: "universe style", "like the ice ship / frozen ponds video" or "Sonnet Ice video style" mean the Universe type; naming one character style means a single-style type. "Whyalaya" alone does not name a type: the user wants characters there unless they say Universe (user rule 2026-12-05).
+2. **Character style** *(single-style types only; Hybrid uses every style, one story role each, so skip it)*:
    - **Pixar / Vinyl-Chibi 3D Stickman (Recommended)**: warm porcelain chibi heads, big glossy 3D oval eyes + dual catchlights, sculpted 3D hair/hats, smooth **jointless** matte-charcoal rubber-hose limbs, puffy off-white 5-finger gloved hands, plush sculpted 3D outfits (`vinyl_cast.ts` in Three.js or `vinyl_stickman.py` in Blender Cycles).
    - **Simple / Classic Stickman (Older)**: matte-white round heads with painted Canvas expressions, skinny black ball-jointed Mixamo-rigged 3D limbs driven by 37 CC0 mocap clips (`gangasagar3d/cast/stickman.ts`), or flat 2D SVG FK stickman (`stickman-long/.../rig.tsx`).
    - **Ramu Kaka / ToonStudio Style**: classic Indian cartoon anatomy, `#3A2416` dark-brown ink outlines, cel-shadow crescent, glossy sclera eyes, 9 mouth visemes, Ramu Kaka / village archetypes (2D cutout sprites via `render_sprites.py` / `toonstudio-cutout-pipeline` OR 3D toon-shaded Blender village cast via `village-world-3d/scripts/people.py`).
@@ -39,13 +51,31 @@ Before researching or building any new short (skip anything the user already ans
    - *(via "Other")* **Specialty**: **5A Hand-Inked Dip-Pen Cel 2D-in-3D** (`inkcel-3d-short`, sepia ink `#170b08`, caricatures) or **5B Stylized Period / Realistic Blender 3D** (`england-shorts/kits/lib/`, `zelva-shorts-3d`, `zackd-3d-shorts`, solved hand grips).
 3. **Pipeline:** `Katoon Original` (`~/.claude/skills/_katoon_original/ORIGINAL.md`, Mor mascot, teal ink, Baloo captions) or `Old pipeline` (standard bright cartoon look).
 4. **Voice engine & pace:** `VoiceStudio local free (0.76 pace)` (default `ca2b8a4d` EN / `6c838cac` HI, `engine=omnivoice`), `VoiceStudio faster (0.875 pace)`, or `ElevenLabs` (check credits first).
-5. **Render host (second call, only if using Blender Styles 1-Blender, 3-Blender, or 5B):** `This Mac` or `Google Colab GPU` (`colab-blender`). *(Three.js/Remotion styles, Hybrid included, run fast locally on Mac.)*
+5. **Render host (single-style types, used only for Blender Styles 1-Blender, 3-Blender, or 5B):** `This Mac` or `Google Colab GPU` (`colab-blender`). *(Three.js/Remotion styles, Hybrid included, run fast locally on Mac.)*
+
+Universe type only (it has no character-style or pipeline question):
+- **U1. Voice:** `ElevenLabs Deekshith, brisk (Recommended)`, `ElevenLabs, audition 4 voices first`, or `VoiceStudio local free`.
+- **U2. Render host:** `This Mac (Recommended)` or `Google Colab GPU` (not yet tried with this type).
 
 See [`references/character-styles.md`](references/character-styles.md) for full specs, code entry points, strengths, and visual rules of all 5 styles.
 
 ---
 
+## Universe 3D world route (Sonnet Ice video style)
+
+When the type is **Universe 3D world short**, read [`references/universe-3d-genre.md`](references/universe-3d-genre.md) and the owner's creative brief [`references/universe-3d-brief.md`](references/universe-3d-brief.md), and follow them **instead of Steps 1–9 below** (those are the Remotion/Katoon steps of the other three types). In short: bootstrap the episode folders on the day the video is started (command below, it animates nothing), facts, full pre-production (brief section 12) and owner approval, then voice, timeline, cast sheets with frame 0 (approval), hero world, parallel world builders, 540p draft with motion gate and independent review, synthesized mix, 1080x1920 render and delivery. Nothing is uploaded.
+
+```bash
+python3 ~/.claude/skills/cartoon-3d-short-v2/scripts/universe/new_episode.py <slug> --title "<title>"
+```
+
+Starter files: `templates/universe-3d/`; render, stills, motion, QC and delivery scripts: `scripts/universe/`. The render output location rule at the top applies unchanged.
+
+---
+
 ## Step 1–2: Topic, Primary-Source Fact-Check & High-Velocity Beat Script
+
+*(Steps 1–9: Hybrid and single-style types. Universe type: use its route above.)*
 
 1. **Topic & Independent Fact-Check:**
    - Pick a fresh **"Why + surprising real story"** (prefer India topics when fitting; verify zero duplicates in `history-doc-long/references/channel_log.json`).

@@ -1,6 +1,51 @@
 - [Voice pace natural](voice-pace-natural.md) — never slow; per-scene pace targets
-- [Long takes preferred](long-takes-preferred.md) — continuous camera, cut only on location change
+- [Long takes preferred](long-takes-preferred.md) — films: continuous camera; shorts: user wants more scenes, new picture per line
 - [Kevit Football series](series-kevit-football.md) — Episode 1 project, reuse rules, YouTube publishing
 - [Kevit v3 3D pipeline](kevit-v3-3d-pipeline.md) — user demands for 3D world rebuild, code map, lip-sync root cause
 - [YouTube upload workflow](youtube-upload-workflow.md) — chunked upload via Chrome, radios, gotchas (default Public, Odia, stale chapters)
-- [Shorts SFX and music louder](shorts-sfx-music-louder.md) — user wants beds about 9-10 dB under voice; settings in gateway_audio.py
+- [Shorts SFX and music louder](shorts-sfx-music-louder.md) — beds ~10 dB under voice; no ambience loops/whooshes/gag foley, story hits only
+- [Universe shorts originality](universe-shorts-originality.md) — new never-seen style, meaningful camera, loop; 3 fix rounds when unattended
+- [Night light realism](night-light-realism.md) — lit rain not glowing lines, hero whole from frame 0, deep focus for 3D
+- [Preview before render](preview-before-render.md) — live view in browser GL or Blender window, take changes before rendering
+- [Use Tripo for assets](use-tripo-for-assets.md) — use Tripo 3D models whenever needed; check sign-in and show cost first
+- [Ask short type, want characters](shorts-ask-type-want-characters.md) — never pre-answer type; "Whyalaya" is not Universe; show styles first; cute, beautiful, never plastic-looking
+- [Render on Mac + Colab G4](render-hybrid-mac-colab-g4.md) — owner wants both used when slow; G4 measured slower than Mac, bench first
+- [Blender script key interpolation](blender-script-key-interpolation.md) — scripted keys ignore the stepped pref and inherit held cuts; set and verify between keys
+- [Motion gate: what scores](motion-gate-what-scores.md) — quick dolly beats and big moving subjects score; pans and small gestures do not
+- [Akbar-Birbal: Ricks Clips flat stick cast](akbar-birbal-ricksclips-stickman.md) — flat drawn stick figures in 3D world (approved); scenes word by word; Blender puppets and 3D stickman kit rejected
+- [No idle bobbing, lip sync](no-idle-bobbing-lip-sync.md) — characters move only for the spoken verb; speakers lip-sync; never pad motion to pass the gate
+- [Cinematic camera in 3D sets](cinematic-camera-3d-sets.md) — one continuous crane/dolly/arc per shot, depth staging; no hold-and-whip
+- [Sun reads as sun](sun-reads-as-sun.md) — pale disc looked like the moon; hot yellow cartoon sun with rays + glow
+- [Opening aerial to subject](opening-aerial-to-subject.md) — user asked opening from top down to the pandal (aerial ref)
+
+- [Ink caricature three.js look](ink-caricature-threejs-look.md) — approved: Blender-rigged doodle caricatures + three.js ink-hatch shader, colour flood at twist
+- [New places + camera in shorts](shorts-new-places-camera.md) — one-room shorts bore the owner; go outside, new things, moving camera
+- [Real 3D world, stylised cast only](real-3d-world-stylised-cast-only.md) — world must look real 3D (river, mountains); ink style on characters only
+- [Picture matches the line, real scale](picture-matches-line-show-event-scale.md) — show literally what each line says; crowds/armies at scale; deity idols on raths
+- [Colour, not washed out](colour-not-washed-out.md) — owner's top note: neutral tonemap + warm sun + in-render grade; measure saturation
+- [Endings, scale, real motion](shorts-ending-and-scale.md) — full-sentence ending + outro, vast rivers, real waves + surf, drone over traffic, real animal motion
+- [Clear wide framing over gate](clear-wide-framing-over-gate.md) — zoom out, no occluders, hands visible; owner accepted gate miss for it
+- [Flat cartoon city cast](flat-cartoon-city-cast.md) — approved reference-style flat cast for city shorts; soundbox/cast.ts
+- [Docs: acted scenes, not slideshow](docs-acted-scenes-not-slideshow.md) — speaking cartoon cast in 3D, moving objects on every map
+- [Kanchi Vijay 3D project](kanchi-vijay-3d-project.md) — 1080p final delivered 12-08; owner uploading it
+- [Odia ଅଜା pronunciation](odia-aja-pronunciation.md) — spoken ଅଜା not ଆଜା; verify Odia TTS by transcribing
+- [history-doc-3d skill](history-doc-3d-skill.md) — acted cartoon documentaries; 480p draft, 1080p, improve each film
+- [Bisar Mridanga overnight film](bisar-mridanga-overnight.md) — end references, voice tones, judge (camera/sinking/faces), alive world, frame review
+- [Simulia hooch film](simulia-hooch-film.md) — two narrators; song by owner elsewhere, no ElevenLabs on it; 1080p rendered 12-09, kit done, owner uploads
+- [Real vehicle livery](real-vehicle-livery.md) — local ambulances/police/buses in true colours; check a photo first
+- [Odisha women wear saree](odisha-women-wear-saree.md) — adult women always in readable sarees, doctor too
+- [Film slow and boring fixes](film-slow-boring-fixes.md) — voice tempo, splitShots, sound design rules from Simulia Gate B
+- [gate30 under 25, owner decides](gate30-under-25-owner-accepts.md) — shipped at 21/30 when misses were his own choices; show table, ask once
+- [Agents optimise the checker](agents-optimise-the-checker.md) — brief "fix the picture, not the count"; look at a still when a count hits 0
+- [three.js held frame spins rig](threejs-mixer-held-frame-additive.md) — mixer skips unchanged bones; additive turns pile up on a freeze; sample tracks every frame
+- [Laxmi-Jagannath untold film](laxmi-jagannath-untold-film.md) — 1080p + kit done 2026-12-09, owner uploads; open wording decisions, guard setup that worked
+- [Remotion concurrency random seeds](remotion-concurrency-random-seeds.md) — Math.random per tab = alternate-frame flicker; deterministic seeds before concurrency > 1
+- [Ta Prohm trees short](taprohm-trees-short.md) — sink faults fixed, final delivered 2026-12-10 (gate30 20/30), owner uploads
+- [Whisky War short](whisky-war-short.md) — final 1080p + fact cards sent 12-10, owner uploads
+- [Drafts need sound](drafts-need-sound.md) — mix SFX + music before showing a full draft
+- [No Kevit on videos](no-kevit-on-videos.md) — end cards: TRUE FACT + text + source, no channel tag
+- [Ricks Clips + Zelva handles, Flow](reference-channels-ricks-zelva.md) — @RicksClips3000, @ZelvaStudio; Flow Ultra 9,994 credits 12-10
+- [Cinema Why series, NB3 hybrid](cinema-why-series-nb3-hybrid.md) — Pather Panchali final delivered 12-10 (gate30 23/30, judge PASS), owner uploads; next: camera moves in Flow prompts for 3D feel
+- [No image cutouts](no-image-cutouts.md) — never pose-card/sprite flipbooks for characters; real motion only (Flow clip, rigged 3D, rigged puppet)
+- [Cinema Why house look D+C](cinema-why-house-look.md) — gouache-painted NB3 frames + look.py film grade C; plain Flow output 'looks AI'
+- [Swift camera transitions](swift-camera-transitions.md) — owner: slow camera fails; zoom-through/whip cuts + quick zoom in/out beats every shot

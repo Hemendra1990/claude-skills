@@ -3,6 +3,8 @@ name: film-voice-reviewer
 description: Stage 8 reviewer. Verifies every line and the vocal variety.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: sonnet
+effort: low
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

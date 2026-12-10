@@ -2,6 +2,8 @@
 name: film-animator
 description: Stage 7. Stages and acts each scene to the voices.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

@@ -1,0 +1,7 @@
+{"vrm_dir": "~/aakhri-train-film/anime/vrm",
+ "out": "~/aakhri-train-film/blender/out/chars_anime.blend",
+ "cast": {
+  "Meera":  {"src": "AvatarSample_A", "hair": "black", "skin": [0.86, 0.68, 0.56], "tops": "yellow", "bottoms": "navy"},
+  "Arjun":  {"src": "AvatarSample_C", "hair": "black", "skin": [0.80, 0.61, 0.48], "scarf": true},
+  "Mohan":  {"src": "HairSample_Male", "hair": "black", "skin": [0.70, 0.51, 0.39], "tops": "brown"},
+  "Ramesh": {"src": "HairSample_Male", "hair": "grey", "skin": [0.75, 0.56, 0.44], "tops": "navy", "cap": true, "glasses": true}}}

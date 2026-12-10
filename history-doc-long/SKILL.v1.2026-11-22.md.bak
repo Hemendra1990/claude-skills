@@ -1,0 +1,184 @@
+---
+name: history-doc-long
+description: Make a 8-15 minute 16:9 YouTube history documentary in the History Channel / Epic History / Ken Burns style - voice-of-God ElevenLabs narrator plus a second voice reading real primary-source quotes, public-domain paintings and photos with Ken Burns moves, document inserts with citations, animated voyage maps, act cards and date supers, faceless Blender 3D reconstructions tagged RECONSTRUCTION, a score that ducks under the narrator and swells in the gaps, -14 LUFS master, YouTube chapters. Built from a measured study of 7 history documentaries (HISTORY, Timeline, Ken Burns, Fall of Civilizations, Epic History, Kings and Generals, Armchair Historian). Use this whenever the user wants a documentary, a "History Channel style" video, a long-form or detailed version of one of our history shorts, a historical explainer with maps and paintings, "Ken Burns effect", a 10 minute history video, or says "documentary", "doc style", "make it long form", even if they do not name this skill. Cartoon long videos use cartoon-3d-long; story films with dialogue use cartoon-3d-film or anime-3d-film; Kevit / Ramu films use film-studio; vertical shorts use retention-story-short or zackd-3d-shorts.
+---
+
+# history-doc-long
+
+A documentary is an **argument told through a person**, carried by a narrator and proven with documents. Picture
+serves the narration: every image is either evidence (a painting, a plan, a letter, a photo) or a labelled
+reconstruction of what no image shows. Read `references/doc_craft.md` once per film (the rules at its end are the
+checklist; numbers 1-39 below refer to them).
+
+Working folder: `~/<topic>-long/` with `research/`, `archive/`, `doc.json`, `voice/`, `blender/`, `sound/`, `out/`.
+Python: `~/.cache/retention-short-venv/bin/python` (numpy, cv2, PIL, soundfile, scipy, elevenlabs SDK).
+Scripts: `~/.claude/skills/history-doc-long/scripts/`.
+
+## Step 0 - ask first (one message, user rules)
+
+Ask together, before any work: **voice engine** (ElevenLabs or VoiceStudio; ElevenLabs is the default for docs),
+**Blender host** (Colab L4 + Mac recommended, Mac only, Colab only), **length** (10-12 min recommended),
+**visual mix** (hybrid archive + maps + CG recommended / all CG / mostly archive). Skip any the request already answers.
+
+## Step 1 - research (two agents in parallel, effort "high", lean briefs)
+
+1. **Facts** -> `research/FACTS.md`. Primary or strong secondary sources for every number, date, name and superlative
+   (user rule: Wikipedia is only a pointer). Each claim gets an id (`F1.3a` style), a status VERIFIED / CONFLICT / MYTH,
+   and its source. The file also needs a "MUST NOT SAY" list, cliffhanger facts, 3+ verbatim quotes for the reader
+   voice, and a `research/src/visuals.json` of public-domain or CC images (subject, title, creator_date, licence,
+   file_url, page_url). Download sources into `research/src`.
+2. **Craft refresh** is needed only if the topic is a new kind (war, science, biography): otherwise
+   `references/doc_craft.md` is enough.
+3. Fetch the archive: `archive_fetch.py research/src/visuals.json archive` (curl with retries; Wikimedia resets bursts,
+   so it sleeps 4 s between files; re-run until no FAIL). It writes `archive/credits.json` for the description.
+
+If the film grows out of one of our shorts, compare the short's narration with FACTS.md and tell the user plainly
+about anything the short got wrong.
+
+## Step 2 - story (write `OUTLINE.md`)
+
+- **Driving question** in one sentence (rule 1). Every act answers part of it or sharpens it.
+- **Bookend** (rule 2): open on the subject today, be in the past by 0:20, come back to the present for the last 60 s.
+- **Cold open** 20-40 s (rule 3): hero image at frame 0, first word by 1.5 s, the promise by 15 s, a question as
+  the last line, no logo. Write it last.
+- **4-5 acts** (rule 4), each with a card title and a chapter name, each opening on a new place or time and closing on
+  an act-out: a reveal or an open question, with 1-3 s of near-silence before it. Act 2 longest, last act shortest.
+- **A person in every act** (rule 5): the builder, the captain, the rescuer. The object is the second character.
+- **End** on the opening image with new meaning: one emotional fact, one present-day line, no recap (rule 6).
+
+## Step 3 - script as `doc.json` (the single source of truth)
+
+Format: `references/doc_json.md`. Beats hold narration (`text`), the fact ids (`src`), shots, supers, citations,
+music cues, ambience and SFX. Write to these numbers:
+
+| what | target | rule |
+|---|---|---|
+| words per runtime minute | 115-125 (12 min is about 1,450 words) | 7 |
+| VO share of runtime | 65-80 %; at least 6 gaps of 3 s or more per 10 min; one 8-15 s music-only moment per act | 8 |
+| sentences | average 12-16 words, none over 25, one idea each, active verbs | 10 |
+| reader-voice quotes | at least 3, each 8-25 s, verbatim, with an on-screen citation | 13 |
+| still or painting hold | 6-12 s, move ends on what the VO names, never the same move twice in a row | 15, 16 |
+| overall median shot | 6-9 s; cold open 3-5 s per shot; final act holds up to 20 s | 20 |
+| CG hero shots | 12-20 s slow push-ins, faceless (hands, tools, timber, silhouettes, haze) | 17, 18 |
+| supers | "PLACE, REGION, YEAR", at least 3.5 s | 23 |
+
+Narration voice: past tense unless a place-and-date line opens a present-tense scene (12); never describe what is
+plainly on screen, say why or point to the hidden detail (11). Every era jump gets three cues: a dip or dissolve,
+a date card or map move, and a change of sound motif (21).
+
+Run `doc_plan_check.py doc.json --facts research/FACTS.md` until it shows 0 FAIL.
+
+## Step 4 - independent fact check before any voice (user rule, never skip)
+
+Spawn one agent (effort high) that did not write the script. Give it `doc.json` narration plus `research/FACTS.md` and
+`research/src`, and ask it to hunt for errors against primary sources: every number, date, name, superlative and
+causal claim. It must also check that "at the time" is used for records and that contested points are flagged as
+contested (38). Fix everything it finds, then re-run plan_check.
+First run (Trincomalee) found 9 must-fix lines in a script built only from VERIFIED rows. Watch for:
+- a cut quote that changes what the writer meant (Jamsetjee's "remembered" was "remembered by the Government", a plea for his family);
+- a generic custom told as one recorded day;
+- a promise told as a grant;
+- an MP's words spoken as fact by the narrator;
+- a wrong author in a citation.
+Every cut inside a quote gets an ellipsis.
+
+## Step 5 - the gate (user approves before credits are spent)
+
+Show the user, in one message:
+- the outline (question, acts and act-outs);
+- the full narration;
+- a contact sheet of the animatic;
+- a voice A/B reel: 3-4 narrator candidates and 2 reader candidates reading the cold open and one quote
+  (`doc_voice.py doc.json voice --audition "..." --voices ID1,ID2`).
+
+Let the user pick by ear (user rule: my pitch-based picks were overruled before). Wait for a yes.
+
+Animatic before voice: `doc_timeline.py doc.json` (estimates timing at 160 wpm), then
+`doc_compose.py edl.json --contact out/contact.jpg` and/or `doc_compose.py edl.json out/animatic.mp4 --scale 0.5`.
+Use stills as placeholders for CG shots not yet rendered.
+
+## Step 6 - record the voices
+
+1. `doc_voice.py doc.json voice --dry` prints characters and estimated credits (about 0.45-0.5 per character on
+   eleven_v4). Check that the balance covers it.
+2. Run `doc_voice.py doc.json voice`. It records one call per beat, with neighbouring text for continuity, and checks
+   each take with Scribe v2 (match >= 0.95, else regenerate with a new seed). It keeps natural pauses
+   (`maxpause` 0.35 s) and writes `voice/beats.json`.
+3. Re-roll single beats with `--only id1,id2 --bump 1`. Put pronunciations in `"pronounce"` and ASR spellings in
+   `"asr_alias"` in doc.json.
+4. Narrate at a natural 150-170 wpm. The breathing room comes from the beat `gap`/`lead` and from VO-free beats, not
+   from a slow read (7).
+
+## Step 7 - picture
+
+- **Timeline**: `doc_timeline.py doc.json voice` -> `edl.json`. The recorded durations drive everything.
+- **Archive stills**: `kind: still`. Use `fit: contain` for portraits and tall paintings (they sit on a blurred copy
+  of themselves); use `crop` to isolate one figure from a big canvas. Pick the move with `move` / `focus` / `amt`.
+  Use `layers` for 2.5D parallax (RGBA cut-outs moving 1.4x).
+- **Documents**: `kind: doc` puts the plan, letter or page on a paper background, with `cite` (14) and optionally
+  `quote_text`.
+- **Maps**: `kind: map` gives a Mercator, Natural Earth parchment map, a route that grows at VO pace, labels that
+  appear on cue and a year counter. Give sea waypoints so the route never crosses land, and check one still.
+- **CG reconstructions**: render in Blender at 1920x1080, 24 fps, PNG/JPG sequence per shot, then `kind: seq`
+  with `tag: "Reconstruction"` (35).
+  - Reuse the sets of the source short (re-camera to 16:9) and the zackd kit (`zackd-3d-shorts`); heavy renders
+    follow `colab-blender`.
+  - Faceless staging (17): no speaking CG faces.
+  - CG gets the `cg` grade by default, archive the `archive` grade, so CG never poses as archive (36).
+- **CG look (Trincomalee lesson)**: the reused short sets look like a clean game render (purple skies, toy-orange
+  roofs, cotton-ball smoke). The `cg` grade in `doc_compose.py` now fixes most of that in post: it pulls purple hues
+  (230-330 deg) out hard, takes saturation to 0.62, darkens the mids, warms the highlights and adds a light haze plus
+  bloom. Check a before/after grid of 6-8 frames, since grading is cheaper than relighting. Explosions still need
+  a real fireball in Blender (an emission/blackbody volume plus dark smoke); a tan smoke blob reads as a mistake.
+- **CG builder agents**: give each agent its own render folders and forbid `rm -rf renders/cg*`. In the Trincomalee
+  build one agent wiped every group's folders. Give a 24 GB Mac at most 2 Blenders on heavy sets (about 6.5 GB each).
+- **Render while CG finishes**: render the acts that do not use pending shots first (`--acts 3,4,5`). Do not edit
+  `doc_compose.py` while chunks are rendering: the chunk key hashes the end of the file, so an edit re-renders
+  every act. A shot re-rendered in place may NOT change its folder's mtime, so delete that act's chunk by hand.
+- **Cards**: `act` cards are auto-inserted from each act's `card`/`title`; use `kind: card, style: date` for a big
+  year and `style: title` for the film title.
+- **Checks**: `doc_compose.py edl.json --still T` for single frames and `--contact sheet.jpg` for a contact sheet.
+  Read them at full size before any long render. Check that supers read on a phone (33).
+- **Render**: `doc_compose.py edl.json out/FILM.mp4 --audio sound/mix.wav --jobs 3`. It renders one chunk per act,
+  resumable by content hash (an unchanged act is not re-rendered), then concatenates and muxes. It measured about 1x
+  real time with 2 jobs at 1080p on the M-series Mac.
+
+## Step 8 - sound (`sound/sound.json` + `doc_mix.py`)
+
+- **Search our own library first** (user rule): `python3 ~/.claude/skills/film-studio/scripts/audio_library.py <words>`.
+  The sources of the short (`~/<topic>-short/audio/third_party`, `instruments.py`, `dsp.py`) are reusable.
+- **Score**: period-appropriate public-domain or CC0 recordings (Musopen PD; credit them), plus drones and our
+  instrument synths. Give each place its motif (27), e.g. Bombay = harbour, mallets, tanpura or shehnai; England =
+  bells, gulls, brass or fife. Swell in the music-only moments.
+- **Ambience bed** on every shot plus 1-3 spot SFX (25). Real recordings under ships, sea and crowds.
+- Run `doc_mix.py edl.json sound/sound.json sound/out`. It levels VO to -16 LUFS per clip, ducks the music 13 LU
+  under it while it speaks and 5 LU under in the gaps, ducks the ambience 4 dB under VO, masters to -14 LUFS with
+  the limiter at -2.2 dBFS, and reports the VO-over-music LU. The target is 12-15 LU (26, 28).
+
+## Step 9 - deliver
+
+1. Final render, then measure:
+   - `ffmpeg -i out/FILM.mp4 -af ebur128=peak=true -f null -`: target I -14 ±1 and TP <= -1.
+   - `doc_plan_check.py doc.json edl.json`.
+2. Watch the whole film once at full size (the first 60 s twice).
+3. Write `YOUTUBE.md`:
+   - title under 60 characters, plus 3 title/thumbnail variants for the A/B test (29-31);
+   - description: the chapters from `edl.json`, and **sources** (primary first, exactly as in FACTS.md);
+   - image credits from `archive/credits.json` and audio credits;
+   - an AI disclosure: ElevenLabs narration and AI-voiced quotes, CG reconstructions (39).
+4. Send the user the file path. For upload, use the ngrok route from `trincomalee-short` (never compress the master).
+
+## Gotchas
+
+- `doc_voice.py` uses the eleven_tts helper from `cartoon-3d-film/scripts`. The ElevenLabs key is in
+  `cartoon/.env` and is loaded before import; never print it.
+- Variable fonts (Cinzel, EB Garamond, OFL) are in `assets/fonts`. PIL selects weights with `set_variation_by_name`.
+- `mapkit` rasterises the bounding box of the camera path at the closest zoom, capped at 120 MP. A very long zoom
+  (world down to a city) should be split into two map shots joined by a dissolve.
+- Commons downloads can stall in Python urllib on this Mac; `archive_fetch.py` uses curl.
+- ElevenLabs Music costs about 12.5 credits per second (11 cues for 11:41 cost about 9.5k credits) and returns 429
+  `system_busy` under load, so retry. Commercial use on the Starter plan is unverified; flag it in YOUTUBE.md.
+- CC BY-SA archive images that are cropped, moved or graded may count as adaptations. List them in YOUTUBE.md and
+  prefer public-domain images when there is a choice.
+- Royal Museums Greenwich items are PD-art on Commons but RMG sells licences. Credit "National Maritime Museum,
+  Greenwich, London" and rely on the Commons PD status.

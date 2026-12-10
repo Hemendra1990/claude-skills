@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><script type="module">
+// YouTube thumbnails from clean film frames:  thumb.html?v=A   (spec in public/thumb.json)
+//   overrides for framing tests: &shot=S010_1&f=0.3&crop=x,y,w,h   &clean=1 gives the frame without shade and title
+import { loadFilm } from "/src/film.js";
+const q = new URLSearchParams(location.search);
+const ALL = await fetch("/thumb.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+const film = await loadFilm({ width: 1920, height: 1080 });
+const SPEC = { shot: film.timeline.shots[0].id, f: 0.5, crop: [0, 0, 1920, 1080], lines: [], x: 48, y: [300, 500], maxW: 690, shade: "left", ...(ALL[q.get("v") || "A"] || {}) };
+if (q.get("shot")) SPEC.shot = q.get("shot");
+if (q.get("f")) SPEC.f = +q.get("f");
+if (q.get("crop")) SPEC.crop = q.get("crop").split(",").map(Number);
+film.timeline.over.length = 0;
+const s = film.timeline.shots.find((x) => x.id === SPEC.shot), t = s.t0 + (s.t1 - s.t0) * SPEC.f;
+const out = document.createElement("canvas"); out.width = 1280; out.height = 720; document.body.appendChild(out);
+const g = out.getContext("2d");
+film.renderAt(t); film.renderAt(t);
+const font = (size) => `900 ${size}px 'Noto Sans Oriya', 'Noto Sans Devanagari', 'Noto Sans', sans-serif`;
+await document.fonts.load(font(150), SPEC.lines.map((l) => l[0]).join("") || "a");
+g.filter = "saturate(1.14) contrast(1.05)";
+g.drawImage(film.canvas, ...SPEC.crop, 0, 0, 1280, 720);
+g.filter = "none";
+if (!q.get("clean") && SPEC.lines.length) {
+  const gr = SPEC.shade === "left" ? g.createLinearGradient(0, 0, 820, 0) : SPEC.shade === "top" ? g.createLinearGradient(0, 0, 0, 400) : g.createLinearGradient(0, 720, 0, 330);
+  gr.addColorStop(0, "rgba(40,8,4,0.86)"); gr.addColorStop(0.62, "rgba(40,8,4,0.55)"); gr.addColorStop(1, "rgba(40,8,4,0)");
+  g.fillStyle = gr; g.fillRect(0, 0, 1280, 720);
+  g.textAlign = SPEC.shade === "left" ? "left" : "center"; g.textBaseline = "alphabetic"; g.lineJoin = "round";
+  SPEC.lines.forEach(([text, color, size], i) => {
+    g.font = font(size);
+    const w = g.measureText(text).width; if (w > SPEC.maxW) g.font = font(Math.floor((size * SPEC.maxW) / w));
+    g.strokeStyle = "#2A0E06"; g.lineWidth = 22; g.strokeText(text, SPEC.x, SPEC.y[i]);
+    g.fillStyle = color; g.fillText(text, SPEC.x, SPEC.y[i]);
+  });
+}
+window.__done = true;
+</script>

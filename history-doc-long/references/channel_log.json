@@ -1,0 +1,17 @@
+{
+ "videos": [
+  {
+   "id": "why-this-indian-built-warship-outlived-the-british-empire",
+   "title": "Why This Indian-Built Warship Outlived the British Empire",
+   "url": "https://youtu.be/yq0-86YELOw",
+   "date": "2026-11-25",
+   "script_text": "/Users/hemendra/.claude/skills/history-doc-long/references/channel_log_hashes/why-this-indian-built-warship-outlived-the-british-empire.txt",
+   "style": {
+    "narrator": "Grant",
+    "grade": "cg",
+    "music": "elevenlabs+pd",
+    "look": "threejs-cg+archive"
+   }
+  }
+ ]
+}

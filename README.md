@@ -7,14 +7,34 @@ pipeline reads. This README is the restore guide for a new machine.
 **Keep this repository private.** `references/` folders hold study frames from other channels, `_voices/` holds reference
 recordings of real voices, and `_memory/` holds working notes.
 
-Last full backup: 2026-11-15 (before the laptop was replaced). Earlier one: 2026-11-12.
+Last full backup: 2026-12-10 (every skill; `.gitignore` is now a blacklist). Earlier ones: 2026-11-15, 2026-11-12.
+
+## Quick start on another machine
+
+```bash
+brew install gh git && gh auth login
+```
+
+```bash
+git clone https://github.com/Hemendra1990/claude-skills.git ~/.claude/skills
+```
+
+```bash
+bash ~/.claude/skills/install.sh --plugins
+```
+
+If `~/.claude/skills` already exists and is not empty, clone into another folder and run that folder's `install.sh`: it copies
+the skills across and keeps a `.bak_<time>` of any file it replaces. `--plugins` also installs the marketplace plugins; leave it
+out to skip them. The script does skills, agents, the `~/.agents` links, the large assets, and the global `CLAUDE.md` and project
+memory where none exist. API keys, MCP servers, voices, Blender add-ons and the project repositories are the manual steps below.
 
 ## What is here
 
 | Folder | What it is | Where it goes on a machine |
 |---|---|---|
+| `short/` | One-word start for any new short (2026-12-05): `/short` asks topic (or suggests 4 unused ones via `scripts/topic_ideas.py` from the 4000-question sheet and state-fight research), then the kind of short, then hands off to the right shorts skill with the model pipeline filled in | `~/.claude/skills/` |
 | `cartoon-3d-short/` | Render pipeline for vertical shorts (three.js + Remotion, VoiceStudio narration, synth audio) | `~/.claude/skills/` |
-| `cartoon-3d-short-v2/` | Vertical cartoon short with a 5-style character picker and a hard 540p motion gate; Style 1 = Pixar / vinyl-chibi 3D stickman in three.js. `references/proven-recipe-moscow.md` = copy-paste prompt + lessons from the Moscow church-pool short (2026-12-01, katoon 24/24, motion PASS) | `~/.claude/skills/` |
+| `cartoon-3d-short-v2/` | Vertical short that first asks the video type: Hybrid, single-style (5-style character picker; Style 1 = Pixar / vinyl-chibi 3D stickman in three.js) or Universe 3D world (Sonnet Ice video style, Blender: `references/universe-3d-genre.md`), with a 540p motion gate. `references/proven-recipe-moscow.md` = copy-paste prompt + lessons from the Moscow church-pool short (2026-12-01, katoon 24/24, motion PASS) | `~/.claude/skills/` |
 | `retention-story-short/` | High-retention shorts: script linter, voice check, scorer, cast gate, lit world kit, crisp look, blind panel, Blender kit | `~/.claude/skills/` |
 | `ceaser-shorts-video/` | Caesar's 2.5D stickman article (2026-11-27): 11-step pipeline, 8-rule pre-render gate, measured targets, conflict table vs our user rules; layered on `retention-story-short`; the article's free kit was not downloaded | `~/.claude/skills/` |
 | `zelva-shorts-3d/` | True-hero-story shorts in the inked flat-colour format (2026-11-27): frame-by-frame study of five reference shorts (which are AI-generated film), script formula, camera grammar, look bible, Blender toon + ink look kit, three checkers (script, beat plan, finished video); built on `zackd-3d-shorts`; cast style unsolved, no full short made yet | `~/.claude/skills/` |
@@ -29,11 +49,13 @@ Last full backup: 2026-11-15 (before the laptop was replaced). Earlier one: 2026
 | `colab-blender/` | Runs our Blender work on a Google Colab GPU VM through the `colab` CLI (`scripts/cb.py`) | `~/.claude/skills/` |
 | `mem-audit/`, `graphify/` | RAM audit; knowledge-graph skill used by the global rules | `~/.claude/skills/` |
 | `reverse-engineer-anything/` | Comes with the REA plugin; kept here as a copy | `~/.claude/skills/` (or reinstall the plugin) |
+| other folders | Also here since 2026-12-10: `history-doc-3d`, `history-doc-long`, `anime-3d-film`, `inkcel-3d-short`, `stickman-long`, `directing-stickman-videos` (MIT, `kaomei/stickman-video-director`), `katoon-video-playbook`, `odia-yt-research`, `tripo-studio-mcp`, the `threejs-*` set, and the Blender asset, style, world and game-genre skills (with `references/`) | `~/.claude/skills/` |
 | `synced/` | The claude.ai account's skills as Claude Code synced them (docx, pdf, film-director, cartoon-scene-builder and others) | arrives by itself when signed in; this is a copy |
-| `_claude_ai_skills/` | Our own four claude.ai skills as plain folders: `film-director`, `cartoon-scene-builder`, `mom-generator`, `whatsapp-flow-json` | see step 5 |
-| `_agent_skills/` | Real copies of the skills installed in `~/.agents/skills` (`archify`, `design-taste-frontend`, `find-skills`) and their `.skill-lock.json` | `~/.agents/` (step 3) |
+| `_claude_ai_skills/` | Our own claude.ai skills as plain folders: `film-director`, `cartoon-scene-builder`, `mom-generator`, `whatsapp-flow-json`, `cartoon-audio-short`, `youtube-format-reverse-engineer` | see step 5 |
+| `_agent_skills/` | Real copies of the skills installed in `~/.agents/skills` (`archify`, `design-taste-frontend`, `find-skills`, `papercraft`) and their `.skill-lock.json` | `~/.agents/` (step 3) |
 | `_project_skills/` | `cute-3d-modeling`, a project skill from `/Volumes/Learning/GeminiBlenderAsset/.agents/skills/` | that folder |
-| `_agents/` | The 24 `film-*` agents that `film-studio` uses | `~/.claude/agents/` |
+| `_agents/` | The 24 `film-*` agents that `film-studio` uses, the 7 `doc-*` agents of `history-doc-long`, and `video-writer` (Fable) + `video-judge` (Opus) for single-director skills. Each carries `model:` and `effort:` (model pipeline, 2026-12-05) | `~/.claude/agents/` |
+| `_config/project/KevitChannel2DAnimation-CLAUDE.md` | Model pipeline rules (who runs on Fable / Opus / Sonnet, budget guard, token hygiene) | `/Volumes/Learning/KevitChannel2DAnimation/CLAUDE.md` |
 | `_config/agents_installed/` | The same agents exactly as installed (they still carry a fixed `tools:` line that `_agents/` dropped on 9 November; use these if an agent misbehaves) | `~/.claude/agents/` |
 | `_memory/` | Claude's project memory for the three video project folders, one folder per project | `~/.claude/projects/<same name>/memory/` |
 | `_config/` | Global `CLAUDE.md`, `settings.json`, `settings.local.json`, hooks, plugin and marketplace lists, MCP servers with keys removed (`mcp_servers.redacted.json`), the analysis venv's package list, colab-cli settings, tool versions | `~/.claude/` (step 6) |
@@ -66,6 +88,7 @@ GitHub: the sources rebuild them, and the published ones are on the channel. No 
 | Release | Files | Unpack to |
 |---|---|---|
 | `claude-skills` / `machine-move-2026-11-12` | `VoiceStudio-0.5.7-macOS.zip` | `/Applications` (step 7) |
+| `claude-skills` / `skills-assets-2026-12-10` | `directing-stickman-assets.zip`: the 548 MB `assets/` folder of `directing-stickman-videos` | `~/.claude/skills/directing-stickman-videos/` (`install.sh` does it) |
 | `claude-skills` / `pipeline-assets-2026-11-15` | `blender-5.2-user-addons-mpfb.zip`: Blender 5.2 user folder (preferences, the MCP add-on, BlenderKit and MPFB extensions, the MPFB CC0 human assets the realistic shorts read); `remotion-tmp_cmu-mocap-and-sky.zip`: CMU mocap BVH clips and the sky HDRI the Piplantri scripts read | `~/Library/Application Support/Blender/` and `/Volumes/Learning/remotion-tmp/` (step 8) |
 | `elephants-bees` / `blender-sources-2026-11-15` | `dharmapada-short_blender-sources.zip` (scene, set, cast, crowd, Poly Haven files, the paid Meshy Konark GLB), `lingaraj-short_blender-sources.zip`, `piplantri-short_blender-sources.zip` | the home folder (`cd ~ && unzip ...`; Lingaraj's scene also reads Piplantri's textures) |
 | `cartoon` / `large-files-2026-11-12` | `utkal_full_village_movie.blend` | the `cartoon` repository root |
@@ -124,18 +147,14 @@ inside KevitChannel2DAnimation) is mirrored there too. `india-two-wheelers-short
 
 ```bash
 git clone https://github.com/Hemendra1990/claude-skills.git ~/.claude/skills
-mkdir -p ~/.claude/agents && cp ~/.claude/skills/_agents/*.md ~/.claude/agents/
-mkdir -p ~/.agents && cp -R ~/.claude/skills/_agent_skills/skills ~/.agents/ && cp ~/.claude/skills/_agent_skills/.skill-lock.json ~/.agents/
-ln -s ../../.agents/skills/design-taste-frontend ~/.claude/skills/design-taste-frontend
-ln -s ../../.agents/skills/find-skills ~/.claude/skills/find-skills
+bash ~/.claude/skills/install.sh --plugins
 bash ~/.claude/skills/retention-story-short/scripts/setup.sh      # analysis venv at ~/.cache/retention-short-venv
 ~/.cache/retention-short-venv/bin/pip install -r ~/.claude/skills/_config/requirements-retention-short-venv.txt
 mkdir -p /Volumes/Learning/GeminiBlenderAsset/.agents/skills && cp -R ~/.claude/skills/_project_skills/cute-3d-modeling /Volumes/Learning/GeminiBlenderAsset/.agents/skills/
 ```
 
-If `~/.claude/skills` already exists, clone somewhere else and copy the folders into it instead. The venv list now includes
-`faster-whisper` (word timings for the captions); the old separate `~/elephants-bees-short/asr-venv` no longer exists, and
-`_config/requirements-asr-venv.txt` is kept only for reference.
+The venv list includes `faster-whisper` (word timings for the captions); the old separate `~/elephants-bees-short/asr-venv` no
+longer exists, and `_config/requirements-asr-venv.txt` is kept only for reference.
 
 Start a new Claude Code session; it reads `~/.claude/skills/<name>/SKILL.md` at start, so the skills appear without any further step.
 Check with `/skills` or by asking "which skills do you have?".
@@ -212,8 +231,8 @@ scripts that drive Blender are in the repositories (`elephants-bees/blender/`, `
 
 1. Make the folder `~/.claude/skills/<name>/` with a `SKILL.md` (front matter `name` and `description`, then the instructions).
    Claude Code loads it in the next session.
-2. This repository's `.gitignore` is a whitelist: a new folder is invisible to git until you add two lines for it,
-   `!<name>/` and `!<name>/**`.
+2. Nothing else to register: `.gitignore` lists only what to leave out, so a new folder is picked up by `git add -A`.
+   A new symlinked skill needs its real copy in `_agent_skills/skills/`; a folder over about 100 MB belongs in a release.
 3. `cd ~/.claude/skills && git add -A && git commit -m "<what changed>" && git push`
 4. After editing an agent: `cp ~/.claude/agents/film-*.md ~/.claude/skills/_agents/` and commit.
 5. To refresh the backups before the next move: `rsync -a ~/.claude/projects/<project>/memory/ _memory/<project>/` (flat, no `memory/`

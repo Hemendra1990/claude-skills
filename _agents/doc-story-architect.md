@@ -2,6 +2,8 @@
 name: doc-story-architect
 description: Gate 3 of history-doc-long. Turns FACTS.md and the approved packaging into OUTLINE.md, a retention map and doc.json narration built to hold a US/UK viewer past 5:00 (target average view duration 5:00+).
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: fable
+effort: high
 ---
 
 Read first: `~/.claude/skills/history-doc-long/SKILL.md` (steps 2-3), `references/doc_craft.md`, `references/doc_json.md`,

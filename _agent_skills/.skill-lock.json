@@ -1,35 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "archify": {
-      "source": "tt-a1i/archify",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/tt-a1i/archify.git",
-      "skillPath": "archify/SKILL.md",
-      "skillFolderHash": "a329c561f38dcfe086b7649a609f22933e6c03e9",
-      "installedAt": "2026-09-01T03:27:43.662Z",
-      "updatedAt": "2026-09-01T03:27:43.662Z"
-    },
-    "design-taste-frontend": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "skillFolderHash": "2a22452297d559ea5ad97c178879d30ee3ec8022",
-      "pluginName": "taste-skill",
-      "installedAt": "2026-10-22T08:31:44.446Z",
-      "updatedAt": "2026-10-22T08:31:44.446Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-10-22T08:31:52.687Z",
-      "updatedAt": "2026-10-22T08:31:52.687Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -49,5 +18,57 @@
     "warp",
     "zed",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "archify": {
+      "installedAt": "2026-09-01T03:27:43.662Z",
+      "skillFolderHash": "",
+      "source": "archify.si",
+      "sourceBaseUrl": "https://archify.si",
+      "sourceType": "well-known",
+      "sourceUrl": "https://archify.si/.well-known/agent-skills/archify.3084813ffd0e7e99d4268dde67bbdfe23789538b82c355a369519adbab002571.zip",
+      "updatedAt": "2026-11-25T07:37:55.509Z",
+      "wellKnownDigest": "sha256:3084813ffd0e7e99d4268dde67bbdfe23789538b82c355a369519adbab002571"
+    },
+    "design-taste-frontend": {
+      "installedAt": "2026-10-22T08:31:44.446Z",
+      "pluginName": "taste-skill",
+      "skillFolderHash": "2a22452297d559ea5ad97c178879d30ee3ec8022",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "updatedAt": "2026-10-22T08:31:44.446Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-10-22T08:31:52.687Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-10-22T08:31:52.687Z"
+    },
+    "papercraft": {
+      "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
+      "installedAt": "2026-12-06T05:22:28.238Z",
+      "skillFolderHash": "e65a6e178bb3822e36f4bb30718c85e701d8ecc2",
+      "skillPath": "skills/papercraft/SKILL.md",
+      "source": "xikhar/papercraft",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/xikhar/papercraft.git",
+      "updatedAt": "2026-12-06T05:22:28.238Z"
+    },
+    "tripo-studio-mcp": {
+      "commit": "23fdd151d846e18416ea3f85a9a13fa60f4d7317",
+      "installedAt": "2026-12-02T17:40:28.872Z",
+      "skillFolderHash": "9a8d68f75ff0d180fbc12def369cb9a2740789bc",
+      "skillPath": "skills/tripo-studio-mcp/SKILL.md",
+      "source": "Tripo-Developer/Tripo-Studio-MCP",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Tripo-Developer/Tripo-Studio-MCP.git",
+      "updatedAt": "2026-12-02T17:40:28.872Z"
+    }
+  },
+  "version": 3
 }

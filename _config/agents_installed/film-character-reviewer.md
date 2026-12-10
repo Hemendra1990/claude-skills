@@ -3,6 +3,8 @@ name: film-character-reviewer
 description: Stage 3 reviewer. Independently inspects cast sheets at full size.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: opus
+effort: medium
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

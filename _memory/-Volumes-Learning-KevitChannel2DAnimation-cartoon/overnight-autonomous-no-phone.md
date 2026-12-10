@@ -17,3 +17,5 @@ are created while I wakeup".
 reviews instead and list every gate I skipped in the morning report. Deliver 2K (+ share if the finish makes it) but NO `_phone.mp4`.
 Keep the Mac awake (`caffeinate -dimsu`), keep Colab keepalive running, watchdogs on every long job.
 Related: [[england-history-batch]], [[colab-g4-first]], [[character-approval-gate]].
+
+2026-12-04 (dabbawala): user again slept mid-build and capped it: "maximum 3 rounds of fix is allowed" -> each review/fix loop (sets, cast, shots, final) gets at most 3 rounds, then ship the best and note the leftovers.

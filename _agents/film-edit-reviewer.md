@@ -3,6 +3,8 @@ name: film-edit-reviewer
 description: Stage 10 reviewer. Watches the whole draft as a first-time viewer.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: opus
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `crew_rules.md` beside it first. Never edit anything.

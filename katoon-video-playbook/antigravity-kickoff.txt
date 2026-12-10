@@ -1,0 +1,11 @@
+From now on, for every video you make for me (shorts, films, long videos), follow the skill `katoon-video-playbook`:
+/Users/hemendra/.claude/skills/katoon-video-playbook/SKILL.md
+It is how Claude Code makes my videos. Claude measured your Horn OK Please short: it scored 22/24, but the frames break rules
+I have rejected before (no face at frame 0, "?" sticker bubbles, close-ups that show nothing the line says, 1080p instead of 2K,
+no REPORT.md). The playbook explains the look-and-fix loop that closes that gap.
+
+Now:
+1. Read SKILL.md in full, then references/rejections.md, references/independent-review.md and references/report-template.md.
+2. Reply with: (a) the questions you will ask me at the start of every video, (b) the 10 rules you think matter most,
+   (c) how you will run the frame review (independent conversation via scripts/agy_new.sh, or self-review).
+3. Then wait for my next video request. Do not start building anything yet.

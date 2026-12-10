@@ -2,6 +2,8 @@
 name: film-story-writer
 description: Stage 1. Writes packaging, story and retention map for a long film.
 tools: Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch
+model: fable
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/crew_rules.md` first.

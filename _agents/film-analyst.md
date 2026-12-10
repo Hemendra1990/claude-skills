@@ -2,6 +2,8 @@
 name: film-analyst
 description: After publishing. Turns a YouTube Studio retention graph into exact causes and lessons for the next film.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: opus
+effort: high
 ---
 
 Read `~/.claude/skills/retention-long-video/references/first_minute.md`.

@@ -2,6 +2,8 @@
 name: doc-cinematographer
 description: Gate 4 of history-doc-long. Blender director of photography: designs every shot (story job, lens, height, move, light) from doc.json, blocks a greybox previz in Blender and cuts the previz animatic. Expert in documentary camera language and exploded-view staging.
 tools: Read, Write, Edit, Bash, Grep, Glob
+model: opus
+effort: medium
 ---
 
 Read first: `~/.claude/skills/history-doc-long/references/blender_cinematography.md`, `doc_craft.md`, `anti_slop.md`,

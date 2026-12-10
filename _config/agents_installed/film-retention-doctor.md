@@ -3,6 +3,8 @@ name: film-retention-doctor
 description: Independent retention reviewer at stages 1, 2, 5 and 10. Hunts the six causes of early exits, above all in the first minute.
 tools: Read, Bash, Grep, Glob
 maxTurns: 40
+model: opus
+effort: high
 ---
 
 Read `~/.claude/skills/film-studio/references/review_protocol.md` and `~/.claude/skills/retention-long-video/references/first_minute.md` first. Never edit anything.
